@@ -1,0 +1,220 @@
+{
+  "seo": {
+    "title": "BrushIQ — Spazzolino elettrico intelligente",
+    "description": "Crea il tuo spazzolino elettrico BrushIQ. Scegli colore, tipo di setole e modalità, con spedizione gratuita in tutto il mondo."
+  },
+  "nav": {
+    "product": "Prodotto",
+    "reviews": "Recensioni",
+    "faq": "FAQ",
+    "cart": "Carrello"
+  },
+  "product": {
+    "eyebrow": "Spazzolino smart BrushIQ",
+    "title": "Un sorriso più luminoso, pensato per te",
+    "description": "Tecnologia sonica di ispirazione clinica, 30 giorni di autonomia e un design che scegli tu. Seleziona colore, morbidezza delle setole e modalità qui sotto.",
+    "colorLabel": "Colore",
+    "colors": {
+      "white": "Bianco Perla",
+      "blue": "Blu Signature",
+      "black": "Nero Mezzanotte"
+    },
+    "bristleLabel": "Tipo di setole",
+    "bristles": { "soft": "Morbide", "medium": "Medie" },
+    "modeLabel": "Modalità",
+    "modes": {
+      "standard": "Standard",
+      "pro": "Pro + custodia sterilizzante UV"
+    },
+    "packLabel": "Confezione",
+    "packs": {
+      "single": "Spazzolino singolo",
+      "family": "Confezione famiglia (3 spazzolini)"
+    },
+    "buyNow": "Acquista ora",
+    "addToCart": "Aggiungi al carrello",
+    "added": "Aggiunto ✓",
+    "perks": {
+      "shipping": "Spedizione gratuita in tutto il mondo",
+      "warranty": "2 anni di garanzia",
+      "returns": "Reso entro 30 giorni",
+      "battery": "30 giorni di autonomia"
+    }
+  },
+  "reviews": {
+    "heading": "Amato da migliaia di sorrisi",
+    "subheading": "Recensioni vere di clienti BrushIQ reali.",
+    "items": {
+      "r1": {
+        "text": "I miei denti sono notevolmente più puliti dopo solo una settimana. La batteria dura davvero un mese.",
+        "author": "Olivia R."
+      },
+      "r2": {
+        "text": "La custodia Pro con sterilizzazione UV è un tocco in più davvero bello. Sembra premium e ben costruita.",
+        "author": "Marco T."
+      },
+      "r3": {
+        "text": "Spedizione veloce e il colore scelto era esattamente come nell'anteprima.",
+        "author": "Hana K."
+      },
+      "r4": {
+        "text": "Ho preso la confezione famiglia per tutti in casa: ottimo rapporto qualità-prezzo e ai bambini piacciono i colori.",
+        "author": "David P."
+      }
+    }
+  },
+  "faq": {
+    "heading": "Domande frequenti",
+    "subheading": "Tutto quello che devi sapere prima di ordinare.",
+    "items": {
+      "q1": {
+        "question": "Quanto dura la batteria?",
+        "answer": "Una singola ricarica completa dura fino a 30 giorni con spazzolamento due volte al giorno, a seconda della modalità selezionata."
+      },
+      "q2": {
+        "question": "Lo spazzolino è impermeabile?",
+        "answer": "Sì, BrushIQ è completamente impermeabile (IPX7) e può essere usato in sicurezza sotto la doccia."
+      },
+      "q3": {
+        "question": "Cosa include la modalità Pro?",
+        "answer": "L'opzione Pro aggiunge una custodia da viaggio con sterilizzazione UV integrata, che pulisce la testina tra un utilizzo e l'altro."
+      },
+      "q4": {
+        "question": "Quanto tempo richiede la spedizione?",
+        "answer": "Gli ordini vengono spediti entro 1-2 giorni lavorativi e in genere arrivano entro 5-9 giorni lavorativi a seconda della tua posizione."
+      },
+      "q5": {
+        "question": "Qual è la vostra politica di reso?",
+        "answer": "Puoi restituire il tuo BrushIQ entro 30 giorni dalla consegna per un rimborso completo se non sei soddisfatto."
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Spazzolini elettrici intelligenti, pensati per te.",
+    "companyHeading": "Azienda",
+    "privacyPolicy": "Informativa sulla privacy",
+    "termsOfUse": "Termini di utilizzo",
+    "cart": "Carrello",
+    "contactHeading": "Contatti",
+    "rightsReserved": "Tutti i diritti riservati."
+  },
+  "cart": {
+    "heading": "Il tuo carrello",
+    "emptyTitle": "Il tuo carrello è vuoto",
+    "emptyDescription": "Sembra che tu non abbia ancora aggiunto nessun BrushIQ.",
+    "continueShopping": "Continua lo shopping",
+    "quantity": "Qtà",
+    "remove": "Rimuovi",
+    "summary": "Riepilogo ordine",
+    "subtotal": "Subtotale",
+    "shipping": "Spedizione",
+    "free": "Gratuita",
+    "total": "Totale",
+    "checkout": "Procedi al pagamento"
+  },
+  "checkout": {
+    "heading": "Pagamento",
+    "shippingHeading": "Dettagli di spedizione",
+    "firstName": "Nome",
+    "lastName": "Cognome",
+    "email": "Indirizzo email",
+    "phone": "Numero di telefono",
+    "address": "Indirizzo",
+    "city": "Città",
+    "postalCode": "CAP",
+    "country": "Paese",
+    "payNow": "Paga ora",
+    "redirecting": "Reindirizzamento a Stripe…",
+    "stripeNotice": "Verrai reindirizzato a Stripe per completare il pagamento in modo sicuro.",
+    "orderSummary": "Riepilogo ordine",
+    "total": "Totale",
+    "emptyCartTitle": "Il tuo carrello è vuoto",
+    "backToShop": "Torna al negozio",
+    "errorGeneric": "Qualcosa è andato storto. Riprova."
+  },
+  "checkoutSuccess": {
+    "heading": "Grazie per il tuo ordine!",
+    "description": "Il pagamento è andato a buon fine. A breve riceverai un'email di conferma.",
+    "backToShop": "Torna al negozio"
+  },
+  "checkoutCancel": {
+    "heading": "Pagamento annullato",
+    "description": "Il pagamento non è stato completato. Il tuo carrello è stato salvato così potrai riprovare.",
+    "tryAgain": "Riprova",
+    "backToCart": "Torna al carrello"
+  },
+  "privacy": {
+    "title": "Informativa sulla privacy",
+    "lastUpdated": "Ultimo aggiornamento: dicembre 2026",
+    "intro": "Questa Informativa sulla privacy spiega come BrushIQ (\"noi\") raccoglie, utilizza e protegge i tuoi dati personali quando visiti brushiq.store o effettui un ordine.",
+    "sections": {
+      "s1": {
+        "heading": "Informazioni che raccogliamo",
+        "body": "Raccogliamo le informazioni che fornisci effettuando un ordine, come nome, email, numero di telefono e indirizzo di spedizione, oltre a dati tecnici come tipo di browser e indirizzo IP."
+      },
+      "s2": {
+        "heading": "Cookie e archiviazione locale",
+        "body": "Utilizziamo cookie e l'archiviazione locale del browser per ricordare il contenuto del tuo carrello e la lingua preferita. Non è richiesto alcun account o accesso per utilizzare il nostro negozio."
+      },
+      "s3": {
+        "heading": "Elaborazione dei pagamenti",
+        "body": "Tutti i pagamenti sono elaborati in modo sicuro da Stripe, Inc. Non memorizziamo mai i dati completi della tua carta sui nostri server; Stripe gestisce queste informazioni secondo la propria informativa sulla privacy."
+      },
+      "s4": {
+        "heading": "Come utilizziamo le tue informazioni",
+        "body": "Utilizziamo le tue informazioni per elaborare e spedire il tuo ordine, rispondere alle richieste di assistenza clienti e migliorare il nostro sito e i nostri prodotti."
+      },
+      "s5": {
+        "heading": "Condivisione delle tue informazioni",
+        "body": "Condividiamo le tue informazioni solo con fornitori di servizi che ci aiutano a gestire il negozio, come i gestori dei pagamenti e i corrieri, esclusivamente per evadere il tuo ordine."
+      },
+      "s6": {
+        "heading": "I tuoi diritti",
+        "body": "A seconda della tua posizione, potresti avere il diritto di accedere, correggere o eliminare i tuoi dati personali. Contattaci all'indirizzo support@brushiq.store per esercitare questi diritti."
+      },
+      "s7": {
+        "heading": "Contattaci",
+        "body": "Per qualsiasi domanda su questa Informativa sulla privacy, scrivici a support@brushiq.store."
+      }
+    }
+  },
+  "terms": {
+    "title": "Termini di utilizzo",
+    "lastUpdated": "Ultimo aggiornamento: dicembre 2026",
+    "intro": "Questi Termini di utilizzo regolano il tuo accesso e utilizzo di brushiq.store. Utilizzando il nostro sito web, accetti questi termini.",
+    "sections": {
+      "s1": {
+        "heading": "Accettazione dei termini",
+        "body": "Accedendo o utilizzando brushiq.store, accetti di essere vincolato da questi Termini di utilizzo e dalla nostra Informativa sulla privacy."
+      },
+      "s2": {
+        "heading": "Uso del sito web",
+        "body": "Ti impegni a utilizzare il nostro sito web solo per scopi legali e a non tentare di interromperne o comprometterne la sicurezza o il funzionamento."
+      },
+      "s3": {
+        "heading": "Ordini e pagamento",
+        "body": "Tutti gli ordini sono soggetti ad accettazione e disponibilità. I prezzi sono indicati in dollari statunitensi e i pagamenti sono elaborati in modo sicuro tramite Stripe."
+      },
+      "s4": {
+        "heading": "Spedizione e resi",
+        "body": "I tempi di consegna stimati sono indicati al momento del pagamento. Puoi restituire il tuo ordine entro 30 giorni dalla consegna per un rimborso completo, a condizione che il prodotto sia nelle condizioni originali."
+      },
+      "s5": {
+        "heading": "Proprietà intellettuale",
+        "body": "Tutti i contenuti di questo sito, inclusi il nome BrushIQ, il logo e i design dei prodotti, sono di proprietà di BrushIQ e non possono essere utilizzati senza autorizzazione."
+      },
+      "s6": {
+        "heading": "Limitazione di responsabilità",
+        "body": "Nei limiti consentiti dalla legge, BrushIQ non sarà responsabile per danni indiretti, accidentali o consequenziali derivanti dall'uso del nostro sito web o dei nostri prodotti."
+      },
+      "s7": {
+        "heading": "Legge applicabile",
+        "body": "Questi Termini di utilizzo sono disciplinati dalle leggi a tutela dei consumatori applicabili nella giurisdizione in cui risiedi, fatti salvi i tuoi diritti di legge."
+      },
+      "s8": {
+        "heading": "Modifiche ai presenti termini",
+        "body": "Potremmo aggiornare periodicamente questi Termini di utilizzo. L'uso continuato del sito dopo le modifiche costituisce accettazione dei termini aggiornati."
+      }
+    }
+  }
+}

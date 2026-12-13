@@ -1,0 +1,217 @@
+{
+  "seo": {
+    "title": "BrushIQ — Intelligente elektrische Zahnbürste",
+    "description": "Stelle dir deine eigene BrushIQ Zahnbürste zusammen. Wähle Farbe, Borstenart und Modus — mit kostenlosem weltweiten Versand."
+  },
+  "nav": {
+    "product": "Produkt",
+    "reviews": "Bewertungen",
+    "faq": "FAQ",
+    "cart": "Warenkorb"
+  },
+  "product": {
+    "eyebrow": "BrushIQ Smart-Zahnbürste",
+    "title": "Ein strahlenderes Lächeln, ganz nach deinen Vorstellungen",
+    "description": "Klinisch inspirierte Schalltechnologie, 30 Tage Akkulaufzeit und ein Design, das du selbst wählst. Wähle unten Farbe, Borstengefühl und Modus.",
+    "colorLabel": "Farbe",
+    "colors": {
+      "white": "Perlweiß",
+      "blue": "Signature Blau",
+      "black": "Mitternachtsschwarz"
+    },
+    "bristleLabel": "Borstenart",
+    "bristles": { "soft": "Weich", "medium": "Mittel" },
+    "modeLabel": "Modus",
+    "modes": { "standard": "Standard", "pro": "Pro + UV-Desinfektionsetui" },
+    "packLabel": "Packung",
+    "packs": {
+      "single": "Einzelne Bürste",
+      "family": "Familienpack (3 Bürsten)"
+    },
+    "buyNow": "Jetzt kaufen",
+    "addToCart": "In den Warenkorb",
+    "added": "Hinzugefügt ✓",
+    "perks": {
+      "shipping": "Kostenloser weltweiter Versand",
+      "warranty": "2 Jahre Garantie",
+      "returns": "30 Tage Rückgaberecht",
+      "battery": "30 Tage Akkulaufzeit"
+    }
+  },
+  "reviews": {
+    "heading": "Von Tausenden geliebt",
+    "subheading": "Echte Erfahrungen von echten BrushIQ-Kund:innen.",
+    "items": {
+      "r1": {
+        "text": "Meine Zähne fühlen sich schon nach einer Woche spürbar sauberer an. Der Akku hält wirklich einen ganzen Monat.",
+        "author": "Olivia R."
+      },
+      "r2": {
+        "text": "Das Pro-Etui mit UV-Desinfektion ist ein schönes Extra. Fühlt sich hochwertig und gut verarbeitet an.",
+        "author": "Marco T."
+      },
+      "r3": {
+        "text": "Der Versand war schnell und die gewählte Farbe sah genau wie in der Vorschau aus.",
+        "author": "Hana K."
+      },
+      "r4": {
+        "text": "Habe das Familienpack für alle zu Hause gekauft — super Preis-Leistung, und die Kinder lieben die Farben.",
+        "author": "David P."
+      }
+    }
+  },
+  "faq": {
+    "heading": "Häufig gestellte Fragen",
+    "subheading": "Alles, was du vor der Bestellung wissen musst.",
+    "items": {
+      "q1": {
+        "question": "Wie lange hält der Akku?",
+        "answer": "Eine vollständige Ladung hält je nach gewähltem Modus bis zu 30 Tage bei zweimal täglichem Putzen."
+      },
+      "q2": {
+        "question": "Ist die Zahnbürste wasserdicht?",
+        "answer": "Ja, BrushIQ ist vollständig wasserdicht (IPX7) und kann bedenkenlos in der Dusche verwendet werden."
+      },
+      "q3": {
+        "question": "Was ist im Pro-Modus enthalten?",
+        "answer": "Die Pro-Option enthält ein Reiseetui mit integrierter UV-Desinfektion, das den Bürstenkopf zwischen den Anwendungen reinigt."
+      },
+      "q4": {
+        "question": "Wie lange dauert der Versand?",
+        "answer": "Bestellungen werden innerhalb von 1-2 Werktagen versendet und treffen je nach Standort in der Regel nach 5-9 Werktagen ein."
+      },
+      "q5": {
+        "question": "Wie lautet eure Rückgaberichtlinie?",
+        "answer": "Du kannst deine BrushIQ innerhalb von 30 Tagen nach Lieferung zurückgeben und erhältst bei Unzufriedenheit eine vollständige Rückerstattung."
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Smarte elektrische Zahnbürsten, ganz nach deinen Vorstellungen.",
+    "companyHeading": "Unternehmen",
+    "privacyPolicy": "Datenschutzerklärung",
+    "termsOfUse": "Nutzungsbedingungen",
+    "cart": "Warenkorb",
+    "contactHeading": "Kontakt",
+    "rightsReserved": "Alle Rechte vorbehalten."
+  },
+  "cart": {
+    "heading": "Dein Warenkorb",
+    "emptyTitle": "Dein Warenkorb ist leer",
+    "emptyDescription": "Es sieht so aus, als hättest du noch keine BrushIQ hinzugefügt.",
+    "continueShopping": "Weiter einkaufen",
+    "quantity": "Menge",
+    "remove": "Entfernen",
+    "summary": "Bestellübersicht",
+    "subtotal": "Zwischensumme",
+    "shipping": "Versand",
+    "free": "Kostenlos",
+    "total": "Gesamt",
+    "checkout": "Zur Kasse"
+  },
+  "checkout": {
+    "heading": "Kasse",
+    "shippingHeading": "Versanddetails",
+    "firstName": "Vorname",
+    "lastName": "Nachname",
+    "email": "E-Mail-Adresse",
+    "phone": "Telefonnummer",
+    "address": "Straße und Hausnummer",
+    "city": "Stadt",
+    "postalCode": "Postleitzahl",
+    "country": "Land",
+    "payNow": "Jetzt bezahlen",
+    "redirecting": "Weiterleitung zu Stripe…",
+    "stripeNotice": "Du wirst zu Stripe weitergeleitet, um deine Zahlung sicher abzuschließen.",
+    "orderSummary": "Bestellübersicht",
+    "total": "Gesamt",
+    "emptyCartTitle": "Dein Warenkorb ist leer",
+    "backToShop": "Zurück zum Shop",
+    "errorGeneric": "Etwas ist schiefgelaufen. Bitte versuche es erneut."
+  },
+  "checkoutSuccess": {
+    "heading": "Danke für deine Bestellung!",
+    "description": "Deine Zahlung war erfolgreich. Eine Bestätigungs-E-Mail ist bereits unterwegs.",
+    "backToShop": "Zurück zum Shop"
+  },
+  "checkoutCancel": {
+    "heading": "Zahlung abgebrochen",
+    "description": "Deine Zahlung wurde nicht abgeschlossen. Dein Warenkorb wurde gespeichert, damit du es erneut versuchen kannst.",
+    "tryAgain": "Erneut versuchen",
+    "backToCart": "Zurück zum Warenkorb"
+  },
+  "privacy": {
+    "title": "Datenschutzerklärung",
+    "lastUpdated": "Zuletzt aktualisiert: Dezember 2026",
+    "intro": "Diese Datenschutzerklärung erläutert, wie BrushIQ („wir“) deine personenbezogenen Daten erhebt, nutzt und schützt, wenn du brushiq.store besuchst oder eine Bestellung aufgibst.",
+    "sections": {
+      "s1": {
+        "heading": "Informationen, die wir erheben",
+        "body": "Wir erheben die Informationen, die du bei einer Bestellung angibst, wie Name, E-Mail-Adresse, Telefonnummer und Lieferadresse, sowie technische Daten wie Browsertyp und IP-Adresse."
+      },
+      "s2": {
+        "heading": "Cookies und lokaler Speicher",
+        "body": "Wir verwenden Cookies und den lokalen Speicher des Browsers, um den Inhalt deines Warenkorbs und deine Sprachpräferenz zu speichern. Für unseren Shop ist kein Konto und keine Anmeldung erforderlich."
+      },
+      "s3": {
+        "heading": "Zahlungsabwicklung",
+        "body": "Alle Zahlungen werden sicher von Stripe, Inc. verarbeitet. Wir speichern deine vollständigen Kartendaten niemals auf unseren Servern; Stripe verarbeitet diese Daten gemäß seiner eigenen Datenschutzerklärung."
+      },
+      "s4": {
+        "heading": "Wie wir deine Daten nutzen",
+        "body": "Wir nutzen deine Daten, um deine Bestellung zu bearbeiten und zu versenden, auf Kundenanfragen zu reagieren und unsere Website und Produkte zu verbessern."
+      },
+      "s5": {
+        "heading": "Weitergabe deiner Daten",
+        "body": "Wir geben deine Daten nur an Dienstleister weiter, die uns beim Betrieb des Shops unterstützen, etwa Zahlungsdienstleister und Versandunternehmen, ausschließlich zur Abwicklung deiner Bestellung."
+      },
+      "s6": {
+        "heading": "Deine Rechte",
+        "body": "Je nach Wohnort hast du möglicherweise das Recht, auf deine personenbezogenen Daten zuzugreifen, sie zu berichtigen oder zu löschen. Kontaktiere uns unter support@brushiq.store, um diese Rechte auszuüben."
+      },
+      "s7": {
+        "heading": "Kontakt",
+        "body": "Bei Fragen zu dieser Datenschutzerklärung wende dich bitte an support@brushiq.store."
+      }
+    }
+  },
+  "terms": {
+    "title": "Nutzungsbedingungen",
+    "lastUpdated": "Zuletzt aktualisiert: Dezember 2026",
+    "intro": "Diese Nutzungsbedingungen regeln deinen Zugriff auf brushiq.store und dessen Nutzung. Mit der Nutzung unserer Website stimmst du diesen Bedingungen zu.",
+    "sections": {
+      "s1": {
+        "heading": "Annahme der Bedingungen",
+        "body": "Durch den Zugriff auf oder die Nutzung von brushiq.store erklärst du dich mit diesen Nutzungsbedingungen und unserer Datenschutzerklärung einverstanden."
+      },
+      "s2": {
+        "heading": "Nutzung der Website",
+        "body": "Du verpflichtest dich, unsere Website nur für rechtmäßige Zwecke zu nutzen und nicht zu versuchen, ihre Sicherheit oder Funktionalität zu stören oder zu beeinträchtigen."
+      },
+      "s3": {
+        "heading": "Bestellungen und Zahlung",
+        "body": "Alle Bestellungen unterliegen der Annahme und Verfügbarkeit. Preise werden in US-Dollar angegeben, Zahlungen werden sicher über Stripe abgewickelt."
+      },
+      "s4": {
+        "heading": "Versand und Rückgabe",
+        "body": "Voraussichtliche Lieferzeiten werden an der Kasse angezeigt. Du kannst deine Bestellung innerhalb von 30 Tagen nach Lieferung zurückgeben und erhältst eine vollständige Rückerstattung, sofern sich das Produkt im Originalzustand befindet."
+      },
+      "s5": {
+        "heading": "Geistiges Eigentum",
+        "body": "Alle Inhalte dieser Website, einschließlich des Namens BrushIQ, des Logos und der Produktdesigns, sind Eigentum von BrushIQ und dürfen nicht ohne Genehmigung verwendet werden."
+      },
+      "s6": {
+        "heading": "Haftungsbeschränkung",
+        "body": "BrushIQ haftet, soweit gesetzlich zulässig, nicht für indirekte, beiläufige oder Folgeschäden, die aus der Nutzung unserer Website oder Produkte entstehen."
+      },
+      "s7": {
+        "heading": "Anwendbares Recht",
+        "body": "Diese Nutzungsbedingungen unterliegen den geltenden Verbraucherschutzgesetzen in deinem Wohnsitzland, unbeschadet deiner gesetzlichen Rechte."
+      },
+      "s8": {
+        "heading": "Änderungen dieser Bedingungen",
+        "body": "Wir können diese Nutzungsbedingungen von Zeit zu Zeit aktualisieren. Die fortgesetzte Nutzung der Website nach Änderungen gilt als Zustimmung zu den aktualisierten Bedingungen."
+      }
+    }
+  }
+}

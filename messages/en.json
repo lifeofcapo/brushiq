@@ -1,0 +1,214 @@
+{
+  "seo": {
+    "title": "BrushIQ — Smart Electric Toothbrush",
+    "description": "Build your own BrushIQ smart electric toothbrush. Choose your color, bristle type and mode, and get free worldwide shipping."
+  },
+  "nav": {
+    "product": "Product",
+    "reviews": "Reviews",
+    "faq": "FAQ",
+    "cart": "Cart"
+  },
+  "product": {
+    "eyebrow": "BrushIQ Smart Toothbrush",
+    "title": "A brighter smile, built around you",
+    "description": "Clinically-inspired sonic technology, a 30-day battery and a design you choose yourself. Pick your color, bristle feel and mode below.",
+    "colorLabel": "Color",
+    "colors": {
+      "white": "Pearl White",
+      "blue": "Signature Blue",
+      "black": "Midnight Black"
+    },
+    "bristleLabel": "Bristle type",
+    "bristles": { "soft": "Soft", "medium": "Medium" },
+    "modeLabel": "Mode",
+    "modes": { "standard": "Standard", "pro": "Pro + UV sanitizing case" },
+    "packLabel": "Pack",
+    "packs": { "single": "Single brush", "family": "Family pack (3 brushes)" },
+    "buyNow": "Buy now",
+    "addToCart": "Add to cart",
+    "added": "Added ✓",
+    "perks": {
+      "shipping": "Free worldwide shipping",
+      "warranty": "2-year warranty",
+      "returns": "30-day returns",
+      "battery": "30-day battery life"
+    }
+  },
+  "reviews": {
+    "heading": "Loved by thousands of smiles",
+    "subheading": "Real feedback from real BrushIQ customers.",
+    "items": {
+      "r1": {
+        "text": "My teeth feel noticeably cleaner after just one week. The battery really does last a month.",
+        "author": "Olivia R."
+      },
+      "r2": {
+        "text": "The Pro case with UV sanitizing is such a nice touch. Feels premium and well made.",
+        "author": "Marco T."
+      },
+      "r3": {
+        "text": "Shipping was fast and the color I picked looked exactly like the preview.",
+        "author": "Hana K."
+      },
+      "r4": {
+        "text": "Bought the family pack for everyone at home — great value and the kids love the colors.",
+        "author": "David P."
+      }
+    }
+  },
+  "faq": {
+    "heading": "Frequently asked questions",
+    "subheading": "Everything you need to know before you order.",
+    "items": {
+      "q1": {
+        "question": "How long does the battery last?",
+        "answer": "A single full charge lasts up to 30 days of twice-daily brushing, depending on the mode selected."
+      },
+      "q2": {
+        "question": "Is the toothbrush waterproof?",
+        "answer": "Yes, BrushIQ is fully waterproof (IPX7) and safe to use in the shower."
+      },
+      "q3": {
+        "question": "What is included with the Pro mode?",
+        "answer": "The Pro option adds a travel case with built-in UV sanitizing, which cleans the brush head between uses."
+      },
+      "q4": {
+        "question": "How long does shipping take?",
+        "answer": "Orders ship within 1-2 business days and typically arrive within 5-9 business days depending on your location."
+      },
+      "q5": {
+        "question": "What is your return policy?",
+        "answer": "You can return your BrushIQ within 30 days of delivery for a full refund if you are not satisfied."
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Smart electric toothbrushes, designed around you.",
+    "companyHeading": "Company",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfUse": "Terms of Use",
+    "cart": "Cart",
+    "contactHeading": "Contact",
+    "rightsReserved": "All rights reserved."
+  },
+  "cart": {
+    "heading": "Your cart",
+    "emptyTitle": "Your cart is empty",
+    "emptyDescription": "Looks like you haven't added a BrushIQ yet.",
+    "continueShopping": "Continue shopping",
+    "quantity": "Qty",
+    "remove": "Remove",
+    "summary": "Order summary",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "free": "Free",
+    "total": "Total",
+    "checkout": "Proceed to checkout"
+  },
+  "checkout": {
+    "heading": "Checkout",
+    "shippingHeading": "Shipping details",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "email": "Email address",
+    "phone": "Phone number",
+    "address": "Street address",
+    "city": "City",
+    "postalCode": "Postal code",
+    "country": "Country",
+    "payNow": "Pay now",
+    "redirecting": "Redirecting to Stripe…",
+    "stripeNotice": "You will be redirected to Stripe to complete your payment securely.",
+    "orderSummary": "Order summary",
+    "total": "Total",
+    "emptyCartTitle": "Your cart is empty",
+    "backToShop": "Back to shop",
+    "errorGeneric": "Something went wrong. Please try again."
+  },
+  "checkoutSuccess": {
+    "heading": "Thank you for your order!",
+    "description": "Your payment was successful. A confirmation email is on its way to you.",
+    "backToShop": "Back to shop"
+  },
+  "checkoutCancel": {
+    "heading": "Payment cancelled",
+    "description": "Your payment was not completed. Your cart has been saved so you can try again.",
+    "tryAgain": "Try again",
+    "backToCart": "Back to cart"
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated: December 2026",
+    "intro": "This Privacy Policy explains how BrushIQ (\"we\", \"us\") collects, uses and protects your personal information when you visit brushiq.store or place an order.",
+    "sections": {
+      "s1": {
+        "heading": "Information we collect",
+        "body": "We collect the information you provide when placing an order, such as your name, email address, phone number and shipping address, as well as technical data like your browser type and IP address."
+      },
+      "s2": {
+        "heading": "Cookies and local storage",
+        "body": "We use cookies and browser local storage to remember the contents of your shopping cart and your language preference. No account or login is required to use our store."
+      },
+      "s3": {
+        "heading": "Payment processing",
+        "body": "All payments are processed securely by Stripe, Inc. We never store your full card details on our servers; Stripe handles this information in accordance with its own privacy policy."
+      },
+      "s4": {
+        "heading": "How we use your information",
+        "body": "We use your information to process and ship your order, respond to customer support requests, and improve our website and products."
+      },
+      "s5": {
+        "heading": "Sharing your information",
+        "body": "We share your information only with service providers who help us run our store, such as payment processors and shipping carriers, strictly to fulfil your order."
+      },
+      "s6": {
+        "heading": "Your rights",
+        "body": "Depending on your location, you may have the right to access, correct or delete your personal data. Contact us at support@brushiq.store to exercise these rights."
+      },
+      "s7": {
+        "heading": "Contact us",
+        "body": "If you have any questions about this Privacy Policy, please contact us at support@brushiq.store."
+      }
+    }
+  },
+  "terms": {
+    "title": "Terms of Use",
+    "lastUpdated": "Last updated: December 2026",
+    "intro": "These Terms of Use govern your access to and use of brushiq.store. By using our website, you agree to these terms.",
+    "sections": {
+      "s1": {
+        "heading": "Acceptance of terms",
+        "body": "By accessing or using brushiq.store, you agree to be bound by these Terms of Use and our Privacy Policy."
+      },
+      "s2": {
+        "heading": "Use of the website",
+        "body": "You agree to use our website only for lawful purposes and not to attempt to disrupt or compromise its security or functionality."
+      },
+      "s3": {
+        "heading": "Orders and payment",
+        "body": "All orders are subject to acceptance and availability. Prices are listed in US dollars and payments are processed securely through Stripe."
+      },
+      "s4": {
+        "heading": "Shipping and returns",
+        "body": "Estimated delivery times are provided at checkout. You may return your order within 30 days of delivery for a full refund, subject to the product being in its original condition."
+      },
+      "s5": {
+        "heading": "Intellectual property",
+        "body": "All content on this website, including the BrushIQ name, logo and product designs, is the property of BrushIQ and may not be used without permission."
+      },
+      "s6": {
+        "heading": "Limitation of liability",
+        "body": "BrushIQ shall not be liable for any indirect, incidental or consequential damages arising from the use of our website or products, to the extent permitted by law."
+      },
+      "s7": {
+        "heading": "Governing law",
+        "body": "These Terms of Use are governed by applicable consumer protection laws in the jurisdiction where you reside, without prejudice to your statutory rights."
+      },
+      "s8": {
+        "heading": "Changes to these terms",
+        "body": "We may update these Terms of Use from time to time. Continued use of the website after changes constitutes acceptance of the updated terms."
+      }
+    }
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "seo": {
+    "title": "BrushIQ — Brosse à dents électrique intelligente",
+    "description": "Composez votre propre brosse à dents électrique BrushIQ. Choisissez la couleur, le type de poils et le mode, avec livraison gratuite dans le monde entier."
+  },
+  "nav": {
+    "product": "Produit",
+    "reviews": "Avis",
+    "faq": "FAQ",
+    "cart": "Panier"
+  },
+  "product": {
+    "eyebrow": "Brosse intelligente BrushIQ",
+    "title": "Un sourire plus éclatant, pensé pour vous",
+    "description": "Technologie sonique d'inspiration clinique, autonomie de 30 jours et un design que vous choisissez vous-même. Sélectionnez votre couleur, la souplesse des poils et le mode ci-dessous.",
+    "colorLabel": "Couleur",
+    "colors": {
+      "white": "Blanc Perle",
+      "blue": "Bleu Signature",
+      "black": "Noir Minuit"
+    },
+    "bristleLabel": "Type de poils",
+    "bristles": { "soft": "Souples", "medium": "Médium" },
+    "modeLabel": "Mode",
+    "modes": { "standard": "Standard", "pro": "Pro + étui désinfectant UV" },
+    "packLabel": "Pack",
+    "packs": { "single": "Une brosse", "family": "Pack famille (3 brosses)" },
+    "buyNow": "Acheter maintenant",
+    "addToCart": "Ajouter au panier",
+    "added": "Ajouté ✓",
+    "perks": {
+      "shipping": "Livraison gratuite dans le monde entier",
+      "warranty": "Garantie 2 ans",
+      "returns": "Retours sous 30 jours",
+      "battery": "30 jours d'autonomie"
+    }
+  },
+  "reviews": {
+    "heading": "Adopté par des milliers de sourires",
+    "subheading": "De vrais avis de vrais clients BrushIQ.",
+    "items": {
+      "r1": {
+        "text": "Mes dents sont nettement plus propres après une seule semaine. La batterie tient vraiment un mois.",
+        "author": "Olivia R."
+      },
+      "r2": {
+        "text": "L'étui Pro avec désinfection UV est une excellente attention. Ça fait très qualitatif.",
+        "author": "Marco T."
+      },
+      "r3": {
+        "text": "Livraison rapide et la couleur choisie correspondait exactement à l'aperçu.",
+        "author": "Hana K."
+      },
+      "r4": {
+        "text": "J'ai acheté le pack famille pour toute la maison : excellent rapport qualité-prix et les enfants adorent les couleurs.",
+        "author": "David P."
+      }
+    }
+  },
+  "faq": {
+    "heading": "Questions fréquentes",
+    "subheading": "Tout ce qu'il faut savoir avant de commander.",
+    "items": {
+      "q1": {
+        "question": "Quelle est l'autonomie de la batterie ?",
+        "answer": "Une seule charge complète dure jusqu'à 30 jours de brossage deux fois par jour, selon le mode sélectionné."
+      },
+      "q2": {
+        "question": "La brosse est-elle étanche ?",
+        "answer": "Oui, BrushIQ est entièrement étanche (IPX7) et peut être utilisée sous la douche en toute sécurité."
+      },
+      "q3": {
+        "question": "Que comprend le mode Pro ?",
+        "answer": "L'option Pro inclut un étui de voyage avec désinfection UV intégrée, qui nettoie la tête de brosse entre les utilisations."
+      },
+      "q4": {
+        "question": "Quel est le délai de livraison ?",
+        "answer": "Les commandes sont expédiées sous 1 à 2 jours ouvrés et arrivent généralement sous 5 à 9 jours ouvrés selon votre localisation."
+      },
+      "q5": {
+        "question": "Quelle est votre politique de retour ?",
+        "answer": "Vous pouvez retourner votre BrushIQ dans les 30 jours suivant la livraison pour un remboursement intégral si vous n'êtes pas satisfait."
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Des brosses à dents électriques intelligentes, pensées pour vous.",
+    "companyHeading": "Entreprise",
+    "privacyPolicy": "Politique de confidentialité",
+    "termsOfUse": "Conditions d'utilisation",
+    "cart": "Panier",
+    "contactHeading": "Contact",
+    "rightsReserved": "Tous droits réservés."
+  },
+  "cart": {
+    "heading": "Votre panier",
+    "emptyTitle": "Votre panier est vide",
+    "emptyDescription": "Il semble que vous n'ayez pas encore ajouté de BrushIQ.",
+    "continueShopping": "Continuer mes achats",
+    "quantity": "Qté",
+    "remove": "Retirer",
+    "summary": "Résumé de la commande",
+    "subtotal": "Sous-total",
+    "shipping": "Livraison",
+    "free": "Gratuite",
+    "total": "Total",
+    "checkout": "Passer au paiement"
+  },
+  "checkout": {
+    "heading": "Paiement",
+    "shippingHeading": "Informations de livraison",
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "email": "Adresse e-mail",
+    "phone": "Numéro de téléphone",
+    "address": "Adresse",
+    "city": "Ville",
+    "postalCode": "Code postal",
+    "country": "Pays",
+    "payNow": "Payer maintenant",
+    "redirecting": "Redirection vers Stripe…",
+    "stripeNotice": "Vous allez être redirigé vers Stripe pour finaliser votre paiement en toute sécurité.",
+    "orderSummary": "Résumé de la commande",
+    "total": "Total",
+    "emptyCartTitle": "Votre panier est vide",
+    "backToShop": "Retour à la boutique",
+    "errorGeneric": "Une erreur est survenue. Veuillez réessayer."
+  },
+  "checkoutSuccess": {
+    "heading": "Merci pour votre commande !",
+    "description": "Votre paiement a été effectué avec succès. Un e-mail de confirmation va vous être envoyé.",
+    "backToShop": "Retour à la boutique"
+  },
+  "checkoutCancel": {
+    "heading": "Paiement annulé",
+    "description": "Votre paiement n'a pas abouti. Votre panier a été conservé afin que vous puissiez réessayer.",
+    "tryAgain": "Réessayer",
+    "backToCart": "Retour au panier"
+  },
+  "privacy": {
+    "title": "Politique de confidentialité",
+    "lastUpdated": "Dernière mise à jour : décembre 2026",
+    "intro": "Cette politique de confidentialité explique comment BrushIQ (« nous ») collecte, utilise et protège vos données personnelles lorsque vous visitez brushiq.store ou passez une commande.",
+    "sections": {
+      "s1": {
+        "heading": "Informations que nous collectons",
+        "body": "Nous collectons les informations que vous fournissez lors d'une commande, telles que votre nom, votre adresse e-mail, votre numéro de téléphone et votre adresse de livraison, ainsi que des données techniques comme le type de navigateur et l'adresse IP."
+      },
+      "s2": {
+        "heading": "Cookies et stockage local",
+        "body": "Nous utilisons des cookies et le stockage local du navigateur pour mémoriser le contenu de votre panier et votre préférence linguistique. Aucun compte ni connexion n'est nécessaire pour utiliser notre boutique."
+      },
+      "s3": {
+        "heading": "Traitement des paiements",
+        "body": "Tous les paiements sont traités de manière sécurisée par Stripe, Inc. Nous ne stockons jamais les données complètes de votre carte sur nos serveurs ; Stripe gère ces informations conformément à sa propre politique de confidentialité."
+      },
+      "s4": {
+        "heading": "Utilisation de vos informations",
+        "body": "Nous utilisons vos informations pour traiter et expédier votre commande, répondre aux demandes du service client et améliorer notre site et nos produits."
+      },
+      "s5": {
+        "heading": "Partage de vos informations",
+        "body": "Nous ne partageons vos informations qu'avec des prestataires qui nous aident à exploiter la boutique, tels que les processeurs de paiement et les transporteurs, strictement pour honorer votre commande."
+      },
+      "s6": {
+        "heading": "Vos droits",
+        "body": "Selon votre lieu de résidence, vous pouvez disposer d'un droit d'accès, de rectification ou de suppression de vos données personnelles. Contactez-nous à support@brushiq.store pour exercer ces droits."
+      },
+      "s7": {
+        "heading": "Nous contacter",
+        "body": "Pour toute question concernant cette politique de confidentialité, veuillez nous écrire à support@brushiq.store."
+      }
+    }
+  },
+  "terms": {
+    "title": "Conditions d'utilisation",
+    "lastUpdated": "Dernière mise à jour : décembre 2026",
+    "intro": "Ces conditions d'utilisation régissent votre accès à brushiq.store et votre utilisation du site. En utilisant notre site, vous acceptez ces conditions.",
+    "sections": {
+      "s1": {
+        "heading": "Acceptation des conditions",
+        "body": "En accédant à brushiq.store ou en l'utilisant, vous acceptez d'être lié par ces conditions d'utilisation et par notre politique de confidentialité."
+      },
+      "s2": {
+        "heading": "Utilisation du site",
+        "body": "Vous vous engagez à utiliser notre site uniquement à des fins légales et à ne pas tenter de perturber ou de compromettre sa sécurité ou son fonctionnement."
+      },
+      "s3": {
+        "heading": "Commandes et paiement",
+        "body": "Toutes les commandes sont soumises à acceptation et à disponibilité. Les prix sont indiqués en dollars américains et les paiements sont traités en toute sécurité via Stripe."
+      },
+      "s4": {
+        "heading": "Livraison et retours",
+        "body": "Les délais de livraison estimés sont indiqués lors du paiement. Vous pouvez retourner votre commande dans les 30 jours suivant la livraison pour un remboursement intégral, sous réserve que le produit soit dans son état d'origine."
+      },
+      "s5": {
+        "heading": "Propriété intellectuelle",
+        "body": "Tout le contenu de ce site, y compris le nom BrushIQ, le logo et les designs de produits, est la propriété de BrushIQ et ne peut être utilisé sans autorisation."
+      },
+      "s6": {
+        "heading": "Limitation de responsabilité",
+        "body": "BrushIQ ne pourra être tenu responsable des dommages indirects, accessoires ou consécutifs résultant de l'utilisation de notre site ou de nos produits, dans la mesure permise par la loi."
+      },
+      "s7": {
+        "heading": "Droit applicable",
+        "body": "Ces conditions d'utilisation sont régies par les lois de protection des consommateurs applicables dans votre juridiction de résidence, sans préjudice de vos droits légaux."
+      },
+      "s8": {
+        "heading": "Modifications des présentes conditions",
+        "body": "Nous pouvons mettre à jour ces conditions d'utilisation de temps à autre. La poursuite de l'utilisation du site après ces modifications vaut acceptation des conditions mises à jour."
+      }
+    }
+  }
+}
