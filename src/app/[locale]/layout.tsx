@@ -6,6 +6,7 @@ import { notFound } from "next/navigation";
 import { routing, locales } from "@/i18n/routing";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import AnchorScrollHandler from "@/components/AnchorScrollHandler";
 import "../globals.css";
 
 const hanken = Hanken_Grotesk({
@@ -81,6 +82,7 @@ export default async function LocaleLayout({
     <html lang={locale} className={hanken.variable}>
       <body className="min-h-screen bg-white font-sans text-slate-900 antialiased">
         <NextIntlClientProvider>
+          <AnchorScrollHandler />
           <Header />
           <main>{children}</main>
           <Footer />

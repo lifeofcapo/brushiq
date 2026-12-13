@@ -9,6 +9,9 @@ interface CheckoutBody {
   locale: string;
 }
 
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const PHONE_RE = /^\+?[0-9 ()-]{7,20}$/;
+
 const PRODUCT_LABELS: Record<string, string> = {
   white: "White",
   blue: "Blue",
@@ -29,8 +32,29 @@ export async function POST(req: NextRequest) {
     if (!items || items.length === 0) {
       return NextResponse.json({ error: "empty_cart" }, { status: 400 });
     }
-    if (!shipping?.email || !shipping?.firstName || !shipping?.lastName || !shipping?.phone) {
-      return NextResponse.json({ error: "missing_shipping_details" }, { status: 400 });
+
+    const requiredFields: (keyof ShippingDetails)[] = [
+      "firstName",
+      "lastName",
+      "email",
+      "phone",
+      "address",
+      "city",
+      "postalCode",
+      "country",
+    ];
+    const missingField = requiredFields.find((field) => !shipping?.[field]?.toString().trim());
+    if (missingField) {
+      return NextResponse.json(
+        { error: "missing_shipping_details", field: missingField },
+        { status: 400 }
+      );
+    }
+    if (!EMAIL_RE.test(shipping.email.trim())) {
+      return NextResponse.json({ error: "invalid_email", field: "email" }, { status: 400 });
+    }
+    if (!PHONE_RE.test(shipping.phone.trim())) {
+      return NextResponse.json({ error: "invalid_phone", field: "phone" }, { status: 400 });
     }
 
     const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? req.nextUrl.origin;
@@ -74,6 +98,7 @@ export async function POST(req: NextRequest) {
         city: shipping.city,
         postalCode: shipping.postalCode,
         country: shipping.country,
+        orderNote: (shipping.orderNote ?? "").slice(0, 500),
         locale,
       },
     });

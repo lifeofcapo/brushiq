@@ -21,7 +21,49 @@ const emptyDetails: ShippingDetails = {
   city: "",
   postalCode: "",
   country: "",
+  orderNote: "",
 };
+
+type FieldErrors = Partial<Record<keyof ShippingDetails, string>>;
+
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+// Loose international phone check: optional leading +, 7-15 digits, spaces/
+// dashes/parentheses allowed. Good enough for client-side validation; Stripe
+// still owns the actual payment/identity checks.
+const PHONE_RE = /^\+?[0-9 ()-]{7,20}$/;
+
+function validate(
+  details: ShippingDetails,
+  t: ReturnType<typeof useTranslations>
+): FieldErrors {
+  const errors: FieldErrors = {};
+  const required: (keyof ShippingDetails)[] = [
+    "firstName",
+    "lastName",
+    "email",
+    "phone",
+    "address",
+    "city",
+    "postalCode",
+    "country",
+  ];
+
+  for (const field of required) {
+    if (!details[field] || !details[field]!.trim()) {
+      errors[field] = t("validation.required");
+    }
+  }
+
+  if (!errors.email && !EMAIL_RE.test(details.email.trim())) {
+    errors.email = t("validation.invalidEmail");
+  }
+
+  if (!errors.phone && !PHONE_RE.test(details.phone.trim())) {
+    errors.phone = t("validation.invalidPhone");
+  }
+
+  return errors;
+}
 
 export default function CheckoutForm() {
   const t = useTranslations("checkout");
@@ -30,18 +72,29 @@ export default function CheckoutForm() {
   const totalCents = useCartStore((s) => s.totalCents());
   const [mounted, setMounted] = useState(false);
   const [details, setDetails] = useState<ShippingDetails>(emptyDetails);
+  const [errors, setErrors] = useState<FieldErrors>({});
   const [loading, setLoading] = useState(false);
-  const [error, setError] = useState<string | null>(null);
+  const [formError, setFormError] = useState<string | null>(null);
 
   useEffect(() => setMounted(true), []);
 
   function update<K extends keyof ShippingDetails>(key: K, value: ShippingDetails[K]) {
     setDetails((prev) => ({ ...prev, [key]: value }));
+    if (errors[key]) {
+      setErrors((prev) => ({ ...prev, [key]: undefined }));
+    }
   }
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
-    setError(null);
+    setFormError(null);
+
+    const fieldErrors = validate(details, t);
+    setErrors(fieldErrors);
+    if (Object.keys(fieldErrors).length > 0) {
+      return;
+    }
+
     setLoading(true);
     try {
       const res = await fetch("/api/checkout", {
@@ -55,7 +108,7 @@ export default function CheckoutForm() {
       }
       window.location.href = data.url;
     } catch {
-      setError(t("errorGeneric"));
+      setFormError(t("errorGeneric"));
       setLoading(false);
     }
   }
@@ -75,12 +128,18 @@ export default function CheckoutForm() {
     );
   }
 
+  function fieldClass(key: keyof ShippingDetails) {
+    return `mt-1 w-full rounded-lg border px-3 py-2 ${
+      errors[key] ? "border-red-400 focus:border-red-500" : "border-slate-200"
+    }`;
+  }
+
   return (
     <div className="container-page py-12">
       <h1 className="text-2xl font-extrabold text-slate-900 sm:text-3xl">{t("heading")}</h1>
 
       <div className="mt-8 grid gap-10 lg:grid-cols-3">
-        <form onSubmit={handleSubmit} className="card space-y-4 lg:col-span-2">
+        <form onSubmit={handleSubmit} noValidate className="card space-y-4 lg:col-span-2">
           <h2 className="text-lg font-bold text-slate-900">{t("shippingHeading")}</h2>
 
           <div className="grid gap-4 sm:grid-cols-2">
@@ -90,11 +149,12 @@ export default function CheckoutForm() {
               </label>
               <input
                 id="firstName"
-                required
                 value={details.firstName}
                 onChange={(e) => update("firstName", e.target.value)}
-                className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2"
+                className={fieldClass("firstName")}
+                aria-invalid={Boolean(errors.firstName)}
               />
+              {errors.firstName && <p className="mt-1 text-xs text-red-500">{errors.firstName}</p>}
             </div>
             <div>
               <label className="text-sm font-medium text-slate-700" htmlFor="lastName">
@@ -102,11 +162,12 @@ export default function CheckoutForm() {
               </label>
               <input
                 id="lastName"
-                required
                 value={details.lastName}
                 onChange={(e) => update("lastName", e.target.value)}
-                className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2"
+                className={fieldClass("lastName")}
+                aria-invalid={Boolean(errors.lastName)}
               />
+              {errors.lastName && <p className="mt-1 text-xs text-red-500">{errors.lastName}</p>}
             </div>
           </div>
 
@@ -117,11 +178,12 @@ export default function CheckoutForm() {
             <input
               id="email"
               type="email"
-              required
               value={details.email}
               onChange={(e) => update("email", e.target.value)}
-              className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2"
+              className={fieldClass("email")}
+              aria-invalid={Boolean(errors.email)}
             />
+            {errors.email && <p className="mt-1 text-xs text-red-500">{errors.email}</p>}
           </div>
 
           <div>
@@ -131,11 +193,12 @@ export default function CheckoutForm() {
             <input
               id="phone"
               type="tel"
-              required
               value={details.phone}
               onChange={(e) => update("phone", e.target.value)}
-              className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2"
+              className={fieldClass("phone")}
+              aria-invalid={Boolean(errors.phone)}
             />
+            {errors.phone && <p className="mt-1 text-xs text-red-500">{errors.phone}</p>}
           </div>
 
           <div>
@@ -144,11 +207,12 @@ export default function CheckoutForm() {
             </label>
             <input
               id="address"
-              required
               value={details.address}
               onChange={(e) => update("address", e.target.value)}
-              className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2"
+              className={fieldClass("address")}
+              aria-invalid={Boolean(errors.address)}
             />
+            {errors.address && <p className="mt-1 text-xs text-red-500">{errors.address}</p>}
           </div>
 
           <div className="grid gap-4 sm:grid-cols-3">
@@ -158,11 +222,12 @@ export default function CheckoutForm() {
               </label>
               <input
                 id="city"
-                required
                 value={details.city}
                 onChange={(e) => update("city", e.target.value)}
-                className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2"
+                className={fieldClass("city")}
+                aria-invalid={Boolean(errors.city)}
               />
+              {errors.city && <p className="mt-1 text-xs text-red-500">{errors.city}</p>}
             </div>
             <div>
               <label className="text-sm font-medium text-slate-700" htmlFor="postalCode">
@@ -170,11 +235,14 @@ export default function CheckoutForm() {
               </label>
               <input
                 id="postalCode"
-                required
                 value={details.postalCode}
                 onChange={(e) => update("postalCode", e.target.value)}
-                className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2"
+                className={fieldClass("postalCode")}
+                aria-invalid={Boolean(errors.postalCode)}
               />
+              {errors.postalCode && (
+                <p className="mt-1 text-xs text-red-500">{errors.postalCode}</p>
+              )}
             </div>
             <div>
               <label className="text-sm font-medium text-slate-700" htmlFor="country">
@@ -182,15 +250,30 @@ export default function CheckoutForm() {
               </label>
               <input
                 id="country"
-                required
                 value={details.country}
                 onChange={(e) => update("country", e.target.value)}
-                className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2"
+                className={fieldClass("country")}
+                aria-invalid={Boolean(errors.country)}
               />
+              {errors.country && <p className="mt-1 text-xs text-red-500">{errors.country}</p>}
             </div>
           </div>
 
-          {error && <p className="text-sm text-red-500">{error}</p>}
+          <div>
+            <label className="text-sm font-medium text-slate-700" htmlFor="orderNote">
+              {t("orderNoteLabel")}
+            </label>
+            <textarea
+              id="orderNote"
+              rows={3}
+              value={details.orderNote}
+              onChange={(e) => update("orderNote", e.target.value)}
+              placeholder={t("orderNotePlaceholder")}
+              className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2"
+            />
+          </div>
+
+          {formError && <p className="text-sm text-red-500">{formError}</p>}
 
           <button type="submit" disabled={loading} className="btn-primary w-full">
             {loading ? t("redirecting") : t("payNow")}
@@ -203,9 +286,7 @@ export default function CheckoutForm() {
           <ul className="mt-4 space-y-3 text-sm text-slate-600">
             {items.map((item) => (
               <li key={item.id} className="flex justify-between">
-                <span>
-                  BrushIQ × {item.quantity}
-                </span>
+                <span>BrushIQ × {item.quantity}</span>
                 <span>{formatPrice(item.unitPriceCents * item.quantity, locale)}</span>
               </li>
             ))}

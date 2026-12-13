@@ -7,7 +7,8 @@
     "product": "Produkt",
     "reviews": "Opinie",
     "faq": "FAQ",
-    "cart": "Koszyk"
+    "cart": "Koszyk",
+    "products": "Produkty"
   },
   "product": {
     "eyebrow": "Inteligentna szczoteczka BrushIQ",
@@ -20,7 +21,10 @@
       "black": "Czerń Midnight"
     },
     "bristleLabel": "Rodzaj włosia",
-    "bristles": { "soft": "Miękkie", "medium": "Średnie" },
+    "bristles": {
+      "soft": "Miękkie",
+      "medium": "Średnie"
+    },
     "modeLabel": "Tryb",
     "modes": {
       "standard": "Standardowy",
@@ -39,6 +43,30 @@
       "warranty": "2 lata gwarancji",
       "returns": "30 dni na zwrot",
       "battery": "30 dni pracy na baterii"
+    },
+    "detailedHeading": "Dlaczego ludzie przechodzą na BrushIQ",
+    "detailedParagraphs": {
+      "p1": "BrushIQ łączy precyzyjny silnik soniczny z uchwytem zaprojektowanym tak, jak naprawdę trzyma się szczoteczkę do zębów, dzięki czemu dłuższe szczotkowanie pozostaje wygodne, a nie męczące. Każda BrushIQ trafia do Ciebie w pełni zmontowana i naładowana, gotowa do użycia od razu po dostawie.",
+      "p2": "W środku bezszczotkowy silnik wykonuje do 40 000 ruchów na minutę, pozostając jednocześnie na tyle cichym, by używać go wcześnie rano bez budzenia domowników. Szczelna obudowa jest w pełni zanurzalna, więc parujący prysznic nie stanowi żadnego problemu."
+    },
+    "specsHeading": "Specyfikacja",
+    "specs": {
+      "s1": {
+        "label": "Czas pracy baterii",
+        "value": "Do 30 dni na jednym ładowaniu"
+      },
+      "s2": {
+        "label": "Ładowanie",
+        "value": "USB-C, pełne ładowanie w 2 godziny"
+      },
+      "s3": {
+        "label": "Wodoodporność",
+        "value": "IPX7 — bezpieczna pod prysznicem"
+      },
+      "s4": {
+        "label": "Waga",
+        "value": "Ok. 95 g (sam uchwyt)"
+      }
     }
   },
   "reviews": {
@@ -60,6 +88,14 @@
       "r4": {
         "text": "Kupiłem zestaw rodzinny dla całego domu — świetny stosunek jakości do ceny, a dzieci uwielbiają kolory.",
         "author": "David P."
+      },
+      "r5": {
+        "text": "Przeszłam ze szczoteczki manualnej i szczerze żałuję, że nie zrobiłam tego wcześniej. Etui podróżne w trybie Pro jest genialne.",
+        "author": "Priya S."
+      },
+      "r6": {
+        "text": "Cicha, wygodna w trzymaniu, a prostota bez aplikacji to prawdziwa ulga. Polecam każdemu.",
+        "author": "Tom B."
       }
     }
   },
@@ -130,7 +166,14 @@
     "total": "Razem",
     "emptyCartTitle": "Twój koszyk jest pusty",
     "backToShop": "Wróć do sklepu",
-    "errorGeneric": "Coś poszło nie tak. Spróbuj ponownie."
+    "errorGeneric": "Coś poszło nie tak. Spróbuj ponownie.",
+    "orderNoteLabel": "Notatka do zamówienia (opcjonalnie)",
+    "orderNotePlaceholder": "Instrukcje dostawy, wiadomość na prezent lub cokolwiek innego, co powinniśmy wiedzieć…",
+    "validation": {
+      "required": "To pole jest wymagane.",
+      "invalidEmail": "Podaj prawidłowy adres e-mail.",
+      "invalidPhone": "Podaj prawidłowy numer telefonu."
+    }
   },
   "checkoutSuccess": {
     "heading": "Dziękujemy za zamówienie!",
@@ -214,6 +257,37 @@
       "s8": {
         "heading": "Zmiany niniejszych warunków",
         "body": "Możemy od czasu do czasu aktualizować niniejsze Warunki korzystania. Dalsze korzystanie ze strony po wprowadzeniu zmian oznacza akceptację zaktualizowanych warunków."
+      }
+    }
+  },
+  "products": {
+    "seoTitle": "Sklep BrushIQ — Wszystkie edycje",
+    "seoDescription": "Zobacz wszystkie edycje BrushIQ: Błękit Signature, Perłowa biel, Czerń Midnight oraz zestaw rodzinny. Darmowa wysyłka na całym świecie przy każdym zamówieniu.",
+    "heading": "Sklep BrushIQ",
+    "subheading": "Wybierz edycję pasującą do Twojej rutyny — każda szczoteczka pozostaje w pełni konfigurowalna w kolejnym kroku.",
+    "viewDetails": "Zobacz szczegóły",
+    "startingFrom": "Od",
+    "backToProducts": "Wróć do wszystkich produktów",
+    "items": {
+      "signature-blue": {
+        "name": "BrushIQ Błękit Signature",
+        "tagline": "Nasz najchętniej wybierany kolor, z trybem Standardowym w zestawie.",
+        "description": "BrushIQ Błękit Signature to edycja, od której zaczyna większość klientów: wyrazisty niebieski uchwyt, miękkie włosie domyślnie i wszystkie opcje nadal w pełni konfigurowalne przed płatnością."
+      },
+      "pearl-white": {
+        "name": "BrushIQ Perłowa biel",
+        "tagline": "Czysty, minimalistyczny wygląd pasujący do każdej łazienki.",
+        "description": "BrushIQ Perłowa biel wnosi delikatny, minimalistyczny wygląd do Twojej łazienki, bez żadnych kompromisów w sonicznej wydajności wspólnej dla całej gamy BrushIQ."
+      },
+      "midnight-black": {
+        "name": "BrushIQ Czerń Midnight",
+        "tagline": "Elegantsze, matowe wykończenie dla bardziej dyskretnego wyglądu.",
+        "description": "BrushIQ Czerń Midnight łączy matowe, stonowane wykończenie z tym samym precyzyjnym silnikiem sonicznym, który znajdziesz w całej gamie BrushIQ."
+      },
+      "family-pack": {
+        "name": "BrushIQ Zestaw rodzinny",
+        "tagline": "Trzy szczoteczki, jedno zamówienie — idealne dla całego domu.",
+        "description": "Zestaw rodzinny BrushIQ to trzy szczoteczki w lepszej cenie jednostkowej, z których każda pozostaje konfigurowalna pod względem koloru, rodzaju włosia i trybu."
       }
     }
   }

@@ -7,7 +7,8 @@
     "product": "Prodotto",
     "reviews": "Recensioni",
     "faq": "FAQ",
-    "cart": "Carrello"
+    "cart": "Carrello",
+    "products": "Prodotti"
   },
   "product": {
     "eyebrow": "Spazzolino smart BrushIQ",
@@ -20,7 +21,10 @@
       "black": "Nero Mezzanotte"
     },
     "bristleLabel": "Tipo di setole",
-    "bristles": { "soft": "Morbide", "medium": "Medie" },
+    "bristles": {
+      "soft": "Morbide",
+      "medium": "Medie"
+    },
     "modeLabel": "Modalità",
     "modes": {
       "standard": "Standard",
@@ -39,6 +43,30 @@
       "warranty": "2 anni di garanzia",
       "returns": "Reso entro 30 giorni",
       "battery": "30 giorni di autonomia"
+    },
+    "detailedHeading": "Perché si passa a BrushIQ",
+    "detailedParagraphs": {
+      "p1": "BrushIQ abbina un motore sonico di precisione a un manico pensato in base a come si impugna davvero uno spazzolino, così le sessioni più lunghe restano comode invece che faticose. Ogni BrushIQ arriva già montato e carico, pronto all'uso non appena arriva.",
+      "p2": "All'interno, un motore brushless genera fino a 40.000 movimenti al minuto, restando comunque abbastanza silenzioso da poterlo usare presto al mattino senza svegliare nessuno. Il corpo sigillato è completamente immergibile, quindi nessun problema sotto una doccia a vapore."
+    },
+    "specsHeading": "Specifiche",
+    "specs": {
+      "s1": {
+        "label": "Autonomia batteria",
+        "value": "Fino a 30 giorni per carica"
+      },
+      "s2": {
+        "label": "Ricarica",
+        "value": "USB-C, carica completa in 2 ore"
+      },
+      "s3": {
+        "label": "Resistenza all'acqua",
+        "value": "IPX7 — sicuro sotto la doccia"
+      },
+      "s4": {
+        "label": "Peso",
+        "value": "Circa 95 g (solo manico)"
+      }
     }
   },
   "reviews": {
@@ -60,6 +88,14 @@
       "r4": {
         "text": "Ho preso la confezione famiglia per tutti in casa: ottimo rapporto qualità-prezzo e ai bambini piacciono i colori.",
         "author": "David P."
+      },
+      "r5": {
+        "text": "Sono passata da uno spazzolino manuale e sinceramente avrei voluto farlo anni fa. La custodia da viaggio della modalità Pro è fantastica.",
+        "author": "Priya S."
+      },
+      "r6": {
+        "text": "Silenzioso, comodo da tenere in mano, e la semplicità senza app è una boccata d'aria fresca. Lo consiglierei a chiunque.",
+        "author": "Tom B."
       }
     }
   },
@@ -130,7 +166,14 @@
     "total": "Totale",
     "emptyCartTitle": "Il tuo carrello è vuoto",
     "backToShop": "Torna al negozio",
-    "errorGeneric": "Qualcosa è andato storto. Riprova."
+    "errorGeneric": "Qualcosa è andato storto. Riprova.",
+    "orderNoteLabel": "Nota all'ordine (facoltativo)",
+    "orderNotePlaceholder": "Istruzioni per la consegna, messaggio regalo, qualsiasi altra cosa da sapere…",
+    "validation": {
+      "required": "Questo campo è obbligatorio.",
+      "invalidEmail": "Inserisci un indirizzo email valido.",
+      "invalidPhone": "Inserisci un numero di telefono valido."
+    }
   },
   "checkoutSuccess": {
     "heading": "Grazie per il tuo ordine!",
@@ -214,6 +257,37 @@
       "s8": {
         "heading": "Modifiche ai presenti termini",
         "body": "Potremmo aggiornare periodicamente questi Termini di utilizzo. L'uso continuato del sito dopo le modifiche costituisce accettazione dei termini aggiornati."
+      }
+    }
+  },
+  "products": {
+    "seoTitle": "Negozio BrushIQ — Tutte le edizioni",
+    "seoDescription": "Scopri tutte le edizioni BrushIQ: Blu Signature, Bianco Perla, Nero Mezzanotte e il pacchetto famiglia. Spedizione gratuita in tutto il mondo su ogni ordine.",
+    "heading": "Negozio BrushIQ",
+    "subheading": "Scegli l'edizione più adatta alla tua routine — ogni spazzolino resta completamente personalizzabile al passaggio successivo.",
+    "viewDetails": "Vedi i dettagli",
+    "startingFrom": "Da",
+    "backToProducts": "Torna a tutti i prodotti",
+    "items": {
+      "signature-blue": {
+        "name": "BrushIQ Blu Signature",
+        "tagline": "Il nostro colore più venduto, con la modalità Standard inclusa.",
+        "description": "Il BrushIQ Blu Signature è l'edizione da cui partono la maggior parte dei clienti: un manico blu brillante, setole morbide di default, e tutte le opzioni restano personalizzabili prima del pagamento."
+      },
+      "pearl-white": {
+        "name": "BrushIQ Bianco Perla",
+        "tagline": "Un look pulito e minimale adatto a qualsiasi bagno.",
+        "description": "Il BrushIQ Bianco Perla porta un look morbido e minimale sul tuo lavandino, senza rinunciare alle prestazioni soniche condivise da tutta la gamma BrushIQ."
+      },
+      "midnight-black": {
+        "name": "BrushIQ Nero Mezzanotte",
+        "tagline": "Una finitura opaca ed elegante per un look più discreto.",
+        "description": "Il BrushIQ Nero Mezzanotte unisce una finitura opaca e discreta allo stesso motore sonico di precisione presente in tutta la gamma BrushIQ."
+      },
+      "family-pack": {
+        "name": "BrushIQ Confezione Famiglia",
+        "tagline": "Tre spazzolini, un solo ordine — ideale per tutta la famiglia.",
+        "description": "La Confezione Famiglia BrushIQ include tre spazzolini a un prezzo unitario migliore, ciascuno personalizzabile per colore, tipo di setole e modalità."
       }
     }
   }

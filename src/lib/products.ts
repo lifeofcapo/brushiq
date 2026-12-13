@@ -40,3 +40,47 @@ export const defaultSelection: ProductSelection = {
   mode: "standard",
   pack: "single",
 };
+
+/**
+ * "Collection" catalog, similar to Shopify's product listing pages.
+ * Each slug gets its own SEO-friendly URL (/products/[slug]) with its
+ * own metadata, while reusing the single configurable BrushIQ product
+ * underneath with a different starting selection.
+ */
+export interface CatalogEntry {
+  slug: string;
+  initialSelection: ProductSelection;
+  /** File name (without extension) under /public/images/products/ */
+  imageKey: string;
+}
+
+export const catalog: CatalogEntry[] = [
+  {
+    slug: "signature-blue",
+    initialSelection: { color: "blue", bristle: "soft", mode: "standard", pack: "single" },
+    imageKey: "brushiq-blue",
+  },
+  {
+    slug: "pearl-white",
+    initialSelection: { color: "white", bristle: "soft", mode: "standard", pack: "single" },
+    imageKey: "brushiq-white",
+  },
+  {
+    slug: "midnight-black",
+    initialSelection: { color: "black", bristle: "medium", mode: "pro", pack: "single" },
+    imageKey: "brushiq-black",
+  },
+  {
+    slug: "family-pack",
+    initialSelection: { color: "blue", bristle: "soft", mode: "standard", pack: "family" },
+    imageKey: "brushiq-family",
+  },
+];
+
+export function getCatalogEntry(slug: string): CatalogEntry | undefined {
+  return catalog.find((entry) => entry.slug === slug);
+}
+
+export function imageKeyForColor(color: ColorOptionId): string {
+  return `brushiq-${color}`;
+}

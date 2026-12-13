@@ -7,7 +7,8 @@
     "product": "Produto",
     "reviews": "Avaliações",
     "faq": "Perguntas frequentes",
-    "cart": "Carrinho"
+    "cart": "Carrinho",
+    "products": "Produtos"
   },
   "product": {
     "eyebrow": "Escova inteligente BrushIQ",
@@ -20,9 +21,15 @@
       "black": "Preto Meia-Noite"
     },
     "bristleLabel": "Tipo de cerdas",
-    "bristles": { "soft": "Macias", "medium": "Médias" },
+    "bristles": {
+      "soft": "Macias",
+      "medium": "Médias"
+    },
     "modeLabel": "Modo",
-    "modes": { "standard": "Padrão", "pro": "Pro + estojo desinfetante UV" },
+    "modes": {
+      "standard": "Padrão",
+      "pro": "Pro + estojo desinfetante UV"
+    },
     "packLabel": "Pacote",
     "packs": {
       "single": "Escova individual",
@@ -36,6 +43,30 @@
       "warranty": "2 anos de garantia",
       "returns": "Devolução em 30 dias",
       "battery": "30 dias de bateria"
+    },
+    "detailedHeading": "Porque é que as pessoas mudam para a BrushIQ",
+    "detailedParagraphs": {
+      "p1": "A BrushIQ combina um motor sónico de precisão com um cabo pensado para a forma como se segura realmente uma escova de dentes, para que as sessões mais longas continuem confortáveis em vez de cansativas. Cada BrushIQ chega totalmente montada e carregada, pronta a usar assim que é recebida.",
+      "p2": "No interior, um motor sem escovas gera até 40.000 movimentos por minuto, mantendo-se suficientemente silencioso para ser usado de manhã cedo sem acordar ninguém. O corpo selado é totalmente submersível, por isso não há motivo de preocupação num duche com vapor."
+    },
+    "specsHeading": "Especificações",
+    "specs": {
+      "s1": {
+        "label": "Autonomia da bateria",
+        "value": "Até 30 dias por carga"
+      },
+      "s2": {
+        "label": "Carregamento",
+        "value": "USB-C, carga completa em 2 horas"
+      },
+      "s3": {
+        "label": "Resistência à água",
+        "value": "IPX7 — segura no duche"
+      },
+      "s4": {
+        "label": "Peso",
+        "value": "Aprox. 95 g (apenas o cabo)"
+      }
     }
   },
   "reviews": {
@@ -57,6 +88,14 @@
       "r4": {
         "text": "Comprei o pacote família para toda a casa — ótimo custo-benefício e as crianças adoram as cores.",
         "author": "David P."
+      },
+      "r5": {
+        "text": "Troquei de uma escova manual e sinceramente gostava de ter feito isso há anos. O estojo de viagem do modo Pro é excelente.",
+        "author": "Priya S."
+      },
+      "r6": {
+        "text": "Silenciosa, confortável de segurar, e a simplicidade sem aplicação é um alívio. Recomendaria a qualquer pessoa.",
+        "author": "Tom B."
       }
     }
   },
@@ -127,7 +166,14 @@
     "total": "Total",
     "emptyCartTitle": "O seu carrinho está vazio",
     "backToShop": "Voltar à loja",
-    "errorGeneric": "Algo correu mal. Por favor, tente novamente."
+    "errorGeneric": "Algo correu mal. Por favor, tente novamente.",
+    "orderNoteLabel": "Nota da encomenda (opcional)",
+    "orderNotePlaceholder": "Instruções de entrega, mensagem de presente, ou qualquer outra coisa que devamos saber…",
+    "validation": {
+      "required": "Este campo é obrigatório.",
+      "invalidEmail": "Introduza um endereço de email válido.",
+      "invalidPhone": "Introduza um número de telefone válido."
+    }
   },
   "checkoutSuccess": {
     "heading": "Obrigado pela sua encomenda!",
@@ -211,6 +257,37 @@
       "s8": {
         "heading": "Alterações a estes termos",
         "body": "Podemos atualizar estes Termos de Utilização periodicamente. A utilização continuada do site após alterações constitui aceitação dos termos atualizados."
+      }
+    }
+  },
+  "products": {
+    "seoTitle": "Loja BrushIQ — Todas as edições",
+    "seoDescription": "Veja todas as edições BrushIQ: Azul Signature, Branco Pérola, Preto Meia-Noite e o Pacote Família. Envio grátis para todo o mundo em cada encomenda.",
+    "heading": "Loja BrushIQ",
+    "subheading": "Escolha a edição que melhor se adapta à sua rotina — cada escova continua totalmente personalizável no passo seguinte.",
+    "viewDetails": "Ver detalhes",
+    "startingFrom": "A partir de",
+    "backToProducts": "Voltar a todos os produtos",
+    "items": {
+      "signature-blue": {
+        "name": "BrushIQ Azul Signature",
+        "tagline": "A nossa cor mais vendida, com o modo Padrão incluído.",
+        "description": "A BrushIQ Azul Signature é a edição com que a maioria dos clientes começa: um cabo azul marcante, cerdas macias por predefinição, e todas as opções continuam totalmente personalizáveis antes do checkout."
+      },
+      "pearl-white": {
+        "name": "BrushIQ Branco Pérola",
+        "tagline": "Um visual limpo e minimalista que combina com qualquer casa de banho.",
+        "description": "A BrushIQ Branco Pérola traz um visual suave e minimalista para a sua casa de banho, sem abdicar do desempenho sónico partilhado por toda a gama BrushIQ."
+      },
+      "midnight-black": {
+        "name": "BrushIQ Preto Meia-Noite",
+        "tagline": "Um acabamento fosco e elegante para um visual mais discreto.",
+        "description": "A BrushIQ Preto Meia-Noite combina um acabamento fosco e discreto com o mesmo motor sónico de precisão presente em toda a gama BrushIQ."
+      },
+      "family-pack": {
+        "name": "BrushIQ Pacote Família",
+        "tagline": "Três escovas, uma só encomenda — ideal para toda a casa.",
+        "description": "O Pacote Família BrushIQ junta três escovas a um melhor preço por unidade, cada uma personalizável em cor, tipo de cerdas e modo."
       }
     }
   }

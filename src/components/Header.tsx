@@ -1,6 +1,6 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useTranslations, useLocale } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { useCartStore } from "@/lib/cart-store";
 import { useEffect, useState } from "react";
@@ -8,6 +8,7 @@ import LanguageSwitcher from "./LanguageSwitcher";
 
 export default function Header() {
   const t = useTranslations("nav");
+  const locale = useLocale();
   const totalQuantity = useCartStore((s) => s.totalQuantity());
   const [mounted, setMounted] = useState(false);
 
@@ -21,14 +22,17 @@ export default function Header() {
           <span className="text-lg tracking-tight">BrushIQ</span>
         </Link>
 
-        <nav className="hidden items-center gap-6 text-sm font-medium text-slate-600 md:flex">
-          <Link href="/" className="hover:text-brand-blue">
+        <nav className="hidden items-center gap-8 text-base font-medium text-slate-700 md:flex">
+          <Link href="/products" className="nav-link hover:text-brand-blue">
+            {t("products")}
+          </Link>
+          <Link href="/" className="nav-link hover:text-brand-blue">
             {t("product")}
           </Link>
-          <a href="#reviews" className="hover:text-brand-blue">
+          <a href={`/${locale}#reviews`} className="nav-link hover:text-brand-blue">
             {t("reviews")}
           </a>
-          <a href="#faq" className="hover:text-brand-blue">
+          <a href={`/${locale}#faq`} className="nav-link hover:text-brand-blue">
             {t("faq")}
           </a>
         </nav>

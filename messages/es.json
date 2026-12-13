@@ -7,7 +7,8 @@
     "product": "Producto",
     "reviews": "Opiniones",
     "faq": "Preguntas frecuentes",
-    "cart": "Carrito"
+    "cart": "Carrito",
+    "products": "Productos"
   },
   "product": {
     "eyebrow": "Cepillo inteligente BrushIQ",
@@ -20,14 +21,20 @@
       "black": "Negro Medianoche"
     },
     "bristleLabel": "Tipo de cerdas",
-    "bristles": { "soft": "Suaves", "medium": "Medias" },
+    "bristles": {
+      "soft": "Suaves",
+      "medium": "Medias"
+    },
     "modeLabel": "Modo",
     "modes": {
       "standard": "Estándar",
       "pro": "Pro + estuche desinfectante UV"
     },
     "packLabel": "Pack",
-    "packs": { "single": "Un cepillo", "family": "Pack familiar (3 cepillos)" },
+    "packs": {
+      "single": "Un cepillo",
+      "family": "Pack familiar (3 cepillos)"
+    },
     "buyNow": "Comprar ahora",
     "addToCart": "Añadir al carrito",
     "added": "Añadido ✓",
@@ -36,6 +43,30 @@
       "warranty": "2 años de garantía",
       "returns": "Devoluciones en 30 días",
       "battery": "30 días de batería"
+    },
+    "detailedHeading": "Por qué la gente cambia a BrushIQ",
+    "detailedParagraphs": {
+      "p1": "BrushIQ combina un motor sónico de precisión con un mango diseñado según cómo se sostiene realmente un cepillo, para que las sesiones más largas sigan siendo cómodas en lugar de cansadas. Cada BrushIQ llega totalmente montado y cargado, listo para usar nada más recibirlo.",
+      "p2": "Por dentro, un motor sin escobillas impulsa hasta 40.000 movimientos por minuto, manteniéndose lo bastante silencioso para usarlo temprano por la mañana sin despertar a nadie. El cuerpo sellado es totalmente sumergible, así que no hay de qué preocuparse en una ducha con vapor."
+    },
+    "specsHeading": "Especificaciones",
+    "specs": {
+      "s1": {
+        "label": "Duración de la batería",
+        "value": "Hasta 30 días por carga"
+      },
+      "s2": {
+        "label": "Carga",
+        "value": "USB-C, carga completa en 2 horas"
+      },
+      "s3": {
+        "label": "Resistencia al agua",
+        "value": "IPX7 — segura en la ducha"
+      },
+      "s4": {
+        "label": "Peso",
+        "value": "Aprox. 95 g (solo el mango)"
+      }
     }
   },
   "reviews": {
@@ -57,6 +88,14 @@
       "r4": {
         "text": "Compré el pack familiar para toda la casa: muy buena relación calidad-precio y a los niños les encantan los colores.",
         "author": "David P."
+      },
+      "r5": {
+        "text": "Cambié de un cepillo manual y sinceramente ojalá lo hubiera hecho años antes. El estuche de viaje del modo Pro es genial.",
+        "author": "Priya S."
+      },
+      "r6": {
+        "text": "Silencioso, cómodo de sujetar, y la sencillez sin aplicación es un alivio. Lo recomendaría a cualquiera.",
+        "author": "Tom B."
       }
     }
   },
@@ -127,7 +166,14 @@
     "total": "Total",
     "emptyCartTitle": "Tu carrito está vacío",
     "backToShop": "Volver a la tienda",
-    "errorGeneric": "Algo salió mal. Por favor, inténtalo de nuevo."
+    "errorGeneric": "Algo salió mal. Por favor, inténtalo de nuevo.",
+    "orderNoteLabel": "Nota del pedido (opcional)",
+    "orderNotePlaceholder": "Instrucciones de entrega, mensaje de regalo, cualquier otra cosa que debamos saber…",
+    "validation": {
+      "required": "Este campo es obligatorio.",
+      "invalidEmail": "Introduce una dirección de correo válida.",
+      "invalidPhone": "Introduce un número de teléfono válido."
+    }
   },
   "checkoutSuccess": {
     "heading": "¡Gracias por tu pedido!",
@@ -211,6 +257,37 @@
       "s8": {
         "heading": "Cambios en estas condiciones",
         "body": "Podemos actualizar estas Condiciones de Uso periódicamente. El uso continuado del sitio web tras los cambios implica la aceptación de las condiciones actualizadas."
+      }
+    }
+  },
+  "products": {
+    "seoTitle": "Tienda BrushIQ — Todas las ediciones",
+    "seoDescription": "Explora todas las ediciones de BrushIQ: Azul Signature, Blanco Perla, Negro Medianoche y el Pack Familiar. Envío gratuito a todo el mundo en cada pedido.",
+    "heading": "Tienda BrushIQ",
+    "subheading": "Elige la edición que mejor se adapte a tu rutina — todas son totalmente personalizables en el siguiente paso.",
+    "viewDetails": "Ver detalles",
+    "startingFrom": "Desde",
+    "backToProducts": "Volver a todos los productos",
+    "items": {
+      "signature-blue": {
+        "name": "BrushIQ Azul Signature",
+        "tagline": "Nuestro color más vendido, con el modo Estándar incluido.",
+        "description": "El BrushIQ Azul Signature es la edición con la que empiezan la mayoría de clientes: un mango azul llamativo, cerdas suaves por defecto, y todas las opciones totalmente personalizables antes de pagar."
+      },
+      "pearl-white": {
+        "name": "BrushIQ Blanco Perla",
+        "tagline": "Un aspecto limpio y minimalista para cualquier baño.",
+        "description": "El BrushIQ Blanco Perla aporta un aspecto suave y minimalista a tu baño sin renunciar al rendimiento sónico que comparten todos los BrushIQ."
+      },
+      "midnight-black": {
+        "name": "BrushIQ Negro Medianoche",
+        "tagline": "Un acabado mate y elegante para un look más discreto.",
+        "description": "El BrushIQ Negro Medianoche combina un acabado mate y discreto con el mismo motor sónico de precisión de toda la gama BrushIQ."
+      },
+      "family-pack": {
+        "name": "BrushIQ Pack Familiar",
+        "tagline": "Tres cepillos, un solo pedido — ideal para toda la casa.",
+        "description": "El Pack Familiar de BrushIQ incluye tres cepillos a un mejor precio por unidad, cada uno personalizable en color, tipo de cerdas y modo."
       }
     }
   }

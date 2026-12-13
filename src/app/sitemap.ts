@@ -1,7 +1,14 @@
 import type { MetadataRoute } from "next";
 import { locales } from "@/i18n/routing";
+import { catalog } from "@/lib/products";
 
-const routes = ["", "/privacy-policy", "/terms-of-use"];
+const routes = [
+  "",
+  "/products",
+  ...catalog.map((entry) => `/products/${entry.slug}`),
+  "/privacy-policy",
+  "/terms-of-use",
+];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://brushiq.store";

@@ -26,4 +26,5 @@ export interface ShippingDetails {
   city: string;
   postalCode: string;
   country: string;
+  orderNote?: string;
 }

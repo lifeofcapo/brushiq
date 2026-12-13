@@ -7,7 +7,8 @@
     "product": "Produit",
     "reviews": "Avis",
     "faq": "FAQ",
-    "cart": "Panier"
+    "cart": "Panier",
+    "products": "Produits"
   },
   "product": {
     "eyebrow": "Brosse intelligente BrushIQ",
@@ -20,11 +21,20 @@
       "black": "Noir Minuit"
     },
     "bristleLabel": "Type de poils",
-    "bristles": { "soft": "Souples", "medium": "Médium" },
+    "bristles": {
+      "soft": "Souples",
+      "medium": "Médium"
+    },
     "modeLabel": "Mode",
-    "modes": { "standard": "Standard", "pro": "Pro + étui désinfectant UV" },
+    "modes": {
+      "standard": "Standard",
+      "pro": "Pro + étui désinfectant UV"
+    },
     "packLabel": "Pack",
-    "packs": { "single": "Une brosse", "family": "Pack famille (3 brosses)" },
+    "packs": {
+      "single": "Une brosse",
+      "family": "Pack famille (3 brosses)"
+    },
     "buyNow": "Acheter maintenant",
     "addToCart": "Ajouter au panier",
     "added": "Ajouté ✓",
@@ -33,6 +43,30 @@
       "warranty": "Garantie 2 ans",
       "returns": "Retours sous 30 jours",
       "battery": "30 jours d'autonomie"
+    },
+    "detailedHeading": "Pourquoi on passe à BrushIQ",
+    "detailedParagraphs": {
+      "p1": "BrushIQ associe un moteur sonique de précision à un manche pensé pour la façon dont on tient réellement une brosse à dents, pour que les séances plus longues restent confortables plutôt que fatigantes. Chaque BrushIQ est livrée entièrement assemblée et chargée, prête à l'emploi dès réception.",
+      "p2": "À l'intérieur, un moteur sans balais propulse jusqu'à 40 000 mouvements par minute tout en restant assez silencieux pour une utilisation tôt le matin sans réveiller personne. Le boîtier scellé est totalement immergeable, donc aucune inquiétude sous une douche vaporeuse."
+    },
+    "specsHeading": "Caractéristiques",
+    "specs": {
+      "s1": {
+        "label": "Autonomie",
+        "value": "Jusqu'à 30 jours par charge"
+      },
+      "s2": {
+        "label": "Charge",
+        "value": "USB-C, charge complète en 2 heures"
+      },
+      "s3": {
+        "label": "Résistance à l'eau",
+        "value": "IPX7 — utilisable sous la douche"
+      },
+      "s4": {
+        "label": "Poids",
+        "value": "Environ 95 g (manche seul)"
+      }
     }
   },
   "reviews": {
@@ -54,6 +88,14 @@
       "r4": {
         "text": "J'ai acheté le pack famille pour toute la maison : excellent rapport qualité-prix et les enfants adorent les couleurs.",
         "author": "David P."
+      },
+      "r5": {
+        "text": "Je suis passée d'une brosse manuelle et je regrette de ne pas l'avoir fait plus tôt. L'étui de voyage du mode Pro est excellent.",
+        "author": "Priya S."
+      },
+      "r6": {
+        "text": "Silencieuse, agréable à tenir, et la simplicité sans application est appréciable. Je la recommande sans hésiter.",
+        "author": "Tom B."
       }
     }
   },
@@ -124,7 +166,14 @@
     "total": "Total",
     "emptyCartTitle": "Votre panier est vide",
     "backToShop": "Retour à la boutique",
-    "errorGeneric": "Une erreur est survenue. Veuillez réessayer."
+    "errorGeneric": "Une erreur est survenue. Veuillez réessayer.",
+    "orderNoteLabel": "Note de commande (facultatif)",
+    "orderNotePlaceholder": "Instructions de livraison, message cadeau, toute autre information utile…",
+    "validation": {
+      "required": "Ce champ est obligatoire.",
+      "invalidEmail": "Veuillez saisir une adresse e-mail valide.",
+      "invalidPhone": "Veuillez saisir un numéro de téléphone valide."
+    }
   },
   "checkoutSuccess": {
     "heading": "Merci pour votre commande !",
@@ -208,6 +257,37 @@
       "s8": {
         "heading": "Modifications des présentes conditions",
         "body": "Nous pouvons mettre à jour ces conditions d'utilisation de temps à autre. La poursuite de l'utilisation du site après ces modifications vaut acceptation des conditions mises à jour."
+      }
+    }
+  },
+  "products": {
+    "seoTitle": "Boutique BrushIQ — Toutes les éditions",
+    "seoDescription": "Découvrez toutes les éditions BrushIQ : Bleu Signature, Blanc Perle, Noir Minuit et le Pack Famille. Livraison gratuite dans le monde entier sur chaque commande.",
+    "heading": "Boutique BrushIQ",
+    "subheading": "Choisissez l'édition adaptée à votre routine — chaque brosse reste entièrement personnalisable à l'étape suivante.",
+    "viewDetails": "Voir les détails",
+    "startingFrom": "À partir de",
+    "backToProducts": "Retour à tous les produits",
+    "items": {
+      "signature-blue": {
+        "name": "BrushIQ Bleu Signature",
+        "tagline": "Notre couleur la plus vendue, avec le mode Standard inclus.",
+        "description": "La BrushIQ Bleu Signature est l'édition par laquelle commencent la plupart des clients : un manche bleu éclatant, des poils souples par défaut, et toutes les options restent personnalisables avant le paiement."
+      },
+      "pearl-white": {
+        "name": "BrushIQ Blanc Perle",
+        "tagline": "Un look épuré et minimaliste qui s'adapte à toutes les salles de bain.",
+        "description": "La BrushIQ Blanc Perle apporte une allure douce et minimaliste à votre salle de bain, sans rien sacrifier des performances soniques communes à toute la gamme BrushIQ."
+      },
+      "midnight-black": {
+        "name": "BrushIQ Noir Minuit",
+        "tagline": "Une finition mate et discrète pour un look plus sobre.",
+        "description": "La BrushIQ Noir Minuit associe une finition mate et discrète au même moteur sonique de précision que l'on retrouve dans toute la gamme BrushIQ."
+      },
+      "family-pack": {
+        "name": "BrushIQ Pack Famille",
+        "tagline": "Trois brosses, une seule commande — idéal pour toute la famille.",
+        "description": "Le Pack Famille BrushIQ regroupe trois brosses à un meilleur prix unitaire, chacune personnalisable en couleur, type de poils et mode."
       }
     }
   }

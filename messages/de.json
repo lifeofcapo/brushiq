@@ -7,7 +7,8 @@
     "product": "Produkt",
     "reviews": "Bewertungen",
     "faq": "FAQ",
-    "cart": "Warenkorb"
+    "cart": "Warenkorb",
+    "products": "Produkte"
   },
   "product": {
     "eyebrow": "BrushIQ Smart-Zahnbürste",
@@ -20,9 +21,15 @@
       "black": "Mitternachtsschwarz"
     },
     "bristleLabel": "Borstenart",
-    "bristles": { "soft": "Weich", "medium": "Mittel" },
+    "bristles": {
+      "soft": "Weich",
+      "medium": "Mittel"
+    },
     "modeLabel": "Modus",
-    "modes": { "standard": "Standard", "pro": "Pro + UV-Desinfektionsetui" },
+    "modes": {
+      "standard": "Standard",
+      "pro": "Pro + UV-Desinfektionsetui"
+    },
     "packLabel": "Packung",
     "packs": {
       "single": "Einzelne Bürste",
@@ -36,6 +43,30 @@
       "warranty": "2 Jahre Garantie",
       "returns": "30 Tage Rückgaberecht",
       "battery": "30 Tage Akkulaufzeit"
+    },
+    "detailedHeading": "Warum Menschen zu BrushIQ wechseln",
+    "detailedParagraphs": {
+      "p1": "BrushIQ kombiniert einen präzisen Schallmotor mit einem Griff, der danach gestaltet ist, wie eine Zahnbürste tatsächlich gehalten wird, damit längere Putzsitzungen angenehm bleiben statt anstrengend zu werden. Jede BrushIQ wird vollständig montiert und aufgeladen geliefert — einsatzbereit, sobald sie ankommt.",
+      "p2": "Im Inneren treibt ein bürstenloser Motor bis zu 40.000 Bewegungen pro Minute an und bleibt dabei leise genug, um sie auch früh am Morgen zu benutzen, ohne jemanden zu wecken. Das versiegelte Gehäuse ist vollständig wasserdicht, sodass du dir unter der dampfenden Dusche keine Sorgen machen musst."
+    },
+    "specsHeading": "Technische Daten",
+    "specs": {
+      "s1": {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu 30 Tage pro Ladung"
+      },
+      "s2": {
+        "label": "Aufladen",
+        "value": "USB-C, vollständige Ladung in 2 Stunden"
+      },
+      "s3": {
+        "label": "Wasserbeständigkeit",
+        "value": "IPX7 — sicher für die Dusche"
+      },
+      "s4": {
+        "label": "Gewicht",
+        "value": "Ca. 95 g (nur Griff)"
+      }
     }
   },
   "reviews": {
@@ -57,6 +88,14 @@
       "r4": {
         "text": "Habe das Familienpack für alle zu Hause gekauft — super Preis-Leistung, und die Kinder lieben die Farben.",
         "author": "David P."
+      },
+      "r5": {
+        "text": "Von einer manuellen Zahnbürste gewechselt und ich wünschte wirklich, ich hätte es schon vor Jahren getan. Das Reiseetui im Pro-Modus ist genial.",
+        "author": "Priya S."
+      },
+      "r6": {
+        "text": "Leise, angenehm in der Hand, und die Einfachheit ohne App ist eine echte Erleichterung. Würde es jedem empfehlen.",
+        "author": "Tom B."
       }
     }
   },
@@ -127,7 +166,14 @@
     "total": "Gesamt",
     "emptyCartTitle": "Dein Warenkorb ist leer",
     "backToShop": "Zurück zum Shop",
-    "errorGeneric": "Etwas ist schiefgelaufen. Bitte versuche es erneut."
+    "errorGeneric": "Etwas ist schiefgelaufen. Bitte versuche es erneut.",
+    "orderNoteLabel": "Bestellhinweis (optional)",
+    "orderNotePlaceholder": "Lieferhinweise, Geschenkbotschaft oder alles andere, was wir wissen sollten…",
+    "validation": {
+      "required": "Dieses Feld ist erforderlich.",
+      "invalidEmail": "Bitte gib eine gültige E-Mail-Adresse ein.",
+      "invalidPhone": "Bitte gib eine gültige Telefonnummer ein."
+    }
   },
   "checkoutSuccess": {
     "heading": "Danke für deine Bestellung!",
@@ -211,6 +257,37 @@
       "s8": {
         "heading": "Änderungen dieser Bedingungen",
         "body": "Wir können diese Nutzungsbedingungen von Zeit zu Zeit aktualisieren. Die fortgesetzte Nutzung der Website nach Änderungen gilt als Zustimmung zu den aktualisierten Bedingungen."
+      }
+    }
+  },
+  "products": {
+    "seoTitle": "BrushIQ Shop — Alle Editionen",
+    "seoDescription": "Entdecke alle BrushIQ-Editionen: Signature Blau, Perlweiß, Mitternachtsschwarz und das Familienpack. Kostenloser weltweiter Versand bei jeder Bestellung.",
+    "heading": "BrushIQ Shop",
+    "subheading": "Wähle die Edition, die zu deiner Routine passt — jede Bürste bleibt im nächsten Schritt vollständig anpassbar.",
+    "viewDetails": "Details ansehen",
+    "startingFrom": "Ab",
+    "backToProducts": "Zurück zu allen Produkten",
+    "items": {
+      "signature-blue": {
+        "name": "BrushIQ Signature Blau",
+        "tagline": "Unsere meistverkaufte Farbe, inklusive Standard-Modus.",
+        "description": "Die BrushIQ Signature Blau ist die Edition, mit der die meisten Kund:innen starten: ein auffälliger blauer Griff, weiche Borsten standardmäßig, und alle Optionen bleiben vor dem Checkout vollständig anpassbar."
+      },
+      "pearl-white": {
+        "name": "BrushIQ Perlweiß",
+        "tagline": "Ein klarer, minimalistischer Look für jede Badablage.",
+        "description": "Die BrushIQ Perlweiß bringt einen sanften, minimalistischen Look auf deine Badablage, ohne bei der sonischen Leistung Kompromisse einzugehen, die alle BrushIQ-Modelle teilen."
+      },
+      "midnight-black": {
+        "name": "BrushIQ Mitternachtsschwarz",
+        "tagline": "Ein eleganteres, mattes Finish für einen dezenteren Look.",
+        "description": "Die BrushIQ Mitternachtsschwarz verbindet ein mattes, unauffälliges Finish mit demselben präzisen Schallmotor, der in der gesamten BrushIQ-Reihe verbaut ist."
+      },
+      "family-pack": {
+        "name": "BrushIQ Familienpack",
+        "tagline": "Drei Bürsten, eine Bestellung — ideal für den ganzen Haushalt.",
+        "description": "Das BrushIQ Familienpack bündelt drei Bürsten zu einem besseren Preis pro Stück, jede davon weiterhin anpassbar in Farbe, Borstenart und Modus."
       }
     }
   }

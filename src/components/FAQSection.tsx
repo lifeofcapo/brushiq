@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import { useState } from "react";
 import clsx from "clsx";
+import Reveal from "./Reveal";
 
 const FAQ_IDS = ["q1", "q2", "q3", "q4", "q5"] as const;
 
@@ -13,12 +14,12 @@ export default function FAQSection() {
   return (
     <section id="faq" className="py-20">
       <div className="container-page max-w-3xl">
-        <div className="text-center">
+        <Reveal className="text-center">
           <h2 className="text-2xl font-extrabold text-slate-900 sm:text-3xl">{t("heading")}</h2>
           <p className="mt-2 text-slate-600">{t("subheading")}</p>
-        </div>
+        </Reveal>
 
-        <div className="mt-10 divide-y divide-slate-100 rounded-xl2 border border-slate-100">
+        <Reveal delayMs={100} className="mt-10 divide-y divide-slate-100 rounded-xl2 border border-slate-100">
           {FAQ_IDS.map((id) => {
             const isOpen = open === id;
             return (
@@ -32,7 +33,7 @@ export default function FAQSection() {
                   <span className="font-semibold text-slate-900">{t(`items.${id}.question`)}</span>
                   <span
                     className={clsx(
-                      "shrink-0 text-xl text-brand-blue transition-transform",
+                      "shrink-0 text-xl text-brand-blue transition-transform duration-300",
                       isOpen && "rotate-45"
                     )}
                     aria-hidden
@@ -40,13 +41,15 @@ export default function FAQSection() {
                     +
                   </span>
                 </button>
-                {isOpen && (
-                  <div className="px-6 pb-5 text-sm text-slate-600">{t(`items.${id}.answer`)}</div>
-                )}
+                <div className={clsx("accordion-panel", isOpen && "is-open")}>
+                  <div>
+                    <p className="px-6 pb-5 text-sm text-slate-600">{t(`items.${id}.answer`)}</p>
+                  </div>
+                </div>
               </div>
             );
           })}
-        </div>
+        </Reveal>
       </div>
     </section>
   );

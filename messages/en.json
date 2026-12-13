@@ -7,7 +7,8 @@
     "product": "Product",
     "reviews": "Reviews",
     "faq": "FAQ",
-    "cart": "Cart"
+    "cart": "Cart",
+    "products": "Products"
   },
   "product": {
     "eyebrow": "BrushIQ Smart Toothbrush",
@@ -20,11 +21,20 @@
       "black": "Midnight Black"
     },
     "bristleLabel": "Bristle type",
-    "bristles": { "soft": "Soft", "medium": "Medium" },
+    "bristles": {
+      "soft": "Soft",
+      "medium": "Medium"
+    },
     "modeLabel": "Mode",
-    "modes": { "standard": "Standard", "pro": "Pro + UV sanitizing case" },
+    "modes": {
+      "standard": "Standard",
+      "pro": "Pro + UV sanitizing case"
+    },
     "packLabel": "Pack",
-    "packs": { "single": "Single brush", "family": "Family pack (3 brushes)" },
+    "packs": {
+      "single": "Single brush",
+      "family": "Family pack (3 brushes)"
+    },
     "buyNow": "Buy now",
     "addToCart": "Add to cart",
     "added": "Added ✓",
@@ -33,6 +43,30 @@
       "warranty": "2-year warranty",
       "returns": "30-day returns",
       "battery": "30-day battery life"
+    },
+    "detailedHeading": "Why people switch to BrushIQ",
+    "detailedParagraphs": {
+      "p1": "BrushIQ pairs a precision sonic motor with a contoured handle designed around how hands actually hold a toothbrush, so longer brushing sessions stay comfortable rather than tiring. Every BrushIQ ships fully assembled and charged, ready to use the moment it arrives.",
+      "p2": "Inside, a brushless motor drives up to 40,000 strokes per minute while staying quiet enough to use early in the morning without waking anyone up. The sealed body is fully submersible, so there's nothing to worry about in a steamy shower."
+    },
+    "specsHeading": "Specifications",
+    "specs": {
+      "s1": {
+        "label": "Battery life",
+        "value": "Up to 30 days per charge"
+      },
+      "s2": {
+        "label": "Charging",
+        "value": "USB-C, full charge in 2 hours"
+      },
+      "s3": {
+        "label": "Water resistance",
+        "value": "IPX7 — safe in the shower"
+      },
+      "s4": {
+        "label": "Weight",
+        "value": "Approx. 95 g (handle only)"
+      }
     }
   },
   "reviews": {
@@ -54,6 +88,14 @@
       "r4": {
         "text": "Bought the family pack for everyone at home — great value and the kids love the colors.",
         "author": "David P."
+      },
+      "r5": {
+        "text": "Switched from a manual brush and honestly wish I'd done it years ago. The Pro mode travel case is brilliant.",
+        "author": "Priya S."
+      },
+      "r6": {
+        "text": "Quiet, comfortable to hold, and the app-free simplicity is refreshing. Would recommend to anyone.",
+        "author": "Tom B."
       }
     }
   },
@@ -124,7 +166,14 @@
     "total": "Total",
     "emptyCartTitle": "Your cart is empty",
     "backToShop": "Back to shop",
-    "errorGeneric": "Something went wrong. Please try again."
+    "errorGeneric": "Something went wrong. Please try again.",
+    "orderNoteLabel": "Order note (optional)",
+    "orderNotePlaceholder": "Delivery instructions, gift message, anything else we should know…",
+    "validation": {
+      "required": "This field is required.",
+      "invalidEmail": "Please enter a valid email address.",
+      "invalidPhone": "Please enter a valid phone number."
+    }
   },
   "checkoutSuccess": {
     "heading": "Thank you for your order!",
@@ -208,6 +257,37 @@
       "s8": {
         "heading": "Changes to these terms",
         "body": "We may update these Terms of Use from time to time. Continued use of the website after changes constitutes acceptance of the updated terms."
+      }
+    }
+  },
+  "products": {
+    "seoTitle": "Shop BrushIQ — All editions",
+    "seoDescription": "Browse every BrushIQ edition: Signature Blue, Pearl White, Midnight Black and the Family Pack. Free worldwide shipping on every order.",
+    "heading": "Shop BrushIQ",
+    "subheading": "Pick the edition that fits your routine — every brush is fully customizable on the next step.",
+    "viewDetails": "View details",
+    "startingFrom": "From",
+    "backToProducts": "Back to all products",
+    "items": {
+      "signature-blue": {
+        "name": "BrushIQ Signature Blue",
+        "tagline": "Our best-selling color, with the Standard mode included.",
+        "description": "The BrushIQ Signature Blue is the edition most customers start with: a striking blue handle, soft bristles by default, and every option still fully customizable before checkout."
+      },
+      "pearl-white": {
+        "name": "BrushIQ Pearl White",
+        "tagline": "A clean, minimal look that fits any bathroom counter.",
+        "description": "The BrushIQ Pearl White brings a soft, minimal look to your bathroom counter without compromising on the sonic performance every BrushIQ shares."
+      },
+      "midnight-black": {
+        "name": "BrushIQ Midnight Black",
+        "tagline": "A sleeker, matte finish for a more discreet look.",
+        "description": "The BrushIQ Midnight Black pairs a matte, understated finish with the same precision sonic motor found across the entire BrushIQ range."
+      },
+      "family-pack": {
+        "name": "BrushIQ Family Pack",
+        "tagline": "Three brushes, one order — ideal for the whole household.",
+        "description": "The BrushIQ Family Pack bundles three brushes together at a better price per brush, with each one still configurable by color, bristle type and mode."
       }
     }
   }
