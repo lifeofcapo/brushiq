@@ -17,10 +17,10 @@
     "description": "Technologie sonique d'inspiration clinique, autonomie de 30 jours et un design que vous choisissez vous-même. Sélectionnez votre couleur, la souplesse des poils et le mode ci-dessous.",
     "colorLabel": "Couleur",
     "colors": {
-      "white": "Blanc Perle",
-      "blue": "Bleu Signature",
-      "black": "Noir Minuit",
-      "sky": "Bleu Ciel"
+      "white": "Blanc Nacré",
+      "pink": "Rose Fleur",
+      "sky": "Bleu Ciel",
+      "green": "Bleu Canard Foncé"
     },
     "bristleLabel": "Type de poils",
     "bristles": {
@@ -315,10 +315,16 @@
     }
   },
   "lifestyle": {
-    "heading": "Un sourire plus blanc, chaque jour",
-    "body": "La tête sonique à 360° de BrushIQ nettoie toute la surface en une seule fois, élimine la plaque et accompagne une routine de blanchiment quotidienne — pour qu'une haleine fraîche et des gencives plus saines deviennent naturelles, sans effort supplémentaire.",
+    "eyebrow": "Rituel quotidien",
+    "heading": "Un sourire plus éclatant, chaque jour",
+    "body": "La tête sonique à 360° de BrushIQ nettoie toutes les surfaces en même temps, élimine la plaque dentaire et soutient une routine de blanchiment quotidienne — pour que l'haleine fraîche et des gencives plus saines fassent partie de votre matinée, sans effort supplémentaire.",
     "photoAlt": "Femme souriante tenant la brosse à dents électrique BrushIQ sur un fond blanc uni.",
-    "photoPlaceholder": "Photo à venir"
+    "photoPlaceholder": "Photo à venir",
+    "stat1": "Sensation de propreté dès la première utilisation",
+    "stat2": "Autonomie sur une seule charge",
+    "stat3": "Vibrations soniques par minute",
+    "badgeTitle": "Recommandé par les dentistes",
+    "badgeSubtitle": "Technologie d'inspiration clinique"
   },
   "track": {
     "eyebrow": "Suivi de commande",

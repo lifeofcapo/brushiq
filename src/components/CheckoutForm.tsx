@@ -7,13 +7,15 @@ import { useCartStore } from "@/lib/cart-store";
 import { supabase } from "@/lib/supabase";
 
 function formatPrice(cents: number, locale: string) {
-  return new Intl.NumberFormat(locale, { style: "currency", currency: "USD" }).format(
-    cents / 100
-  );
+  return new Intl.NumberFormat(locale, {
+    style: "currency",
+    currency: "USD",
+  }).format(cents / 100);
 }
 
 export default function CheckoutForm() {
   const t = useTranslations("checkout");
+  const tp = useTranslations("product");
   const locale = useLocale();
   const items = useCartStore((s) => s.items);
   const totalCents = useCartStore((s) => s.totalCents());
@@ -63,7 +65,9 @@ export default function CheckoutForm() {
   if (items.length === 0) {
     return (
       <div className="container-page flex flex-col items-center gap-4 py-24 text-center">
-        <h1 className="text-2xl font-bold text-slate-900">{t("emptyCartTitle")}</h1>
+        <h1 className="text-2xl font-bold text-slate-900">
+          {t("emptyCartTitle")}
+        </h1>
         <Link href="/" className="btn-primary">
           {t("backToShop")}
         </Link>
@@ -73,21 +77,29 @@ export default function CheckoutForm() {
 
   return (
     <div className="container-page py-12">
-      <h1 className="text-2xl font-extrabold text-slate-900 sm:text-3xl">{t("heading")}</h1>
+      <h1 className="text-2xl font-extrabold text-slate-900 sm:text-3xl">
+        {t("heading")}
+      </h1>
 
       <div className="mt-8 grid gap-10 lg:grid-cols-3">
         <form onSubmit={handleSubmit} className="card space-y-4 lg:col-span-2">
-          <h2 className="text-lg font-bold text-slate-900">{t("shippingHeading")}</h2>
+          <h2 className="text-lg font-bold text-slate-900">
+            {t("shippingHeading")}
+          </h2>
           <p className="text-sm text-slate-500">{t("stripeCollectsNotice")}</p>
 
           {accountEmail && (
             <p className="rounded-lg bg-brand-sky/10 px-4 py-3 text-sm text-slate-700">
-              {t("signedInAs")} <span className="font-semibold">{accountEmail}</span>
+              {t("signedInAs")}{" "}
+              <span className="font-semibold">{accountEmail}</span>
             </p>
           )}
 
           <div>
-            <label className="text-sm font-medium text-slate-700" htmlFor="orderNote">
+            <label
+              className="text-sm font-medium text-slate-700"
+              htmlFor="orderNote"
+            >
               {t("orderNoteLabel")}
             </label>
             <textarea
@@ -102,19 +114,32 @@ export default function CheckoutForm() {
 
           {formError && <p className="text-sm text-red-500">{formError}</p>}
 
-          <button type="submit" disabled={loading} className="btn-primary w-full">
+          <button
+            type="submit"
+            disabled={loading}
+            className="btn-primary w-full"
+          >
             {loading ? t("redirecting") : t("payNow")}
           </button>
-          <p className="text-center text-xs text-slate-400">{t("stripeNotice")}</p>
+          <p className="text-center text-xs text-slate-400">
+            {t("stripeNotice")}
+          </p>
         </form>
 
         <div className="card h-fit">
-          <h2 className="text-lg font-bold text-slate-900">{t("orderSummary")}</h2>
+          <h2 className="text-lg font-bold text-slate-900">
+            {t("orderSummary")}
+          </h2>
           <ul className="mt-4 space-y-3 text-sm text-slate-600">
             {items.map((item) => (
               <li key={item.id} className="flex justify-between">
-                <span>BrushIQ × {item.quantity}</span>
-                <span>{formatPrice(item.unitPriceCents * item.quantity, locale)}</span>
+                <span>
+                  BrushIQ · {tp(`colors.${item.selection.color}`)} ×{" "}
+                  {item.quantity}
+                </span>
+                <span>
+                  {formatPrice(item.unitPriceCents * item.quantity, locale)}
+                </span>
               </li>
             ))}
           </ul>

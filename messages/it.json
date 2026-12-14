@@ -18,9 +18,9 @@
     "colorLabel": "Colore",
     "colors": {
       "white": "Bianco Perla",
-      "blue": "Blu Signature",
-      "black": "Nero Mezzanotte",
-      "sky": "Blu Cielo"
+      "pink": "Rosa Fiore",
+      "sky": "Azzurro Cielo",
+      "green": "Blu Petrolio Scuro"
     },
     "bristleLabel": "Tipo di setole",
     "bristles": {
@@ -315,10 +315,16 @@
     }
   },
   "lifestyle": {
+    "eyebrow": "Rituale quotidiano",
     "heading": "Un sorriso più bianco, ogni giorno",
-    "body": "La testina sonica a 360° di BrushIQ pulisce ogni superficie in un colpo solo, rimuove la placca e supporta una routine di sbiancamento quotidiana — così un alito fresco e gengive più sane diventano parte della normalità, senza sforzo in più.",
-    "photoAlt": "Donna sorridente che tiene lo spazzolino elettrico BrushIQ su sfondo bianco neutro.",
-    "photoPlaceholder": "Foto in arrivo"
+    "body": "La testina sonica a 360° di BrushIQ pulisce ogni superficie contemporaneamente, rimuovendo la placca e supportando una routine di sbiancamento quotidiana — così l'alito fresco e gengive più sane diventano parte della tua normale mattina, senza sforzo extra.",
+    "photoAlt": "Donna che sorride e tiene in mano lo spazzolino elettrico BrushIQ su uno sfondo bianco neutro.",
+    "photoPlaceholder": "Foto in arrivo",
+    "stat1": "Sensazione di pulito dopo un solo utilizzo",
+    "stat2": "Autonomia con una singola ricarica",
+    "stat3": "Vibrazioni soniche al minuto",
+    "badgeTitle": "Consigliato dai dentisti",
+    "badgeSubtitle": "Tecnologia di ispirazione clinica"
   },
   "track": {
     "eyebrow": "Tracciamento ordine",

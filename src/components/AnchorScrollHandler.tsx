@@ -1,23 +1,13 @@
 "use client";
 
 import { useEffect } from "react";
-
-function scrollToHash(hash: string) {
-  const id = hash.replace("#", "");
-  if (!id) return;
-  const el = document.getElementById(id);
-  if (!el) return;
-  el.scrollIntoView({ behavior: "smooth", block: "start" });
-}
+import { scrollToId } from "@/lib/smoothScroll";
 
 export default function AnchorScrollHandler() {
   useEffect(() => {
-    // Handle a hash that's already in the URL when this page first mounts
-    // (e.g. navigating here from another page via "/#faq").
     if (window.location.hash) {
-      // Give the layout a tick to finish its entrance animations/layout
-      // before measuring scroll position.
-      const timer = setTimeout(() => scrollToHash(window.location.hash), 80);
+      const id = window.location.hash.slice(1);
+      const timer = setTimeout(() => scrollToId(id), 80);
       return () => clearTimeout(timer);
     }
   }, []);
@@ -28,16 +18,22 @@ export default function AnchorScrollHandler() {
       const anchor = target?.closest<HTMLAnchorElement>('a[href*="#"]');
       if (!anchor) return;
 
-      const url = new URL(anchor.href, window.location.origin);
-      const samePage = url.pathname === window.location.pathname;
-      if (!samePage || !url.hash) return;
+      const href = anchor.getAttribute("href");
+      if (!href) return;
 
-      const el = document.getElementById(url.hash.slice(1));
-      if (!el) return;
+      const hashIndex = href.indexOf("#");
+      if (hashIndex === -1) return;
 
-      e.preventDefault();
-      el.scrollIntoView({ behavior: "smooth", block: "start" });
-      window.history.replaceState(null, "", url.hash);
+      const path = href.slice(0, hashIndex);
+      const id = href.slice(hashIndex + 1);
+      if (!id) return;
+
+      if (path && path !== window.location.pathname) return;
+
+      if (scrollToId(id)) {
+        e.preventDefault();
+        window.history.pushState(null, "", `#${id}`);
+      }
     }
 
     document.addEventListener("click", onClick);

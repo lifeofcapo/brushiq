@@ -14,9 +14,9 @@ interface CheckoutBody {
 
 const COLOR_LABELS: Record<string, string> = {
   white: "Pearl White",
-  blue: "Signature Blue",
-  black: "Midnight Black",
+  pink: "Blossom Pink",
   sky: "Sky Blue",
+  green: "Deep Teal",
 };
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -69,7 +69,10 @@ export async function POST(req: NextRequest) {
     });
     if (insertError) {
       console.error("Supabase order insert error:", insertError);
-      return NextResponse.json({ error: "order_creation_failed" }, { status: 500 });
+      return NextResponse.json(
+        { error: "order_creation_failed" },
+        { status: 500 },
+      );
     }
 
     const session = await stripe.checkout.sessions.create({
@@ -79,7 +82,19 @@ export async function POST(req: NextRequest) {
       phone_number_collection: { enabled: true },
       shipping_address_collection: {
         allowed_countries: [
-          "US", "CA", "GB", "DE", "FR", "ES", "IT", "PT", "PL", "NL", "BE", "AT", "IE",
+          "US",
+          "CA",
+          "GB",
+          "DE",
+          "FR",
+          "ES",
+          "IT",
+          "PT",
+          "PL",
+          "NL",
+          "BE",
+          "AT",
+          "IE",
         ],
       },
       success_url: `${siteUrl}/${locale}/checkout/success?order=${orderNumber}`,

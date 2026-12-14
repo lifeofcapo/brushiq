@@ -17,10 +17,10 @@
     "description": "Technologia soniczna inspirowana rozwiązaniami klinicznymi, bateria wystarczająca na 30 dni i wygląd, który sam wybierasz. Wybierz kolor, twardość włosia i tryb poniżej.",
     "colorLabel": "Kolor",
     "colors": {
-      "white": "Perłowa biel",
-      "blue": "Błękit Signature",
-      "black": "Czerń Midnight",
-      "sky": "Błękitne Niebo"
+      "white": "Perłowa Biel",
+      "pink": "Kwiatowy Róż",
+      "sky": "Błękit Nieba",
+      "green": "Ciemny Morski"
     },
     "bristleLabel": "Rodzaj włosia",
     "bristles": {
@@ -315,10 +315,16 @@
     }
   },
   "lifestyle": {
-    "heading": "Bielszy uśmiech, każdego dnia",
-    "body": "Soniczna końcówka 360° BrushIQ czyści całą powierzchnię jednocześnie, usuwa płytkę nazębną i wspiera codzienną rutynę wybielania — dzięki czemu świeży oddech i zdrowsze dziąsła stają się częścią Twojego poranka bez dodatkowego wysiłku.",
+    "eyebrow": "Codzienny rytuał",
+    "heading": "Bielszy uśmiech każdego dnia",
+    "body": "Soniczna głowica 360° BrushIQ czyści wszystkie powierzchnie jednocześnie, usuwając płytkę nazębną i wspierając codzienną rutynę wybielania — dzięki czemu świeży oddech i zdrowsze dziąsła stają się naturalną częścią poranka, bez dodatkowego wysiłku.",
     "photoAlt": "Uśmiechnięta kobieta trzymająca elektryczną szczoteczkę BrushIQ na jednolitym białym tle.",
-    "photoPlaceholder": "Zdjęcie wkrótce"
+    "photoPlaceholder": "Zdjęcie wkrótce",
+    "stat1": "Uczucie czystości już po jednym użyciu",
+    "stat2": "Czas pracy baterii na jednym ładowaniu",
+    "stat3": "Drgań sonicznych na minutę",
+    "badgeTitle": "Polecane przez dentystów",
+    "badgeSubtitle": "Technologia inspirowana rozwiązaniami klinicznymi"
   },
   "track": {
     "eyebrow": "Śledzenie zamówienia",

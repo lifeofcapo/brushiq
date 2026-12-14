@@ -18,9 +18,9 @@
     "colorLabel": "Cor",
     "colors": {
       "white": "Branco Pérola",
-      "blue": "Azul Signature",
-      "black": "Preto Meia-Noite",
-      "sky": "Azul Céu"
+      "pink": "Rosa Flor",
+      "sky": "Azul Céu",
+      "green": "Verde Azulado Escuro"
     },
     "bristleLabel": "Tipo de cerdas",
     "bristles": {
@@ -315,10 +315,16 @@
     }
   },
   "lifestyle": {
+    "eyebrow": "Ritual diário",
     "heading": "Um sorriso mais branco, todos os dias",
-    "body": "A cabeça sónica 360° da BrushIQ limpa toda a superfície de uma só vez, remove a placa bacteriana e apoia uma rotina diária de branqueamento — para que o hálito fresco e gengivas mais saudáveis façam parte do seu dia a dia, sem esforço extra.",
-    "photoAlt": "Mulher a sorrir e a segurar a escova de dentes elétrica BrushIQ sobre um fundo branco liso.",
-    "photoPlaceholder": "Foto em breve"
+    "body": "A cabeça sônica de 360° da BrushIQ limpa todas as superfícies de uma só vez, removendo a placa bacteriana e apoiando uma rotina diária de branqueamento — para que o hálito fresco e gengivas mais saudáveis façam parte da sua manhã normal, sem esforço extra.",
+    "photoAlt": "Mulher sorrindo e segurando a escova de dentes elétrica BrushIQ sobre um fundo branco liso.",
+    "photoPlaceholder": "Foto em breve",
+    "stat1": "Sensação de limpeza após um uso",
+    "stat2": "Bateria com uma única carga",
+    "stat3": "Vibrações sônicas por minuto",
+    "badgeTitle": "Recomendado por dentistas",
+    "badgeSubtitle": "Tecnologia com inspiração clínica"
   },
   "track": {
     "eyebrow": "Acompanhamento de encomenda",

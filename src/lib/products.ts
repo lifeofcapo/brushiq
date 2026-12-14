@@ -4,9 +4,9 @@ export const BASE_PRICE_CENTS = 4900;
 
 export const colorOptions: { id: ColorOptionId; hex: string }[] = [
   { id: "white", hex: "#F5F7FB" },
-  { id: "blue", hex: "#2250CE" },
-  { id: "black", hex: "#1A1A1E" },
+  { id: "pink", hex: "#F4A6C1" },
   { id: "sky", hex: "#8ABDFF" },
+  { id: "green", hex: "#3E757A" },
 ];
 
 // Every color costs the same — the only choice left is color.
@@ -18,7 +18,7 @@ export function selectionToId(selection: ProductSelection): string {
   return selection.color;
 }
 
-export const defaultSelection: ProductSelection = { color: "blue" };
+export const defaultSelection: ProductSelection = { color: "white" };
 
 /**
  * "Collection" catalog, similar to Shopify's product listing pages — one
@@ -32,9 +32,9 @@ export interface CatalogEntry {
 }
 
 export const catalog: CatalogEntry[] = [
-  { slug: "signature-blue", color: "blue", imageKey: "brushiq-blue" },
+  { slug: "signature-pink", color: "pink", imageKey: "brushiq-pink" },
   { slug: "pearl-white", color: "white", imageKey: "brushiq-white" },
-  { slug: "midnight-black", color: "black", imageKey: "brushiq-black" },
+  { slug: "deep-teal", color: "green", imageKey: "brushiq-green" },
   { slug: "sky-blue", color: "sky", imageKey: "brushiq-sky" },
 ];
 

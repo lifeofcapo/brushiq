@@ -18,9 +18,9 @@
     "colorLabel": "Color",
     "colors": {
       "white": "Pearl White",
-      "blue": "Signature Blue",
-      "black": "Midnight Black",
-      "sky": "Sky Blue"
+      "pink": "Blossom Pink",
+      "sky": "Sky Blue",
+      "green": "Deep Teal"
     },
     "bristleLabel": "Bristle type",
     "bristles": {
@@ -315,10 +315,16 @@
     }
   },
   "lifestyle": {
+    "eyebrow": "Daily ritual",
     "heading": "A whiter smile, every single day",
     "body": "BrushIQ's 360° sonic head cleans every surface at once, lifting plaque and supporting a daily whitening routine — so fresh breath and healthier gums become part of your normal morning, not extra work.",
     "photoAlt": "Woman smiling and holding the BrushIQ electric toothbrush on a plain white background.",
-    "photoPlaceholder": "Photo coming soon"
+    "photoPlaceholder": "Photo coming soon",
+    "stat1": "Felt cleaner after one use",
+    "stat2": "Battery on a single charge",
+    "stat3": "Sonic strokes per minute",
+    "badgeTitle": "Dentist recommended",
+    "badgeSubtitle": "Clinically-inspired technology"
   },
   "track": {
     "eyebrow": "Order tracking",

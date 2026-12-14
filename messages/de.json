@@ -18,9 +18,9 @@
     "colorLabel": "Farbe",
     "colors": {
       "white": "Perlweiß",
-      "blue": "Signature Blau",
-      "black": "Mitternachtsschwarz",
-      "sky": "Himmelblau"
+      "pink": "Blütenrosa",
+      "sky": "Himmelblau",
+      "green": "Dunkles Blaugrün"
     },
     "bristleLabel": "Borstenart",
     "bristles": {
@@ -315,10 +315,16 @@
     }
   },
   "lifestyle": {
+    "eyebrow": "Tägliches Ritual",
     "heading": "Ein strahlenderes Lächeln, jeden Tag",
-    "body": "Der 360°-Schallkopf von BrushIQ reinigt jede Oberfläche auf einmal, entfernt Plaque und unterstützt eine tägliche Aufhellungsroutine — damit frischer Atem und gesündere Zahnfleisch ganz nebenbei zum Alltag werden.",
+    "body": "Der 360°-Schallkopf von BrushIQ reinigt alle Oberflächen gleichzeitig, entfernt Plaque und unterstützt eine tägliche Aufhellungsroutine — damit frischer Atem und gesündere Zahnfleisch ganz selbstverständlich zu Ihrem Morgen gehören, ohne zusätzlichen Aufwand.",
     "photoAlt": "Lächelnde Frau hält die elektrische BrushIQ-Zahnbürste vor einem schlichten weißen Hintergrund.",
-    "photoPlaceholder": "Foto folgt in Kürze"
+    "photoPlaceholder": "Foto folgt in Kürze",
+    "stat1": "Spürbar sauberes Gefühl nach einmaliger Anwendung",
+    "stat2": "Akkulaufzeit pro Ladung",
+    "stat3": "Schallvibrationen pro Minute",
+    "badgeTitle": "Von Zahnärzten empfohlen",
+    "badgeSubtitle": "Klinisch inspirierte Technologie"
   },
   "track": {
     "eyebrow": "Bestellverfolgung",

@@ -80,11 +80,7 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
 
   return (
-    <html
-      lang={locale}
-      className={hanken.variable}
-      data-scroll-behavior="smooth"
-    >
+    <html lang={locale} className={hanken.variable}>
       <body className="min-h-screen bg-white font-sans text-slate-900 antialiased">
         <NextIntlClientProvider>
           <AnchorScrollHandler />

@@ -18,9 +18,9 @@
     "colorLabel": "Color",
     "colors": {
       "white": "Blanco Perla",
-      "blue": "Azul Signature",
-      "black": "Negro Medianoche",
-      "sky": "Azul Cielo"
+      "pink": "Rosa Flor",
+      "sky": "Azul Cielo",
+      "green": "Verde Azulado Oscuro"
     },
     "bristleLabel": "Tipo de cerdas",
     "bristles": {
@@ -315,10 +315,16 @@
     }
   },
   "lifestyle": {
+    "eyebrow": "Ritual diario",
     "heading": "Una sonrisa más blanca, cada día",
-    "body": "El cabezal sónico 360° de BrushIQ limpia toda la superficie a la vez, elimina la placa y apoya una rutina diaria de blanqueamiento — para que un aliento fresco y encías más sanas formen parte de tu rutina, sin esfuerzo extra.",
-    "photoAlt": "Mujer sonriendo y sosteniendo el cepillo eléctrico BrushIQ sobre un fondo blanco liso.",
-    "photoPlaceholder": "Foto próximamente"
+    "body": "El cabezal sónico de 360° de BrushIQ limpia todas las superficies a la vez, eliminando la placa y apoyando una rutina diaria de blanqueamiento — para que el aliento fresco y unas encías más sanas formen parte de tu mañana habitual, sin esfuerzo extra.",
+    "photoAlt": "Mujer sonriendo y sosteniendo el cepillo de dientes eléctrico BrushIQ sobre un fondo blanco liso.",
+    "photoPlaceholder": "Foto disponible próximamente",
+    "stat1": "Sensación de limpieza tras un solo uso",
+    "stat2": "Batería con una sola carga",
+    "stat3": "Vibraciones sónicas por minuto",
+    "badgeTitle": "Recomendado por dentistas",
+    "badgeSubtitle": "Tecnología de inspiración clínica"
   },
   "track": {
     "eyebrow": "Seguimiento de pedido",

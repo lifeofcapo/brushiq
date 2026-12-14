@@ -1,11 +1,11 @@
-export type ColorOptionId = "white" | "blue" | "black" | "sky";
+export type ColorOptionId = "white" | "pink" | "sky" | "green";
 
 export interface ProductSelection {
   color: ColorOptionId;
 }
 
 export interface CartItem {
-  id: string; // derived from selection (= color)
+  id: string;
   selection: ProductSelection;
   quantity: number;
   unitPriceCents: number;

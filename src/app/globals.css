@@ -16,7 +16,6 @@
   --font-hanken: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
 }
 
-/* Keyframes are global and don't belong inside a cascade layer. */
 @keyframes marquee-scroll {
   from {
     transform: translateX(0);
@@ -28,7 +27,7 @@
 
 @layer utilities {
   html {
-    scroll-behavior: smooth;
+    scroll-behavior: auto;
   }
 
   body {
@@ -50,14 +49,10 @@
   .card {
     @apply rounded-xl2 border border-slate-100 bg-white p-6 shadow-sm;
   }
-
-  /* Anchor targets should not hide under the sticky header when scrolled to. */
   #reviews,
   #faq {
     scroll-margin-top: 5.5rem;
   }
-
-  /* Header nav link: underline draws left -> right on hover/focus. */
   .nav-link {
     position: relative;
     display: inline-block;
@@ -81,7 +76,6 @@
     transform: scaleX(1);
   }
 
-  /* Generic scroll/entrance reveal. Toggled by the Reveal client component. */
   .reveal {
     opacity: 0;
     transform: translateY(18px);
@@ -96,7 +90,6 @@
     transform: translateY(0);
   }
 
-  /* Smooth-height accordion panel (FAQ). No JS height measuring needed. */
   .accordion-panel {
     display: grid;
     grid-template-rows: 0fr;
@@ -112,7 +105,6 @@
     min-height: 0;
   }
 
-  /* Infinite marquee for the reviews carousel. */
   .marquee-track {
     animation: marquee-scroll 42s linear infinite;
   }

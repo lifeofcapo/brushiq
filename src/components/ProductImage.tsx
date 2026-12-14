@@ -25,7 +25,7 @@ export default function ProductImage({
       {!broken ? (
         // eslint-disable-next-line @next/next/no-img-element
         <img
-          src={`/images/products/${imageKey}.jpg`}
+          src={`/images/products/${imageKey}.webp`}
           alt={alt}
           className="h-full w-full object-cover"
           onError={() => setBroken(true)}
