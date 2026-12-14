@@ -11,7 +11,8 @@ const routes = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://brushiq.store";
+  const siteUrl =
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://brushiq-nine.vercel.app";
 
   return routes.flatMap((route) =>
     locales.map((locale) => ({
@@ -21,9 +22,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: route === "" ? 1 : 0.5,
       alternates: {
         languages: Object.fromEntries(
-          locales.map((l) => [l, `${siteUrl}/${l}${route}`])
+          locales.map((l) => [l, `${siteUrl}/${l}${route}`]),
         ),
       },
-    }))
+    })),
   );
 }

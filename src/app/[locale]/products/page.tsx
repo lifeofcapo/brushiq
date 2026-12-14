@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import { catalog, computeUnitPriceCents, galleryKeysForColor } from "@/lib/products";
+import {
+  catalog,
+  computeUnitPriceCents,
+  galleryKeysForColor,
+} from "@/lib/products";
 import ProductImage from "@/components/ProductImage";
 import Reveal from "@/components/Reveal";
 
@@ -12,7 +16,8 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "products" });
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://brushiq.store";
+  const siteUrl =
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://brushiq-nine.vercel.app";
 
   return {
     title: t("seoTitle"),
@@ -42,7 +47,7 @@ export default async function ProductsPage({
     itemListElement: catalog.map((entry, index) => ({
       "@type": "ListItem",
       position: index + 1,
-      url: `${process.env.NEXT_PUBLIC_SITE_URL ?? "https://brushiq.store"}/${locale}/products/${entry.slug}`,
+      url: `${process.env.NEXT_PUBLIC_SITE_URL ?? "https://brushiq-nine.vercel.app"}/${locale}/products/${entry.slug}`,
       name: t(`items.${entry.slug}.name`),
     })),
   };
@@ -55,8 +60,12 @@ export default async function ProductsPage({
       />
 
       <Reveal className="text-center">
-        <h1 className="text-3xl font-extrabold text-slate-900 sm:text-4xl">{t("heading")}</h1>
-        <p className="mx-auto mt-3 max-w-2xl text-slate-600">{t("subheading")}</p>
+        <h1 className="text-3xl font-extrabold text-slate-900 sm:text-4xl">
+          {t("heading")}
+        </h1>
+        <p className="mx-auto mt-3 max-w-2xl text-slate-600">
+          {t("subheading")}
+        </p>
       </Reveal>
 
       <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
@@ -75,10 +84,16 @@ export default async function ProductsPage({
                   className="aspect-square w-full transition group-hover:scale-[1.02]"
                 />
                 <div className="p-5">
-                  <h2 className="font-bold text-slate-900">{t(`items.${entry.slug}.name`)}</h2>
-                  <p className="mt-1 text-sm text-slate-500">{t(`items.${entry.slug}.tagline`)}</p>
+                  <h2 className="font-bold text-slate-900">
+                    {t(`items.${entry.slug}.name`)}
+                  </h2>
+                  <p className="mt-1 text-sm text-slate-500">
+                    {t(`items.${entry.slug}.tagline`)}
+                  </p>
                   <div className="mt-4 flex items-center justify-between">
-                    <span className="text-sm text-slate-400">{t("startingFrom")}</span>
+                    <span className="text-sm text-slate-400">
+                      {t("startingFrom")}
+                    </span>
                     <span className="font-bold text-brand-blue">
                       {new Intl.NumberFormat(locale, {
                         style: "currency",

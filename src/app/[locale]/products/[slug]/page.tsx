@@ -2,7 +2,11 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import { catalog, computeUnitPriceCents, getCatalogEntry } from "@/lib/products";
+import {
+  catalog,
+  computeUnitPriceCents,
+  getCatalogEntry,
+} from "@/lib/products";
 import ProductConfigurator from "@/components/ProductConfigurator";
 import ReviewsSection from "@/components/ReviewsSection";
 import FAQSection from "@/components/FAQSection";
@@ -21,7 +25,8 @@ export async function generateMetadata({
   if (!entry) return {};
 
   const t = await getTranslations({ locale, namespace: "products" });
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://brushiq.store";
+  const siteUrl =
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://brushiq-nine.vercel.app";
   const name = t(`items.${slug}.name`);
   const description = t(`items.${slug}.description`);
 
@@ -49,7 +54,8 @@ export default async function ProductDetailPage({
 
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "products" });
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://brushiq.store";
+  const siteUrl =
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://brushiq-nine.vercel.app";
 
   const productJsonLd = {
     "@context": "https://schema.org",
@@ -74,12 +80,18 @@ export default async function ProductDetailPage({
       />
 
       <div className="container-page pt-8">
-        <Link href="/products" className="text-sm text-slate-400 hover:text-brand-blue">
+        <Link
+          href="/products"
+          className="text-sm text-slate-400 hover:text-brand-blue"
+        >
           ← {t("backToProducts")}
         </Link>
       </div>
 
-      <ProductConfigurator locale={locale} initialSelection={{ color: entry.color }} />
+      <ProductConfigurator
+        locale={locale}
+        initialSelection={{ color: entry.color }}
+      />
       <ReviewsSection />
       <FAQSection />
     </>

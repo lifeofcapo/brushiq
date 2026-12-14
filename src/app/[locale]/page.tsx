@@ -45,14 +45,15 @@ export default async function HomePage({
     "@context": "https://schema.org",
     "@type": "Product",
     name: "BrushIQ Smart Electric Toothbrush",
-    description: "Smart electric toothbrush, available in four colors, with free worldwide shipping.",
+    description:
+      "Smart electric toothbrush, available in four colors, with free worldwide shipping.",
     brand: { "@type": "Brand", name: "BrushIQ" },
     offers: {
       "@type": "Offer",
       priceCurrency: "USD",
       price: (BASE_PRICE_CENTS / 100).toFixed(2),
       availability: "https://schema.org/InStock",
-      url: `${process.env.NEXT_PUBLIC_SITE_URL ?? "https://brushiq.store"}/${locale}`,
+      url: `${process.env.NEXT_PUBLIC_SITE_URL ?? "https://brushiq-nine.vercel.app"}/${locale}`,
     },
     aggregateRating: {
       "@type": "AggregateRating",
