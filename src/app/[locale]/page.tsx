@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import ProductConfigurator from "@/components/ProductConfigurator";
+import LifestyleBanner from "@/components/LifestyleBanner";
 import ReviewsSection from "@/components/ReviewsSection";
 import FAQSection from "@/components/FAQSection";
 import { BASE_PRICE_CENTS } from "@/lib/products";
@@ -44,7 +45,7 @@ export default async function HomePage({
     "@context": "https://schema.org",
     "@type": "Product",
     name: "BrushIQ Smart Electric Toothbrush",
-    description: "Customizable smart electric toothbrush with soft or medium bristles, standard or pro UV mode.",
+    description: "Smart electric toothbrush, available in four colors, with free worldwide shipping.",
     brand: { "@type": "Brand", name: "BrushIQ" },
     offers: {
       "@type": "Offer",
@@ -71,6 +72,7 @@ export default async function HomePage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
       <ProductConfigurator locale={locale} />
+      <LifestyleBanner />
       <ReviewsSection />
       <FAQSection />
     </>

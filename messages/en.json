@@ -8,17 +8,19 @@
     "reviews": "Reviews",
     "faq": "FAQ",
     "cart": "Cart",
-    "products": "Products"
+    "products": "Products",
+    "account": "Account"
   },
   "product": {
     "eyebrow": "BrushIQ Smart Toothbrush",
-    "title": "A brighter smile, built around you",
+    "title": "Smart brushing, made for you",
     "description": "Clinically-inspired sonic technology, a 30-day battery and a design you choose yourself. Pick your color, bristle feel and mode below.",
     "colorLabel": "Color",
     "colors": {
       "white": "Pearl White",
       "blue": "Signature Blue",
-      "black": "Midnight Black"
+      "black": "Midnight Black",
+      "sky": "Sky Blue"
     },
     "bristleLabel": "Bristle type",
     "bristles": {
@@ -173,12 +175,16 @@
       "required": "This field is required.",
       "invalidEmail": "Please enter a valid email address.",
       "invalidPhone": "Please enter a valid phone number."
-    }
+    },
+    "stripeCollectsNotice": "Your shipping address, phone number and email are collected securely on the next step, by Stripe.",
+    "signedInAs": "Signed in as"
   },
   "checkoutSuccess": {
     "heading": "Thank you for your order!",
     "description": "Your payment was successful. A confirmation email is on its way to you.",
-    "backToShop": "Back to shop"
+    "backToShop": "Back to shop",
+    "orderNumberLabel": "Your order number",
+    "trackOrder": "Track this order"
   },
   "checkoutCancel": {
     "heading": "Payment cancelled",
@@ -288,7 +294,75 @@
         "name": "BrushIQ Family Pack",
         "tagline": "Three brushes, one order — ideal for the whole household.",
         "description": "The BrushIQ Family Pack bundles three brushes together at a better price per brush, with each one still configurable by color, bristle type and mode."
+      },
+      "sky-blue": {
+        "name": "BrushIQ Sky Blue",
+        "tagline": "A lighter, brighter edition for a softer look.",
+        "description": "The BrushIQ Sky Blue brings a lighter shade to the lineup, with the same precision sonic motor found across the entire BrushIQ range."
       }
+    },
+    "shopNow": "Shop now",
+    "externalHeading": "Complete your routine",
+    "external": {
+      "nano-hydroxyapatite-toothpaste": {
+        "name": "Nano Hydroxyapatite Toothpaste",
+        "description": "Strengthens and restores enamel, relieves sensitivity and whitens — a gentle, fluoride-free addition to your daily routine."
+      },
+      "tongue-scraper": {
+        "name": "Stainless Steel Tongue Scraper",
+        "description": "Removes tongue buildup and bad breath fast. A simple stainless-steel habit for a cleaner mouth and fresher breath."
+      }
+    }
+  },
+  "lifestyle": {
+    "heading": "A whiter smile, every single day",
+    "body": "BrushIQ's 360° sonic head cleans every surface at once, lifting plaque and supporting a daily whitening routine — so fresh breath and healthier gums become part of your normal morning, not extra work.",
+    "photoAlt": "Woman smiling and holding the BrushIQ electric toothbrush on a plain white background.",
+    "photoPlaceholder": "Photo coming soon"
+  },
+  "track": {
+    "eyebrow": "Order tracking",
+    "heading": "Order",
+    "cancelled": "This order was cancelled.",
+    "status": {
+      "pending": "Order placed",
+      "paid": "Payment confirmed"
+    },
+    "itemsHeading": "Items",
+    "total": "Total",
+    "shippingHeading": "Shipping to",
+    "noteHeading": "Order note"
+  },
+  "auth": {
+    "signupHeading": "Create your account",
+    "signupSubheading": "Optional — you can also check out as a guest. An account just makes it easy to see past orders.",
+    "email": "Email address",
+    "password": "Password",
+    "passwordHint": "At least 8 characters, with a letter and a number.",
+    "invalidEmail": "Please enter a valid email address.",
+    "invalidPassword": "Password must be at least 8 characters and include a letter and a number.",
+    "required": "This field is required.",
+    "createAccount": "Create account",
+    "creatingAccount": "Creating account…",
+    "haveAccount": "Already have an account?",
+    "logIn": "Log in",
+    "loginHeading": "Log in",
+    "loggingIn": "Logging in…",
+    "noAccount": "Don't have an account?",
+    "signUp": "Sign up",
+    "invalidCredentials": "Incorrect email or password.",
+    "checkEmailHeading": "Check your inbox",
+    "checkEmailBody": "We've sent a confirmation link to your email address. Click it to activate your account."
+  },
+  "account": {
+    "heading": "My account",
+    "signOut": "Sign out",
+    "ordersHeading": "Your orders",
+    "noOrders": "No orders yet.",
+    "status": {
+      "pending": "Processing",
+      "paid": "Paid",
+      "cancelled": "Cancelled"
     }
   }
 }

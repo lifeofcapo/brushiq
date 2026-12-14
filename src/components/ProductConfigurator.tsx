@@ -4,18 +4,10 @@ import { useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
 import { useRouter } from "@/i18n/navigation";
 import clsx from "clsx";
-import {
-  bristleOptions,
-  colorOptions,
-  computeUnitPriceCents,
-  defaultSelection,
-  imageKeyForColor,
-  modeOptions,
-  packOptions,
-} from "@/lib/products";
+import { colorOptions, computeUnitPriceCents, defaultSelection } from "@/lib/products";
 import { useCartStore } from "@/lib/cart-store";
 import type { ProductSelection } from "@/types";
-import ProductImage from "./ProductImage";
+import ProductGallery from "./ProductGallery";
 import Reveal from "./Reveal";
 
 function formatPrice(cents: number, locale: string) {
@@ -59,19 +51,14 @@ export default function ProductConfigurator({
   return (
     <section id="product" className="container-page py-10 lg:py-16">
       <div className="grid gap-10 lg:grid-cols-[1.15fr_1fr] lg:gap-16">
-        {/* Left: product photo. Stays pinned in view (position: sticky) for
+        {/* Left: photo gallery. Stays pinned in view (position: sticky) for
             as long as the right column — which is taller, thanks to the
             detailed description and specs below — keeps scrolling. Once the
             right column runs out of content, the section ends and the page
             naturally continues to the next one. */}
         <div className="lg:sticky lg:top-24 lg:h-[calc(100vh-7rem)] lg:self-start">
           <Reveal className="h-full">
-            <ProductImage
-              imageKey={imageKeyForColor(selection.color)}
-              color={selection.color}
-              alt={t("title")}
-              className="aspect-square h-full w-full lg:aspect-auto"
-            />
+            <ProductGallery color={selection.color} alt={t("title")} className="h-full" />
           </Reveal>
         </div>
 
@@ -91,7 +78,7 @@ export default function ProductConfigurator({
             </div>
           </Reveal>
 
-          <Reveal delayMs={80} className="mt-8 space-y-6">
+          <Reveal delayMs={80} className="mt-8">
             <fieldset>
               <legend className="text-sm font-semibold text-slate-900">{t("colorLabel")}</legend>
               <div className="mt-3 flex gap-3">
@@ -117,82 +104,7 @@ export default function ProductConfigurator({
                   </button>
                 ))}
               </div>
-            </fieldset>
-
-            <fieldset>
-              <legend className="text-sm font-semibold text-slate-900">{t("bristleLabel")}</legend>
-              <div className="mt-3 flex flex-wrap gap-2">
-                {bristleOptions.map((option) => (
-                  <button
-                    key={option.id}
-                    type="button"
-                    onClick={() => update("bristle", option.id)}
-                    aria-pressed={selection.bristle === option.id}
-                    className={clsx(
-                      "rounded-full border px-4 py-2 text-sm font-medium transition",
-                      selection.bristle === option.id
-                        ? "border-brand-blue bg-brand-blue text-white"
-                        : "border-slate-200 text-slate-700 hover:border-brand-blue"
-                    )}
-                  >
-                    {t(`bristles.${option.id}`)}
-                  </button>
-                ))}
-              </div>
-            </fieldset>
-
-            <fieldset>
-              <legend className="text-sm font-semibold text-slate-900">{t("modeLabel")}</legend>
-              <div className="mt-3 flex flex-wrap gap-2">
-                {modeOptions.map((option) => (
-                  <button
-                    key={option.id}
-                    type="button"
-                    onClick={() => update("mode", option.id)}
-                    aria-pressed={selection.mode === option.id}
-                    className={clsx(
-                      "rounded-full border px-4 py-2 text-sm font-medium transition",
-                      selection.mode === option.id
-                        ? "border-brand-blue bg-brand-blue text-white"
-                        : "border-slate-200 text-slate-700 hover:border-brand-blue"
-                    )}
-                  >
-                    {t(`modes.${option.id}`)}
-                    {option.priceDeltaCents > 0 && (
-                      <span className="ml-1 opacity-70">
-                        +{formatPrice(option.priceDeltaCents, locale)}
-                      </span>
-                    )}
-                  </button>
-                ))}
-              </div>
-            </fieldset>
-
-            <fieldset>
-              <legend className="text-sm font-semibold text-slate-900">{t("packLabel")}</legend>
-              <div className="mt-3 flex flex-wrap gap-2">
-                {packOptions.map((option) => (
-                  <button
-                    key={option.id}
-                    type="button"
-                    onClick={() => update("pack", option.id)}
-                    aria-pressed={selection.pack === option.id}
-                    className={clsx(
-                      "rounded-full border px-4 py-2 text-sm font-medium transition",
-                      selection.pack === option.id
-                        ? "border-brand-blue bg-brand-blue text-white"
-                        : "border-slate-200 text-slate-700 hover:border-brand-blue"
-                    )}
-                  >
-                    {t(`packs.${option.id}`)}
-                    {option.priceDeltaCents > 0 && (
-                      <span className="ml-1 opacity-70">
-                        +{formatPrice(option.priceDeltaCents, locale)}
-                      </span>
-                    )}
-                  </button>
-                ))}
-              </div>
+              <p className="mt-2 text-sm text-slate-500">{t(`colors.${selection.color}`)}</p>
             </fieldset>
           </Reveal>
 

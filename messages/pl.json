@@ -8,17 +8,19 @@
     "reviews": "Opinie",
     "faq": "FAQ",
     "cart": "Koszyk",
-    "products": "Produkty"
+    "products": "Produkty",
+    "account": "Konto"
   },
   "product": {
     "eyebrow": "Inteligentna szczoteczka BrushIQ",
-    "title": "Jaśniejszy uśmiech, zaprojektowany przez Ciebie",
+    "title": "Inteligentne szczotkowanie, stworzone dla Ciebie",
     "description": "Technologia soniczna inspirowana rozwiązaniami klinicznymi, bateria wystarczająca na 30 dni i wygląd, który sam wybierasz. Wybierz kolor, twardość włosia i tryb poniżej.",
     "colorLabel": "Kolor",
     "colors": {
       "white": "Perłowa biel",
       "blue": "Błękit Signature",
-      "black": "Czerń Midnight"
+      "black": "Czerń Midnight",
+      "sky": "Błękitne Niebo"
     },
     "bristleLabel": "Rodzaj włosia",
     "bristles": {
@@ -173,12 +175,16 @@
       "required": "To pole jest wymagane.",
       "invalidEmail": "Podaj prawidłowy adres e-mail.",
       "invalidPhone": "Podaj prawidłowy numer telefonu."
-    }
+    },
+    "stripeCollectsNotice": "Twój adres dostawy, numer telefonu i email zostaną bezpiecznie zebrane w kolejnym kroku przez Stripe.",
+    "signedInAs": "Zalogowano jako"
   },
   "checkoutSuccess": {
     "heading": "Dziękujemy za zamówienie!",
     "description": "Twoja płatność zakończyła się sukcesem. Wkrótce otrzymasz e-mail z potwierdzeniem.",
-    "backToShop": "Wróć do sklepu"
+    "backToShop": "Wróć do sklepu",
+    "orderNumberLabel": "Numer Twojego zamówienia",
+    "trackOrder": "Śledź to zamówienie"
   },
   "checkoutCancel": {
     "heading": "Płatność anulowana",
@@ -288,7 +294,75 @@
         "name": "BrushIQ Zestaw rodzinny",
         "tagline": "Trzy szczoteczki, jedno zamówienie — idealne dla całego domu.",
         "description": "Zestaw rodzinny BrushIQ to trzy szczoteczki w lepszej cenie jednostkowej, z których każda pozostaje konfigurowalna pod względem koloru, rodzaju włosia i trybu."
+      },
+      "sky-blue": {
+        "name": "BrushIQ Błękitne Niebo",
+        "tagline": "Jaśniejsza, bardziej świetlista edycja o delikatniejszym wyglądzie.",
+        "description": "BrushIQ Błękitne Niebo wprowadza jaśniejszy odcień do gamy produktów, z tym samym precyzyjnym silnikiem sonicznym co cała linia BrushIQ."
       }
+    },
+    "shopNow": "Kup teraz",
+    "externalHeading": "Uzupełnij swoją rutynę",
+    "external": {
+      "nano-hydroxyapatite-toothpaste": {
+        "name": "Pasta do zębów z nanohydroksyapatytem",
+        "description": "Wzmacnia i odbudowuje szkliwo, łagodzi nadwrażliwość i wybiela — delikatny dodatek bez fluoru do codziennej rutyny."
+      },
+      "tongue-scraper": {
+        "name": "Stalowy skrobak do języka",
+        "description": "Szybko usuwa nalot z języka i nieświeży oddech. Prosty, stalowy nawyk dla czystszych ust i świeższego oddechu."
+      }
+    }
+  },
+  "lifestyle": {
+    "heading": "Bielszy uśmiech, każdego dnia",
+    "body": "Soniczna końcówka 360° BrushIQ czyści całą powierzchnię jednocześnie, usuwa płytkę nazębną i wspiera codzienną rutynę wybielania — dzięki czemu świeży oddech i zdrowsze dziąsła stają się częścią Twojego poranka bez dodatkowego wysiłku.",
+    "photoAlt": "Uśmiechnięta kobieta trzymająca elektryczną szczoteczkę BrushIQ na jednolitym białym tle.",
+    "photoPlaceholder": "Zdjęcie wkrótce"
+  },
+  "track": {
+    "eyebrow": "Śledzenie zamówienia",
+    "heading": "Zamówienie",
+    "cancelled": "To zamówienie zostało anulowane.",
+    "status": {
+      "pending": "Zamówienie złożone",
+      "paid": "Płatność potwierdzona"
+    },
+    "itemsHeading": "Produkty",
+    "total": "Razem",
+    "shippingHeading": "Wysyłka do",
+    "noteHeading": "Notatka do zamówienia"
+  },
+  "auth": {
+    "signupHeading": "Załóż konto",
+    "signupSubheading": "Opcjonalnie — możesz też złożyć zamówienie jako gość. Konto ułatwia jedynie podgląd wcześniejszych zamówień.",
+    "email": "Adres e-mail",
+    "password": "Hasło",
+    "passwordHint": "Co najmniej 8 znaków, z literą i cyfrą.",
+    "invalidEmail": "Podaj prawidłowy adres e-mail.",
+    "invalidPassword": "Hasło musi mieć co najmniej 8 znaków oraz zawierać literę i cyfrę.",
+    "required": "To pole jest wymagane.",
+    "createAccount": "Utwórz konto",
+    "creatingAccount": "Tworzenie konta…",
+    "haveAccount": "Masz już konto?",
+    "logIn": "Zaloguj się",
+    "loginHeading": "Zaloguj się",
+    "loggingIn": "Logowanie…",
+    "noAccount": "Nie masz konta?",
+    "signUp": "Zarejestruj się",
+    "invalidCredentials": "Nieprawidłowy email lub hasło.",
+    "checkEmailHeading": "Sprawdź swoją skrzynkę",
+    "checkEmailBody": "Wysłaliśmy link potwierdzający na Twój adres e-mail. Kliknij go, aby aktywować konto."
+  },
+  "account": {
+    "heading": "Moje konto",
+    "signOut": "Wyloguj się",
+    "ordersHeading": "Twoje zamówienia",
+    "noOrders": "Brak zamówień.",
+    "status": {
+      "pending": "W trakcie realizacji",
+      "paid": "Opłacone",
+      "cancelled": "Anulowane"
     }
   }
 }

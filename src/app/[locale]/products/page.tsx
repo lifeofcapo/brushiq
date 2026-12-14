@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import { catalog, computeUnitPriceCents, imageKeyForColor } from "@/lib/products";
+import { catalog, computeUnitPriceCents, galleryKeysForColor } from "@/lib/products";
 import ProductImage from "@/components/ProductImage";
 import Reveal from "@/components/Reveal";
 
@@ -61,7 +61,7 @@ export default async function ProductsPage({
 
       <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
         {catalog.map((entry, index) => {
-          const priceCents = computeUnitPriceCents(entry.initialSelection);
+          const priceCents = computeUnitPriceCents({ color: entry.color });
           return (
             <Reveal key={entry.slug} delayMs={index * 60}>
               <Link
@@ -69,8 +69,8 @@ export default async function ProductsPage({
                 className="group block overflow-hidden rounded-xl2 border border-slate-100 bg-white shadow-sm transition hover:shadow-soft"
               >
                 <ProductImage
-                  imageKey={imageKeyForColor(entry.initialSelection.color)}
-                  color={entry.initialSelection.color}
+                  imageKey={galleryKeysForColor(entry.color)[0]}
+                  color={entry.color}
                   alt={t(`items.${entry.slug}.name`)}
                   className="aspect-square w-full transition group-hover:scale-[1.02]"
                 />

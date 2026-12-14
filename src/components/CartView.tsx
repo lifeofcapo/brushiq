@@ -61,10 +61,7 @@ export default function CartView() {
                 />
                 <div className="flex-1">
                   <p className="font-semibold text-slate-900">BrushIQ</p>
-                  <p className="text-sm text-slate-500">
-                    {tp(`colors.${item.selection.color}`)} · {tp(`bristles.${item.selection.bristle}`)} ·{" "}
-                    {tp(`modes.${item.selection.mode}`)} · {tp(`packs.${item.selection.pack}`)}
-                  </p>
+                  <p className="text-sm text-slate-500">{tp(`colors.${item.selection.color}`)}</p>
                   <div className="mt-2 flex items-center gap-2">
                     <label className="text-sm text-slate-500" htmlFor={`qty-${item.id}`}>
                       {t("quantity")}

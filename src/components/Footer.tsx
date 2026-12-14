@@ -10,14 +10,19 @@ export default function Footer() {
       <div className="container-page grid gap-10 py-14 md:grid-cols-3">
         <div>
           <div className="flex items-center gap-2 font-extrabold text-brand-blue">
-            <span className="inline-block h-6 w-6 rounded-full bg-brand-blue" aria-hidden />
+            <span
+              className="inline-block h-6 w-6 rounded-full bg-brand-blue"
+              aria-hidden
+            />
             BrushIQ
           </div>
           <p className="mt-3 max-w-xs text-sm text-slate-500">{t("tagline")}</p>
         </div>
 
         <div>
-          <h3 className="text-sm font-semibold text-slate-900">{t("companyHeading")}</h3>
+          <h3 className="text-sm font-semibold text-slate-900">
+            {t("companyHeading")}
+          </h3>
           <ul className="mt-3 space-y-2 text-sm text-slate-500">
             <li>
               <Link href="/privacy-policy" className="hover:text-brand-blue">
@@ -38,9 +43,14 @@ export default function Footer() {
         </div>
 
         <div>
-          <h3 className="text-sm font-semibold text-slate-900">{t("contactHeading")}</h3>
+          <h3 className="text-sm font-semibold text-slate-900">
+            {t("contactHeading")}
+          </h3>
           <p className="mt-3 text-sm text-slate-500">
-            <a href="mailto:support@brushiq.store" className="hover:text-brand-blue">
+            <a
+              href="mailto:support@brushiq.store"
+              className="hover:text-brand-blue"
+            >
               support@brushiq.store
             </a>
           </p>

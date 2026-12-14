@@ -60,7 +60,7 @@ export default async function ProductDetailPage({
     offers: {
       "@type": "Offer",
       priceCurrency: "USD",
-      price: (computeUnitPriceCents(entry.initialSelection) / 100).toFixed(2),
+      price: (computeUnitPriceCents({ color: entry.color }) / 100).toFixed(2),
       availability: "https://schema.org/InStock",
       url: `${siteUrl}/${locale}/products/${slug}`,
     },
@@ -79,7 +79,7 @@ export default async function ProductDetailPage({
         </Link>
       </div>
 
-      <ProductConfigurator locale={locale} initialSelection={entry.initialSelection} />
+      <ProductConfigurator locale={locale} initialSelection={{ color: entry.color }} />
       <ReviewsSection />
       <FAQSection />
     </>

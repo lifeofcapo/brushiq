@@ -8,17 +8,19 @@
     "reviews": "Bewertungen",
     "faq": "FAQ",
     "cart": "Warenkorb",
-    "products": "Produkte"
+    "products": "Produkte",
+    "account": "Konto"
   },
   "product": {
     "eyebrow": "BrushIQ Smart-Zahnbürste",
-    "title": "Ein strahlenderes Lächeln, ganz nach deinen Vorstellungen",
+    "title": "Intelligentes Putzen, ganz nach deinen Wünschen",
     "description": "Klinisch inspirierte Schalltechnologie, 30 Tage Akkulaufzeit und ein Design, das du selbst wählst. Wähle unten Farbe, Borstengefühl und Modus.",
     "colorLabel": "Farbe",
     "colors": {
       "white": "Perlweiß",
       "blue": "Signature Blau",
-      "black": "Mitternachtsschwarz"
+      "black": "Mitternachtsschwarz",
+      "sky": "Himmelblau"
     },
     "bristleLabel": "Borstenart",
     "bristles": {
@@ -173,12 +175,16 @@
       "required": "Dieses Feld ist erforderlich.",
       "invalidEmail": "Bitte gib eine gültige E-Mail-Adresse ein.",
       "invalidPhone": "Bitte gib eine gültige Telefonnummer ein."
-    }
+    },
+    "stripeCollectsNotice": "Deine Lieferadresse, Telefonnummer und E-Mail werden im nächsten Schritt sicher von Stripe erfasst.",
+    "signedInAs": "Angemeldet als"
   },
   "checkoutSuccess": {
     "heading": "Danke für deine Bestellung!",
     "description": "Deine Zahlung war erfolgreich. Eine Bestätigungs-E-Mail ist bereits unterwegs.",
-    "backToShop": "Zurück zum Shop"
+    "backToShop": "Zurück zum Shop",
+    "orderNumberLabel": "Deine Bestellnummer",
+    "trackOrder": "Diese Bestellung verfolgen"
   },
   "checkoutCancel": {
     "heading": "Zahlung abgebrochen",
@@ -288,7 +294,75 @@
         "name": "BrushIQ Familienpack",
         "tagline": "Drei Bürsten, eine Bestellung — ideal für den ganzen Haushalt.",
         "description": "Das BrushIQ Familienpack bündelt drei Bürsten zu einem besseren Preis pro Stück, jede davon weiterhin anpassbar in Farbe, Borstenart und Modus."
+      },
+      "sky-blue": {
+        "name": "BrushIQ Himmelblau",
+        "tagline": "Eine hellere, leuchtendere Edition für einen softeren Look.",
+        "description": "Die BrushIQ Himmelblau bringt einen helleren Farbton in die Reihe — mit demselben präzisen Schallmotor wie die gesamte BrushIQ-Palette."
       }
+    },
+    "shopNow": "Jetzt kaufen",
+    "externalHeading": "Ergänze deine Routine",
+    "external": {
+      "nano-hydroxyapatite-toothpaste": {
+        "name": "Nano-Hydroxylapatit-Zahnpasta",
+        "description": "Stärkt und repariert den Zahnschmelz, lindert Empfindlichkeit und hellt die Zähne auf — eine sanfte, fluoridfreie Ergänzung deiner täglichen Routine."
+      },
+      "tongue-scraper": {
+        "name": "Zungenschaber aus Edelstahl",
+        "description": "Entfernt Zungenbelag und Mundgeruch schnell. Eine einfache Gewohnheit aus Edelstahl für einen saubereren Mund und frischeren Atem."
+      }
+    }
+  },
+  "lifestyle": {
+    "heading": "Ein strahlenderes Lächeln, jeden Tag",
+    "body": "Der 360°-Schallkopf von BrushIQ reinigt jede Oberfläche auf einmal, entfernt Plaque und unterstützt eine tägliche Aufhellungsroutine — damit frischer Atem und gesündere Zahnfleisch ganz nebenbei zum Alltag werden.",
+    "photoAlt": "Lächelnde Frau hält die elektrische BrushIQ-Zahnbürste vor einem schlichten weißen Hintergrund.",
+    "photoPlaceholder": "Foto folgt in Kürze"
+  },
+  "track": {
+    "eyebrow": "Bestellverfolgung",
+    "heading": "Bestellung",
+    "cancelled": "Diese Bestellung wurde storniert.",
+    "status": {
+      "pending": "Bestellung aufgegeben",
+      "paid": "Zahlung bestätigt"
+    },
+    "itemsHeading": "Artikel",
+    "total": "Gesamt",
+    "shippingHeading": "Lieferung an",
+    "noteHeading": "Bestellhinweis"
+  },
+  "auth": {
+    "signupHeading": "Konto erstellen",
+    "signupSubheading": "Optional — du kannst auch als Gast bestellen. Mit einem Konto siehst du deine bisherigen Bestellungen einfacher.",
+    "email": "E-Mail-Adresse",
+    "password": "Passwort",
+    "passwordHint": "Mindestens 8 Zeichen, mit einem Buchstaben und einer Zahl.",
+    "invalidEmail": "Bitte gib eine gültige E-Mail-Adresse ein.",
+    "invalidPassword": "Das Passwort muss mindestens 8 Zeichen lang sein und einen Buchstaben sowie eine Zahl enthalten.",
+    "required": "Dieses Feld ist erforderlich.",
+    "createAccount": "Konto erstellen",
+    "creatingAccount": "Konto wird erstellt…",
+    "haveAccount": "Du hast bereits ein Konto?",
+    "logIn": "Anmelden",
+    "loginHeading": "Anmelden",
+    "loggingIn": "Anmeldung läuft…",
+    "noAccount": "Du hast noch kein Konto?",
+    "signUp": "Registrieren",
+    "invalidCredentials": "E-Mail oder Passwort falsch.",
+    "checkEmailHeading": "Schau in dein Postfach",
+    "checkEmailBody": "Wir haben dir einen Bestätigungslink per E-Mail geschickt. Klicke darauf, um dein Konto zu aktivieren."
+  },
+  "account": {
+    "heading": "Mein Konto",
+    "signOut": "Abmelden",
+    "ordersHeading": "Deine Bestellungen",
+    "noOrders": "Noch keine Bestellungen.",
+    "status": {
+      "pending": "In Bearbeitung",
+      "paid": "Bezahlt",
+      "cancelled": "Storniert"
     }
   }
 }

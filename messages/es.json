@@ -8,17 +8,19 @@
     "reviews": "Opiniones",
     "faq": "Preguntas frecuentes",
     "cart": "Carrito",
-    "products": "Productos"
+    "products": "Productos",
+    "account": "Cuenta"
   },
   "product": {
     "eyebrow": "Cepillo inteligente BrushIQ",
-    "title": "Una sonrisa más brillante, diseñada por ti",
+    "title": "Cepillado inteligente, hecho para ti",
     "description": "Tecnología sónica de inspiración clínica, batería de 30 días y un diseño que eliges tú mismo. Elige el color, la textura de las cerdas y el modo a continuación.",
     "colorLabel": "Color",
     "colors": {
       "white": "Blanco Perla",
       "blue": "Azul Signature",
-      "black": "Negro Medianoche"
+      "black": "Negro Medianoche",
+      "sky": "Azul Cielo"
     },
     "bristleLabel": "Tipo de cerdas",
     "bristles": {
@@ -173,12 +175,16 @@
       "required": "Este campo es obligatorio.",
       "invalidEmail": "Introduce una dirección de correo válida.",
       "invalidPhone": "Introduce un número de teléfono válido."
-    }
+    },
+    "stripeCollectsNotice": "Tu dirección de envío, teléfono y correo electrónico se recogen de forma segura en el siguiente paso, a través de Stripe.",
+    "signedInAs": "Sesión iniciada como"
   },
   "checkoutSuccess": {
     "heading": "¡Gracias por tu pedido!",
     "description": "Tu pago se ha realizado con éxito. Recibirás un correo de confirmación en breve.",
-    "backToShop": "Volver a la tienda"
+    "backToShop": "Volver a la tienda",
+    "orderNumberLabel": "Tu número de pedido",
+    "trackOrder": "Seguir este pedido"
   },
   "checkoutCancel": {
     "heading": "Pago cancelado",
@@ -288,7 +294,75 @@
         "name": "BrushIQ Pack Familiar",
         "tagline": "Tres cepillos, un solo pedido — ideal para toda la casa.",
         "description": "El Pack Familiar de BrushIQ incluye tres cepillos a un mejor precio por unidad, cada uno personalizable en color, tipo de cerdas y modo."
+      },
+      "sky-blue": {
+        "name": "BrushIQ Azul Cielo",
+        "tagline": "Una edición más clara y luminosa para un look más suave.",
+        "description": "El BrushIQ Azul Cielo aporta un tono más claro a la gama, con el mismo motor sónico de precisión de toda la línea BrushIQ."
       }
+    },
+    "shopNow": "Comprar ahora",
+    "externalHeading": "Completa tu rutina",
+    "external": {
+      "nano-hydroxyapatite-toothpaste": {
+        "name": "Pasta de dientes de nanohidroxiapatita",
+        "description": "Refuerza y repara el esmalte, alivia la sensibilidad y blanquea — un complemento suave y sin flúor para tu rutina diaria."
+      },
+      "tongue-scraper": {
+        "name": "Limpiador de lengua de acero inoxidable",
+        "description": "Elimina los restos de la lengua y el mal aliento rápidamente. Un hábito sencillo en acero inoxidable para una boca más limpia y un aliento más fresco."
+      }
+    }
+  },
+  "lifestyle": {
+    "heading": "Una sonrisa más blanca, cada día",
+    "body": "El cabezal sónico 360° de BrushIQ limpia toda la superficie a la vez, elimina la placa y apoya una rutina diaria de blanqueamiento — para que un aliento fresco y encías más sanas formen parte de tu rutina, sin esfuerzo extra.",
+    "photoAlt": "Mujer sonriendo y sosteniendo el cepillo eléctrico BrushIQ sobre un fondo blanco liso.",
+    "photoPlaceholder": "Foto próximamente"
+  },
+  "track": {
+    "eyebrow": "Seguimiento de pedido",
+    "heading": "Pedido",
+    "cancelled": "Este pedido fue cancelado.",
+    "status": {
+      "pending": "Pedido realizado",
+      "paid": "Pago confirmado"
+    },
+    "itemsHeading": "Artículos",
+    "total": "Total",
+    "shippingHeading": "Enviar a",
+    "noteHeading": "Nota del pedido"
+  },
+  "auth": {
+    "signupHeading": "Crea tu cuenta",
+    "signupSubheading": "Opcional — también puedes pagar como invitado. Tener una cuenta facilita ver tus pedidos anteriores.",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "passwordHint": "Al menos 8 caracteres, con una letra y un número.",
+    "invalidEmail": "Introduce una dirección de correo válida.",
+    "invalidPassword": "La contraseña debe tener al menos 8 caracteres e incluir una letra y un número.",
+    "required": "Este campo es obligatorio.",
+    "createAccount": "Crear cuenta",
+    "creatingAccount": "Creando cuenta…",
+    "haveAccount": "¿Ya tienes una cuenta?",
+    "logIn": "Iniciar sesión",
+    "loginHeading": "Iniciar sesión",
+    "loggingIn": "Iniciando sesión…",
+    "noAccount": "¿No tienes una cuenta?",
+    "signUp": "Regístrate",
+    "invalidCredentials": "Correo electrónico o contraseña incorrectos.",
+    "checkEmailHeading": "Revisa tu correo",
+    "checkEmailBody": "Te hemos enviado un enlace de confirmación a tu correo. Haz clic en él para activar tu cuenta."
+  },
+  "account": {
+    "heading": "Mi cuenta",
+    "signOut": "Cerrar sesión",
+    "ordersHeading": "Tus pedidos",
+    "noOrders": "Todavía no hay pedidos.",
+    "status": {
+      "pending": "En proceso",
+      "paid": "Pagado",
+      "cancelled": "Cancelado"
     }
   }
 }

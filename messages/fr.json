@@ -8,17 +8,19 @@
     "reviews": "Avis",
     "faq": "FAQ",
     "cart": "Panier",
-    "products": "Produits"
+    "products": "Produits",
+    "account": "Compte"
   },
   "product": {
     "eyebrow": "Brosse intelligente BrushIQ",
-    "title": "Un sourire plus éclatant, pensé pour vous",
+    "title": "Un brossage intelligent, pensé pour vous",
     "description": "Technologie sonique d'inspiration clinique, autonomie de 30 jours et un design que vous choisissez vous-même. Sélectionnez votre couleur, la souplesse des poils et le mode ci-dessous.",
     "colorLabel": "Couleur",
     "colors": {
       "white": "Blanc Perle",
       "blue": "Bleu Signature",
-      "black": "Noir Minuit"
+      "black": "Noir Minuit",
+      "sky": "Bleu Ciel"
     },
     "bristleLabel": "Type de poils",
     "bristles": {
@@ -173,12 +175,16 @@
       "required": "Ce champ est obligatoire.",
       "invalidEmail": "Veuillez saisir une adresse e-mail valide.",
       "invalidPhone": "Veuillez saisir un numéro de téléphone valide."
-    }
+    },
+    "stripeCollectsNotice": "Votre adresse de livraison, votre téléphone et votre e-mail sont recueillis en toute sécurité à l'étape suivante, par Stripe.",
+    "signedInAs": "Connecté en tant que"
   },
   "checkoutSuccess": {
     "heading": "Merci pour votre commande !",
     "description": "Votre paiement a été effectué avec succès. Un e-mail de confirmation va vous être envoyé.",
-    "backToShop": "Retour à la boutique"
+    "backToShop": "Retour à la boutique",
+    "orderNumberLabel": "Votre numéro de commande",
+    "trackOrder": "Suivre cette commande"
   },
   "checkoutCancel": {
     "heading": "Paiement annulé",
@@ -288,7 +294,75 @@
         "name": "BrushIQ Pack Famille",
         "tagline": "Trois brosses, une seule commande — idéal pour toute la famille.",
         "description": "Le Pack Famille BrushIQ regroupe trois brosses à un meilleur prix unitaire, chacune personnalisable en couleur, type de poils et mode."
+      },
+      "sky-blue": {
+        "name": "BrushIQ Bleu Ciel",
+        "tagline": "Une édition plus claire et lumineuse pour un look plus doux.",
+        "description": "La BrushIQ Bleu Ciel apporte une teinte plus claire à la gamme, avec le même moteur sonique de précision que toute la gamme BrushIQ."
       }
+    },
+    "shopNow": "Acheter maintenant",
+    "externalHeading": "Complétez votre routine",
+    "external": {
+      "nano-hydroxyapatite-toothpaste": {
+        "name": "Dentifrice à la nano-hydroxyapatite",
+        "description": "Renforce et répare l'émail, apaise la sensibilité et blanchit — un complément doux et sans fluor à votre routine quotidienne."
+      },
+      "tongue-scraper": {
+        "name": "Gratte-langue en acier inoxydable",
+        "description": "Élimine rapidement les résidus de la langue et la mauvaise haleine. Un geste simple en acier inoxydable pour une bouche plus propre et une haleine plus fraîche."
+      }
+    }
+  },
+  "lifestyle": {
+    "heading": "Un sourire plus blanc, chaque jour",
+    "body": "La tête sonique à 360° de BrushIQ nettoie toute la surface en une seule fois, élimine la plaque et accompagne une routine de blanchiment quotidienne — pour qu'une haleine fraîche et des gencives plus saines deviennent naturelles, sans effort supplémentaire.",
+    "photoAlt": "Femme souriante tenant la brosse à dents électrique BrushIQ sur un fond blanc uni.",
+    "photoPlaceholder": "Photo à venir"
+  },
+  "track": {
+    "eyebrow": "Suivi de commande",
+    "heading": "Commande",
+    "cancelled": "Cette commande a été annulée.",
+    "status": {
+      "pending": "Commande passée",
+      "paid": "Paiement confirmé"
+    },
+    "itemsHeading": "Articles",
+    "total": "Total",
+    "shippingHeading": "Livraison à",
+    "noteHeading": "Note de commande"
+  },
+  "auth": {
+    "signupHeading": "Créez votre compte",
+    "signupSubheading": "Facultatif — vous pouvez aussi commander en tant qu'invité. Un compte facilite simplement le suivi de vos commandes passées.",
+    "email": "Adresse e-mail",
+    "password": "Mot de passe",
+    "passwordHint": "Au moins 8 caractères, avec une lettre et un chiffre.",
+    "invalidEmail": "Veuillez saisir une adresse e-mail valide.",
+    "invalidPassword": "Le mot de passe doit comporter au moins 8 caractères, avec une lettre et un chiffre.",
+    "required": "Ce champ est obligatoire.",
+    "createAccount": "Créer un compte",
+    "creatingAccount": "Création du compte…",
+    "haveAccount": "Vous avez déjà un compte ?",
+    "logIn": "Se connecter",
+    "loginHeading": "Se connecter",
+    "loggingIn": "Connexion…",
+    "noAccount": "Vous n'avez pas de compte ?",
+    "signUp": "S'inscrire",
+    "invalidCredentials": "E-mail ou mot de passe incorrect.",
+    "checkEmailHeading": "Consultez votre boîte mail",
+    "checkEmailBody": "Nous vous avons envoyé un lien de confirmation par e-mail. Cliquez dessus pour activer votre compte."
+  },
+  "account": {
+    "heading": "Mon compte",
+    "signOut": "Se déconnecter",
+    "ordersHeading": "Vos commandes",
+    "noOrders": "Aucune commande pour le moment.",
+    "status": {
+      "pending": "En cours",
+      "paid": "Payée",
+      "cancelled": "Annulée"
     }
   }
 }

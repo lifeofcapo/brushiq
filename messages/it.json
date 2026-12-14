@@ -8,17 +8,19 @@
     "reviews": "Recensioni",
     "faq": "FAQ",
     "cart": "Carrello",
-    "products": "Prodotti"
+    "products": "Prodotti",
+    "account": "Account"
   },
   "product": {
     "eyebrow": "Spazzolino smart BrushIQ",
-    "title": "Un sorriso più luminoso, pensato per te",
+    "title": "Spazzolamento intelligente, su misura per te",
     "description": "Tecnologia sonica di ispirazione clinica, 30 giorni di autonomia e un design che scegli tu. Seleziona colore, morbidezza delle setole e modalità qui sotto.",
     "colorLabel": "Colore",
     "colors": {
       "white": "Bianco Perla",
       "blue": "Blu Signature",
-      "black": "Nero Mezzanotte"
+      "black": "Nero Mezzanotte",
+      "sky": "Blu Cielo"
     },
     "bristleLabel": "Tipo di setole",
     "bristles": {
@@ -173,12 +175,16 @@
       "required": "Questo campo è obbligatorio.",
       "invalidEmail": "Inserisci un indirizzo email valido.",
       "invalidPhone": "Inserisci un numero di telefono valido."
-    }
+    },
+    "stripeCollectsNotice": "Il tuo indirizzo di spedizione, telefono ed email vengono raccolti in modo sicuro al passaggio successivo, tramite Stripe.",
+    "signedInAs": "Accesso effettuato come"
   },
   "checkoutSuccess": {
     "heading": "Grazie per il tuo ordine!",
     "description": "Il pagamento è andato a buon fine. A breve riceverai un'email di conferma.",
-    "backToShop": "Torna al negozio"
+    "backToShop": "Torna al negozio",
+    "orderNumberLabel": "Il tuo numero d'ordine",
+    "trackOrder": "Traccia questo ordine"
   },
   "checkoutCancel": {
     "heading": "Pagamento annullato",
@@ -288,7 +294,75 @@
         "name": "BrushIQ Confezione Famiglia",
         "tagline": "Tre spazzolini, un solo ordine — ideale per tutta la famiglia.",
         "description": "La Confezione Famiglia BrushIQ include tre spazzolini a un prezzo unitario migliore, ciascuno personalizzabile per colore, tipo di setole e modalità."
+      },
+      "sky-blue": {
+        "name": "BrushIQ Blu Cielo",
+        "tagline": "Un'edizione più chiara e luminosa per un look più delicato.",
+        "description": "Il BrushIQ Blu Cielo porta una tonalità più chiara nella gamma, con lo stesso motore sonico di precisione di tutta la linea BrushIQ."
       }
+    },
+    "shopNow": "Acquista ora",
+    "externalHeading": "Completa la tua routine",
+    "external": {
+      "nano-hydroxyapatite-toothpaste": {
+        "name": "Dentifricio alla nano-idrossiapatite",
+        "description": "Rinforza e ripara lo smalto, allevia la sensibilità e sbianca — un'aggiunta delicata e senza fluoro alla tua routine quotidiana."
+      },
+      "tongue-scraper": {
+        "name": "Pulisci lingua in acciaio inossidabile",
+        "description": "Rimuove rapidamente i residui sulla lingua e l'alito cattivo. Un semplice gesto in acciaio inossidabile per una bocca più pulita e un alito più fresco."
+      }
+    }
+  },
+  "lifestyle": {
+    "heading": "Un sorriso più bianco, ogni giorno",
+    "body": "La testina sonica a 360° di BrushIQ pulisce ogni superficie in un colpo solo, rimuove la placca e supporta una routine di sbiancamento quotidiana — così un alito fresco e gengive più sane diventano parte della normalità, senza sforzo in più.",
+    "photoAlt": "Donna sorridente che tiene lo spazzolino elettrico BrushIQ su sfondo bianco neutro.",
+    "photoPlaceholder": "Foto in arrivo"
+  },
+  "track": {
+    "eyebrow": "Tracciamento ordine",
+    "heading": "Ordine",
+    "cancelled": "Questo ordine è stato annullato.",
+    "status": {
+      "pending": "Ordine effettuato",
+      "paid": "Pagamento confermato"
+    },
+    "itemsHeading": "Articoli",
+    "total": "Totale",
+    "shippingHeading": "Spedizione a",
+    "noteHeading": "Nota dell'ordine"
+  },
+  "auth": {
+    "signupHeading": "Crea il tuo account",
+    "signupSubheading": "Facoltativo — puoi anche procedere come ospite. Avere un account rende più semplice vedere gli ordini passati.",
+    "email": "Indirizzo email",
+    "password": "Password",
+    "passwordHint": "Almeno 8 caratteri, con una lettera e un numero.",
+    "invalidEmail": "Inserisci un indirizzo email valido.",
+    "invalidPassword": "La password deve contenere almeno 8 caratteri, con una lettera e un numero.",
+    "required": "Questo campo è obbligatorio.",
+    "createAccount": "Crea account",
+    "creatingAccount": "Creazione account…",
+    "haveAccount": "Hai già un account?",
+    "logIn": "Accedi",
+    "loginHeading": "Accedi",
+    "loggingIn": "Accesso in corso…",
+    "noAccount": "Non hai un account?",
+    "signUp": "Registrati",
+    "invalidCredentials": "Email o password non corretti.",
+    "checkEmailHeading": "Controlla la tua posta",
+    "checkEmailBody": "Ti abbiamo inviato un link di conferma via email. Cliccalo per attivare il tuo account."
+  },
+  "account": {
+    "heading": "Il mio account",
+    "signOut": "Esci",
+    "ordersHeading": "I tuoi ordini",
+    "noOrders": "Ancora nessun ordine.",
+    "status": {
+      "pending": "In lavorazione",
+      "paid": "Pagato",
+      "cancelled": "Annullato"
     }
   }
 }

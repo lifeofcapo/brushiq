@@ -40,6 +40,21 @@ export default function Header() {
         <div className="flex items-center gap-3">
           <LanguageSwitcher />
           <Link
+            href="/account"
+            className="hidden h-10 w-10 items-center justify-center rounded-full border border-slate-200 text-slate-700 hover:border-brand-blue hover:text-brand-blue sm:inline-flex"
+            aria-label={t("account")}
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden>
+              <circle cx="12" cy="8" r="3.5" stroke="currentColor" strokeWidth="1.6" />
+              <path
+                d="M4.5 20c1.4-3.4 4.4-5.2 7.5-5.2s6.1 1.8 7.5 5.2"
+                stroke="currentColor"
+                strokeWidth="1.6"
+                strokeLinecap="round"
+              />
+            </svg>
+          </Link>
+          <Link
             href="/cart"
             className="relative inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 text-slate-700 hover:border-brand-blue hover:text-brand-blue"
             aria-label={t("cart")}

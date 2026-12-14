@@ -1,30 +1,35 @@
-export type ColorOptionId = "white" | "blue" | "black";
-export type BristleOptionId = "soft" | "medium";
-export type ModeOptionId = "standard" | "pro";
-export type PackOptionId = "single" | "family";
+export type ColorOptionId = "white" | "blue" | "black" | "sky";
 
 export interface ProductSelection {
   color: ColorOptionId;
-  bristle: BristleOptionId;
-  mode: ModeOptionId;
-  pack: PackOptionId;
 }
 
 export interface CartItem {
-  id: string; // derived from selection
+  id: string; // derived from selection (= color)
   selection: ProductSelection;
   quantity: number;
   unitPriceCents: number;
 }
 
-export interface ShippingDetails {
-  firstName: string;
-  lastName: string;
-  email: string;
-  phone: string;
-  address: string;
-  city: string;
-  postalCode: string;
-  country: string;
-  orderNote?: string;
+export interface Order {
+  order_number: string;
+  status: "pending" | "paid" | "cancelled";
+  items: CartItem[];
+  order_note: string | null;
+  email: string | null;
+  phone: string | null;
+  shipping: {
+    name?: string | null;
+    line1?: string | null;
+    line2?: string | null;
+    city?: string | null;
+    state?: string | null;
+    postal_code?: string | null;
+    country?: string | null;
+  } | null;
+  amount_total: number;
+  currency: string;
+  stripe_session_id: string | null;
+  created_at: string;
+  updated_at: string;
 }
