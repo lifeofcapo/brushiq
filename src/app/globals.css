@@ -116,10 +116,4 @@
   .marquee-track {
     animation: marquee-scroll 42s linear infinite;
   }
-
-  .marquee-wrapper:hover .marquee-track,
-  .marquee-track:focus-within {
-    animation-play-state: paused;
-  }
 }
-
