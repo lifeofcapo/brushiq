@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { useTranslations } from "next-intl";
+import { useTranslations, useLocale } from "next-intl";
 import { useRouter, Link } from "@/i18n/navigation";
 import { supabase } from "@/lib/supabase";
 
@@ -18,7 +18,11 @@ async function offerToSaveCredential(email: string, password: string) {
     if ("PasswordCredential" in window && navigator.credentials) {
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
       const PasswordCredentialCtor = (window as any).PasswordCredential;
-      const credential = new PasswordCredentialCtor({ id: email, password, name: email });
+      const credential = new PasswordCredentialCtor({
+        id: email,
+        password,
+        name: email,
+      });
       await navigator.credentials.store(credential);
     }
   } catch {
@@ -29,10 +33,13 @@ async function offerToSaveCredential(email: string, password: string) {
 
 export default function SignupForm() {
   const t = useTranslations("auth");
+  const locale = useLocale();
   const router = useRouter();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
-  const [errors, setErrors] = useState<{ email?: string; password?: string }>({});
+  const [errors, setErrors] = useState<{ email?: string; password?: string }>(
+    {},
+  );
   const [loading, setLoading] = useState(false);
   const [formError, setFormError] = useState<string | null>(null);
   const [checkEmail, setCheckEmail] = useState(false);
@@ -48,7 +55,13 @@ export default function SignupForm() {
     if (Object.keys(nextErrors).length > 0) return;
 
     setLoading(true);
-    const { data, error } = await supabase.auth.signUp({ email: email.trim(), password });
+    const { data, error } = await supabase.auth.signUp({
+      email: email.trim(),
+      password,
+      options: {
+        emailRedirectTo: `${window.location.origin}/${locale}/account`,
+      },
+    });
     setLoading(false);
 
     if (error) {
@@ -70,7 +83,9 @@ export default function SignupForm() {
   if (checkEmail) {
     return (
       <div className="card mx-auto mt-10 max-w-md text-center">
-        <h1 className="text-xl font-bold text-slate-900">{t("checkEmailHeading")}</h1>
+        <h1 className="text-xl font-bold text-slate-900">
+          {t("checkEmailHeading")}
+        </h1>
         <p className="mt-3 text-sm text-slate-600">{t("checkEmailBody")}</p>
       </div>
     );
@@ -78,7 +93,9 @@ export default function SignupForm() {
 
   return (
     <div className="container-page max-w-md py-14">
-      <h1 className="text-2xl font-extrabold text-slate-900">{t("signupHeading")}</h1>
+      <h1 className="text-2xl font-extrabold text-slate-900">
+        {t("signupHeading")}
+      </h1>
       <p className="mt-2 text-sm text-slate-500">{t("signupSubheading")}</p>
 
       <form onSubmit={handleSubmit} className="card mt-8 space-y-4">
@@ -98,11 +115,16 @@ export default function SignupForm() {
               errors.email ? "border-red-400" : "border-slate-200"
             }`}
           />
-          {errors.email && <p className="mt-1 text-xs text-red-500">{errors.email}</p>}
+          {errors.email && (
+            <p className="mt-1 text-xs text-red-500">{errors.email}</p>
+          )}
         </div>
 
         <div>
-          <label className="text-sm font-medium text-slate-700" htmlFor="password">
+          <label
+            className="text-sm font-medium text-slate-700"
+            htmlFor="password"
+          >
             {t("password")}
           </label>
           <input

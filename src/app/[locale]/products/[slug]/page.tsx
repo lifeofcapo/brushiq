@@ -9,8 +9,6 @@ import {
 import type { Locale } from "@/i18n/routing";
 import { locales } from "@/i18n/routing";
 import ProductConfigurator from "@/components/ProductConfigurator";
-import ReviewsSection from "@/components/ReviewsSection";
-import FAQSection from "@/components/FAQSection";
 
 export function generateStaticParams() {
   // One param set per (locale, localized slug) combination.
