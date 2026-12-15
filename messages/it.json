@@ -267,38 +267,33 @@
     }
   },
   "products": {
-    "seoTitle": "Negozio BrushIQ — Tutte le edizioni",
-    "seoDescription": "Scopri tutte le edizioni BrushIQ: Blu Signature, Bianco Perla, Nero Mezzanotte e il pacchetto famiglia. Spedizione gratuita in tutto il mondo su ogni ordine.",
-    "heading": "Negozio BrushIQ",
-    "subheading": "Scegli l'edizione più adatta alla tua routine — ogni spazzolino resta completamente personalizzabile al passaggio successivo.",
-    "viewDetails": "Vedi i dettagli",
-    "startingFrom": "Da",
+    "seoTitle": "Acquista BrushIQ — Tutte le edizioni",
+    "seoDescription": "Scopri ogni edizione BrushIQ: Rosa Signature, Bianco Perla, Verde Petrolio e Blu Cielo. Spedizione gratuita in tutto il mondo su ogni ordine.",
+    "heading": "Acquista BrushIQ",
+    "subheading": "Scegli l'edizione più adatta alla tua routine — ogni spazzolino è completamente personalizzabile al passaggio successivo.",
+    "viewDetails": "Vedi dettagli",
+    "startingFrom": "A partire da",
     "backToProducts": "Torna a tutti i prodotti",
     "items": {
-      "signature-blue": {
-        "name": "BrushIQ Blu Signature",
+      "signature-pink": {
+        "name": "BrushIQ Rosa Signature",
         "tagline": "Il nostro colore più venduto, con la modalità Standard inclusa.",
-        "description": "Il BrushIQ Blu Signature è l'edizione da cui partono la maggior parte dei clienti: un manico blu brillante, setole morbide di default, e tutte le opzioni restano personalizzabili prima del pagamento."
+        "description": "Il BrushIQ Rosa Signature è l'edizione da cui partono la maggior parte dei clienti: un manico rosa accattivante, setole morbide di default, e ogni opzione resta completamente personalizzabile prima del checkout."
       },
       "pearl-white": {
         "name": "BrushIQ Bianco Perla",
-        "tagline": "Un look pulito e minimale adatto a qualsiasi bagno.",
-        "description": "Il BrushIQ Bianco Perla porta un look morbido e minimale sul tuo lavandino, senza rinunciare alle prestazioni soniche condivise da tutta la gamma BrushIQ."
+        "tagline": "Un look pulito e minimale che si adatta a qualsiasi bagno.",
+        "description": "Il BrushIQ Bianco Perla porta un look morbido e minimale nel tuo bagno senza rinunciare alle prestazioni soniche che contraddistinguono ogni BrushIQ."
       },
-      "midnight-black": {
-        "name": "BrushIQ Nero Mezzanotte",
-        "tagline": "Una finitura opaca ed elegante per un look più discreto.",
-        "description": "Il BrushIQ Nero Mezzanotte unisce una finitura opaca e discreta allo stesso motore sonico di precisione presente in tutta la gamma BrushIQ."
-      },
-      "family-pack": {
-        "name": "BrushIQ Confezione Famiglia",
-        "tagline": "Tre spazzolini, un solo ordine — ideale per tutta la famiglia.",
-        "description": "La Confezione Famiglia BrushIQ include tre spazzolini a un prezzo unitario migliore, ciascuno personalizzabile per colore, tipo di setole e modalità."
+      "deep-teal": {
+        "name": "BrushIQ Verde Petrolio",
+        "tagline": "Una finitura verde petrolio più intensa per un look più audace.",
+        "description": "Il BrushIQ Verde Petrolio abbina una finitura intensa e profonda allo stesso motore sonico di precisione presente in tutta la gamma BrushIQ."
       },
       "sky-blue": {
         "name": "BrushIQ Blu Cielo",
         "tagline": "Un'edizione più chiara e luminosa per un look più delicato.",
-        "description": "Il BrushIQ Blu Cielo porta una tonalità più chiara nella gamma, con lo stesso motore sonico di precisione di tutta la linea BrushIQ."
+        "description": "Il BrushIQ Blu Cielo porta una tonalità più chiara nella gamma, con lo stesso motore sonico di precisione presente in tutta la gamma BrushIQ."
       }
     },
     "shopNow": "Acquista ora",
@@ -306,11 +301,11 @@
     "external": {
       "nano-hydroxyapatite-toothpaste": {
         "name": "Dentifricio alla nano-idrossiapatite",
-        "description": "Rinforza e ripara lo smalto, allevia la sensibilità e sbianca — un'aggiunta delicata e senza fluoro alla tua routine quotidiana."
+        "description": "Rinforza e ripristina lo smalto, allevia la sensibilità e sbianca — un'aggiunta delicata e senza fluoro alla tua routine quotidiana."
       },
       "tongue-scraper": {
-        "name": "Pulisci lingua in acciaio inossidabile",
-        "description": "Rimuove rapidamente i residui sulla lingua e l'alito cattivo. Un semplice gesto in acciaio inossidabile per una bocca più pulita e un alito più fresco."
+        "name": "Raschietto per lingua in acciaio inossidabile",
+        "description": "Elimina rapidamente i residui sulla lingua e l'alito cattivo. Una semplice abitudine in acciaio inossidabile per una bocca più pulita e un alito più fresco."
       }
     }
   },

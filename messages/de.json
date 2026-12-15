@@ -267,46 +267,41 @@
     }
   },
   "products": {
-    "seoTitle": "BrushIQ Shop — Alle Editionen",
-    "seoDescription": "Entdecke alle BrushIQ-Editionen: Signature Blau, Perlweiß, Mitternachtsschwarz und das Familienpack. Kostenloser weltweiter Versand bei jeder Bestellung.",
-    "heading": "BrushIQ Shop",
-    "subheading": "Wähle die Edition, die zu deiner Routine passt — jede Bürste bleibt im nächsten Schritt vollständig anpassbar.",
+    "seoTitle": "BrushIQ kaufen — Alle Editionen",
+    "seoDescription": "Entdecken Sie jede BrushIQ-Edition: Signature Pink, Perlweiß, Dunkles Petrol und Himmelblau. Kostenloser weltweiter Versand bei jeder Bestellung.",
+    "heading": "BrushIQ kaufen",
+    "subheading": "Wählen Sie die Edition, die zu Ihrer Routine passt — jede Zahnbürste ist im nächsten Schritt vollständig anpassbar.",
     "viewDetails": "Details ansehen",
     "startingFrom": "Ab",
     "backToProducts": "Zurück zu allen Produkten",
     "items": {
-      "signature-blue": {
-        "name": "BrushIQ Signature Blau",
+      "signature-pink": {
+        "name": "BrushIQ Signature Pink",
         "tagline": "Unsere meistverkaufte Farbe, inklusive Standard-Modus.",
-        "description": "Die BrushIQ Signature Blau ist die Edition, mit der die meisten Kund:innen starten: ein auffälliger blauer Griff, weiche Borsten standardmäßig, und alle Optionen bleiben vor dem Checkout vollständig anpassbar."
+        "description": "Die BrushIQ Signature Pink ist die Edition, mit der die meisten Kunden starten: ein auffälliger pinker Griff, standardmäßig weiche Borsten, und jede Option bleibt vor dem Checkout vollständig anpassbar."
       },
       "pearl-white": {
         "name": "BrushIQ Perlweiß",
-        "tagline": "Ein klarer, minimalistischer Look für jede Badablage.",
-        "description": "Die BrushIQ Perlweiß bringt einen sanften, minimalistischen Look auf deine Badablage, ohne bei der sonischen Leistung Kompromisse einzugehen, die alle BrushIQ-Modelle teilen."
+        "tagline": "Ein klarer, minimalistischer Look, der zu jedem Badezimmer passt.",
+        "description": "Die BrushIQ Perlweiß bringt einen sanften, minimalistischen Look in Ihr Badezimmer, ohne bei der Schallleistung zu kompromittieren, die jede BrushIQ teilt."
       },
-      "midnight-black": {
-        "name": "BrushIQ Mitternachtsschwarz",
-        "tagline": "Ein eleganteres, mattes Finish für einen dezenteren Look.",
-        "description": "Die BrushIQ Mitternachtsschwarz verbindet ein mattes, unauffälliges Finish mit demselben präzisen Schallmotor, der in der gesamten BrushIQ-Reihe verbaut ist."
-      },
-      "family-pack": {
-        "name": "BrushIQ Familienpack",
-        "tagline": "Drei Bürsten, eine Bestellung — ideal für den ganzen Haushalt.",
-        "description": "Das BrushIQ Familienpack bündelt drei Bürsten zu einem besseren Preis pro Stück, jede davon weiterhin anpassbar in Farbe, Borstenart und Modus."
+      "deep-teal": {
+        "name": "BrushIQ Dunkles Petrol",
+        "tagline": "Ein kräftigeres, tiefes Petrol-Finish für einen mutigeren Look.",
+        "description": "Die BrushIQ Dunkles Petrol kombiniert ein tiefes, kräftiges Finish mit demselben Präzisions-Schallmotor, der in der gesamten BrushIQ-Reihe verbaut ist."
       },
       "sky-blue": {
         "name": "BrushIQ Himmelblau",
-        "tagline": "Eine hellere, leuchtendere Edition für einen softeren Look.",
-        "description": "Die BrushIQ Himmelblau bringt einen helleren Farbton in die Reihe — mit demselben präzisen Schallmotor wie die gesamte BrushIQ-Palette."
+        "tagline": "Eine hellere, strahlendere Edition für einen sanfteren Look.",
+        "description": "Die BrushIQ Himmelblau bringt einen helleren Farbton in die Reihe, mit demselben Präzisions-Schallmotor, der in der gesamten BrushIQ-Reihe verbaut ist."
       }
     },
     "shopNow": "Jetzt kaufen",
-    "externalHeading": "Ergänze deine Routine",
+    "externalHeading": "Vervollständigen Sie Ihre Routine",
     "external": {
       "nano-hydroxyapatite-toothpaste": {
         "name": "Nano-Hydroxylapatit-Zahnpasta",
-        "description": "Stärkt und repariert den Zahnschmelz, lindert Empfindlichkeit und hellt die Zähne auf — eine sanfte, fluoridfreie Ergänzung deiner täglichen Routine."
+        "description": "Stärkt und baut den Zahnschmelz wieder auf, lindert Empfindlichkeit und wirkt aufhellend — eine sanfte, fluoridfreie Ergänzung Ihrer täglichen Routine."
       },
       "tongue-scraper": {
         "name": "Zungenschaber aus Edelstahl",

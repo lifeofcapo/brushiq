@@ -18,25 +18,21 @@ function GalleryImage({
   const [broken, setBroken] = useState(false);
   const hex = colorOptions.find((c) => c.id === color)?.hex ?? "#2250CE";
 
-  // Reset the broken state whenever we're asked to show a different file
-  // (otherwise switching color/thumbnail could get stuck on "broken").
   useEffect(() => setBroken(false), [imageKey]);
 
   return (
     <div
-      className={`relative flex items-center justify-center overflow-hidden bg-gradient-to-br from-brand-sky/20 to-brand-blue/10 ${className}`}
+      className={`relative flex aspect-square shrink-0 items-center justify-center overflow-hidden bg-gradient-to-br from-brand-sky/20 to-brand-blue/10 ${className}`}
     >
       {!broken ? (
         // eslint-disable-next-line @next/next/no-img-element
         <img
-          src={`/images/products/${imageKey}.jpg`}
+          src={`/images/products/${imageKey}.webp`}
           alt={alt}
           className="h-full w-full object-cover"
           onError={() => setBroken(true)}
         />
       ) : (
-        // Placeholder until the real photo is placed at
-        // /public/images/products/{imageKey}.jpg
         <div
           className="h-2/3 w-1/4 rounded-full shadow-soft"
           style={{
@@ -59,33 +55,45 @@ export default function ProductGallery({
   alt: string;
   className?: string;
 }) {
-  const keys = galleryKeysForColor(color);
-  const [active, setActive] = useState(0);
+  const [keys, setKeys] = useState(() => galleryKeysForColor(color));
 
-  // Switching color should jump back to the main photo.
-  useEffect(() => setActive(0), [color]);
+  useEffect(() => setKeys(galleryKeysForColor(color)), [color]);
+
+  const [main, ...thumbs] = keys;
+
+  function selectThumb(clickedKey: string) {
+    setKeys((prev) => {
+      const next = [...prev];
+      const clickedIndex = next.indexOf(clickedKey);
+      if (clickedIndex <= 0) return prev;
+      [next[0], next[clickedIndex]] = [next[clickedIndex], next[0]];
+      return next;
+    });
+  }
 
   return (
-    <div className={`flex h-full flex-col gap-3 ${className}`}>
+    <div className={`flex flex-col gap-3 ${className}`}>
       <GalleryImage
-        imageKey={keys[active]}
+        imageKey={main}
         color={color}
         alt={alt}
-        className="aspect-square w-full flex-1 rounded-xl2"
+        className="w-full rounded-xl2"
       />
-      <div className="grid grid-cols-3 gap-3">
-        {keys.map((key, index) => (
+      <div className="flex gap-2">
+        {thumbs.map((key, index) => (
           <button
             key={key}
             type="button"
-            onClick={() => setActive(index)}
-            aria-label={`${alt} ${index + 1}`}
-            aria-current={active === index}
-            className={`overflow-hidden rounded-lg border-2 transition ${
-              active === index ? "border-brand-blue" : "border-transparent hover:border-slate-200"
-            }`}
+            onClick={() => selectThumb(key)}
+            aria-label={`${alt} ${index + 2}`}
+            className="w-[14%] shrink-0 overflow-hidden rounded-lg border-2 border-transparent transition hover:border-slate-200"
           >
-            <GalleryImage imageKey={key} color={color} alt={`${alt} ${index + 1}`} className="aspect-square w-full" />
+            <GalleryImage
+              imageKey={key}
+              color={color}
+              alt={`${alt} ${index + 2}`}
+              className="w-full"
+            />
           </button>
         ))}
       </div>

@@ -267,49 +267,44 @@
     }
   },
   "products": {
-    "seoTitle": "Loja BrushIQ — Todas as edições",
-    "seoDescription": "Veja todas as edições BrushIQ: Azul Signature, Branco Pérola, Preto Meia-Noite e o Pacote Família. Envio grátis para todo o mundo em cada encomenda.",
-    "heading": "Loja BrushIQ",
-    "subheading": "Escolha a edição que melhor se adapta à sua rotina — cada escova continua totalmente personalizável no passo seguinte.",
+    "seoTitle": "Compre BrushIQ — Todas as edições",
+    "seoDescription": "Conheça todas as edições BrushIQ: Rosa Signature, Branco Pérola, Verde Petróleo e Azul Celeste. Envio gratuito para todo o mundo em cada pedido.",
+    "heading": "Compre BrushIQ",
+    "subheading": "Escolha a edição que melhor se adapta à sua rotina — cada escova é totalmente personalizável na próxima etapa.",
     "viewDetails": "Ver detalhes",
     "startingFrom": "A partir de",
     "backToProducts": "Voltar a todos os produtos",
     "items": {
-      "signature-blue": {
-        "name": "BrushIQ Azul Signature",
-        "tagline": "A nossa cor mais vendida, com o modo Padrão incluído.",
-        "description": "A BrushIQ Azul Signature é a edição com que a maioria dos clientes começa: um cabo azul marcante, cerdas macias por predefinição, e todas as opções continuam totalmente personalizáveis antes do checkout."
+      "signature-pink": {
+        "name": "BrushIQ Rosa Signature",
+        "tagline": "Nossa cor mais vendida, com o modo Standard incluído.",
+        "description": "A BrushIQ Rosa Signature é a edição pela qual a maioria dos clientes começa: um cabo rosa marcante, cerdas macias por padrão, e todas as opções continuam totalmente personalizáveis antes do checkout."
       },
       "pearl-white": {
         "name": "BrushIQ Branco Pérola",
-        "tagline": "Um visual limpo e minimalista que combina com qualquer casa de banho.",
-        "description": "A BrushIQ Branco Pérola traz um visual suave e minimalista para a sua casa de banho, sem abdicar do desempenho sónico partilhado por toda a gama BrushIQ."
+        "tagline": "Um visual limpo e minimalista que combina com qualquer banheiro.",
+        "description": "A BrushIQ Branco Pérola traz um visual suave e minimalista para o seu banheiro, sem abrir mão do desempenho sônico presente em toda a BrushIQ."
       },
-      "midnight-black": {
-        "name": "BrushIQ Preto Meia-Noite",
-        "tagline": "Um acabamento fosco e elegante para um visual mais discreto.",
-        "description": "A BrushIQ Preto Meia-Noite combina um acabamento fosco e discreto com o mesmo motor sónico de precisão presente em toda a gama BrushIQ."
-      },
-      "family-pack": {
-        "name": "BrushIQ Pacote Família",
-        "tagline": "Três escovas, uma só encomenda — ideal para toda a casa.",
-        "description": "O Pacote Família BrushIQ junta três escovas a um melhor preço por unidade, cada uma personalizável em cor, tipo de cerdas e modo."
+      "deep-teal": {
+        "name": "BrushIQ Verde Petróleo",
+        "tagline": "Um acabamento verde petróleo mais intenso para um visual mais ousado.",
+        "description": "A BrushIQ Verde Petróleo combina um acabamento profundo e intenso com o mesmo motor sônico de precisão presente em toda a linha BrushIQ."
       },
       "sky-blue": {
-        "name": "BrushIQ Azul Céu",
+        "name": "BrushIQ Azul Celeste",
         "tagline": "Uma edição mais clara e luminosa para um visual mais suave.",
-        "description": "A BrushIQ Azul Céu traz um tom mais claro à gama, com o mesmo motor sónico de precisão presente em toda a linha BrushIQ."
+        "description": "A BrushIQ Azul Celeste traz um tom mais claro para a linha, com o mesmo motor sônico de precisão presente em toda a linha BrushIQ."
       }
     },
     "shopNow": "Comprar agora",
-    "externalHeading": "Complete a sua rotina",
+    "externalHeading": "Complete sua rotina",
     "external": {
       "nano-hydroxyapatite-toothpaste": {
-        "name": "Pasta de dentes de nano-hidroxiapatite",
-        "description": "Fortalece e repara o esmalte, alivia a sensibilidade e clareia — um complemento suave e sem flúor para a sua rotina diária."
+        "name": "Creme dental de nano-hidroxiapatita",
+        "description": "Fortalece e restaura o esmalte, alivia a sensibilidade e clareia — uma adição suave e sem flúor à sua rotina diária."
       },
       "tongue-scraper": {
-        "name": "Limpador de língua em aço inoxidável",
+        "name": "Raspador de língua em aço inoxidável",
         "description": "Remove rapidamente os resíduos da língua e o mau hálito. Um hábito simples em aço inoxidável para uma boca mais limpa e um hálito mais fresco."
       }
     }

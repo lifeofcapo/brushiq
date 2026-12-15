@@ -267,50 +267,45 @@
     }
   },
   "products": {
-    "seoTitle": "Tienda BrushIQ — Todas las ediciones",
-    "seoDescription": "Explora todas las ediciones de BrushIQ: Azul Signature, Blanco Perla, Negro Medianoche y el Pack Familiar. Envío gratuito a todo el mundo en cada pedido.",
-    "heading": "Tienda BrushIQ",
-    "subheading": "Elige la edición que mejor se adapte a tu rutina — todas son totalmente personalizables en el siguiente paso.",
+    "seoTitle": "Compra BrushIQ — Todas las ediciones",
+    "seoDescription": "Explora cada edición de BrushIQ: Rosa Signature, Blanco Perla, Verde Azulado y Azul Cielo. Envío gratuito a todo el mundo en cada pedido.",
+    "heading": "Compra BrushIQ",
+    "subheading": "Elige la edición que mejor se adapte a tu rutina — cada cepillo es totalmente personalizable en el siguiente paso.",
     "viewDetails": "Ver detalles",
     "startingFrom": "Desde",
     "backToProducts": "Volver a todos los productos",
     "items": {
-      "signature-blue": {
-        "name": "BrushIQ Azul Signature",
-        "tagline": "Nuestro color más vendido, con el modo Estándar incluido.",
-        "description": "El BrushIQ Azul Signature es la edición con la que empiezan la mayoría de clientes: un mango azul llamativo, cerdas suaves por defecto, y todas las opciones totalmente personalizables antes de pagar."
+      "signature-pink": {
+        "name": "BrushIQ Rosa Signature",
+        "tagline": "Nuestro color más vendido, con el modo Standard incluido.",
+        "description": "El BrushIQ Rosa Signature es la edición con la que empiezan la mayoría de nuestros clientes: un mango rosa llamativo, cerdas suaves por defecto, y todas las opciones totalmente personalizables antes de pagar."
       },
       "pearl-white": {
         "name": "BrushIQ Blanco Perla",
-        "tagline": "Un aspecto limpio y minimalista para cualquier baño.",
+        "tagline": "Un look limpio y minimalista que combina con cualquier baño.",
         "description": "El BrushIQ Blanco Perla aporta un aspecto suave y minimalista a tu baño sin renunciar al rendimiento sónico que comparten todos los BrushIQ."
       },
-      "midnight-black": {
-        "name": "BrushIQ Negro Medianoche",
-        "tagline": "Un acabado mate y elegante para un look más discreto.",
-        "description": "El BrushIQ Negro Medianoche combina un acabado mate y discreto con el mismo motor sónico de precisión de toda la gama BrushIQ."
-      },
-      "family-pack": {
-        "name": "BrushIQ Pack Familiar",
-        "tagline": "Tres cepillos, un solo pedido — ideal para toda la casa.",
-        "description": "El Pack Familiar de BrushIQ incluye tres cepillos a un mejor precio por unidad, cada uno personalizable en color, tipo de cerdas y modo."
+      "deep-teal": {
+        "name": "BrushIQ Verde Azulado",
+        "tagline": "Un acabado verde azulado más intenso para un look más atrevido.",
+        "description": "El BrushIQ Verde Azulado combina un acabado intenso y profundo con el mismo motor sónico de precisión presente en toda la gama BrushIQ."
       },
       "sky-blue": {
         "name": "BrushIQ Azul Cielo",
         "tagline": "Una edición más clara y luminosa para un look más suave.",
-        "description": "El BrushIQ Azul Cielo aporta un tono más claro a la gama, con el mismo motor sónico de precisión de toda la línea BrushIQ."
+        "description": "El BrushIQ Azul Cielo aporta un tono más claro a la gama, con el mismo motor sónico de precisión presente en toda la gama BrushIQ."
       }
     },
     "shopNow": "Comprar ahora",
     "externalHeading": "Completa tu rutina",
     "external": {
       "nano-hydroxyapatite-toothpaste": {
-        "name": "Pasta de dientes de nanohidroxiapatita",
-        "description": "Refuerza y repara el esmalte, alivia la sensibilidad y blanquea — un complemento suave y sin flúor para tu rutina diaria."
+        "name": "Pasta de dientes de nano-hidroxiapatita",
+        "description": "Fortalece y restaura el esmalte, alivia la sensibilidad y blanquea — una incorporación suave y sin flúor a tu rutina diaria."
       },
       "tongue-scraper": {
-        "name": "Limpiador de lengua de acero inoxidable",
-        "description": "Elimina los restos de la lengua y el mal aliento rápidamente. Un hábito sencillo en acero inoxidable para una boca más limpia y un aliento más fresco."
+        "name": "Raspador de lengua de acero inoxidable",
+        "description": "Elimina rápidamente los restos de la lengua y el mal aliento. Un sencillo hábito de acero inoxidable para una boca más limpia y un aliento más fresco."
       }
     }
   },

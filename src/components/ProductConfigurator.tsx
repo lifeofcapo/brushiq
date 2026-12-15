@@ -26,9 +26,11 @@ const SPEC_IDS = ["s1", "s2", "s3", "s4"] as const;
 export default function ProductConfigurator({
   locale,
   initialSelection = defaultSelection,
+  lockColor = false,
 }: {
   locale: string;
   initialSelection?: ProductSelection;
+  lockColor?: boolean;
 }) {
   const t = useTranslations("product");
   const router = useRouter();
@@ -63,13 +65,9 @@ export default function ProductConfigurator({
   return (
     <section id="product" className="container-page py-10 lg:py-16">
       <div className="grid gap-10 lg:grid-cols-[1.15fr_1fr] lg:gap-16">
-        <div className="lg:sticky lg:top-24 lg:h-[calc(100vh-7rem)] lg:self-start">
-          <Reveal className="h-full">
-            <ProductGallery
-              color={selection.color}
-              alt={t("title")}
-              className="h-full"
-            />
+        <div className="lg:sticky lg:top-24 lg:self-start">
+          <Reveal>
+            <ProductGallery color={selection.color} alt={t("title")} />
           </Reveal>
         </div>
         <div>
@@ -87,42 +85,46 @@ export default function ProductConfigurator({
             </div>
           </Reveal>
 
-          <Reveal delayMs={80} className="mt-8">
-            <fieldset>
-              <legend className="text-sm font-semibold text-slate-900">
-                {t("colorLabel")}
-              </legend>
-              <div className="mt-3 flex gap-3">
-                {colorOptions.map((option) => (
-                  <button
-                    key={option.id}
-                    type="button"
-                    onClick={() => update("color", option.id)}
-                    aria-pressed={selection.color === option.id}
-                    aria-label={t(`colors.${option.id}`)}
-                    className={clsx(
-                      "h-10 w-10 rounded-full border-2 transition",
-                      selection.color === option.id
-                        ? "border-brand-blue"
-                        : "border-transparent",
-                    )}
-                  >
-                    <span
-                      className="block h-full w-full rounded-full"
-                      style={{
-                        background: option.hex,
-                        border:
-                          option.id === "white" ? "1px solid #E2E8F0" : "none",
-                      }}
-                    />
-                  </button>
-                ))}
-              </div>
-              <p className="mt-2 text-sm text-slate-500">
-                {t(`colors.${selection.color}`)}
-              </p>
-            </fieldset>
-          </Reveal>
+          {!lockColor && (
+            <Reveal delayMs={80} className="mt-8">
+              <fieldset>
+                <legend className="text-sm font-semibold text-slate-900">
+                  {t("colorLabel")}
+                </legend>
+                <div className="mt-3 flex gap-3">
+                  {colorOptions.map((option) => (
+                    <button
+                      key={option.id}
+                      type="button"
+                      onClick={() => update("color", option.id)}
+                      aria-pressed={selection.color === option.id}
+                      aria-label={t(`colors.${option.id}`)}
+                      className={clsx(
+                        "h-10 w-10 rounded-full border-2 transition",
+                        selection.color === option.id
+                          ? "border-brand-blue"
+                          : "border-transparent",
+                      )}
+                    >
+                      <span
+                        className="block h-full w-full rounded-full"
+                        style={{
+                          background: option.hex,
+                          border:
+                            option.id === "white"
+                              ? "1px solid #E2E8F0"
+                              : "none",
+                        }}
+                      />
+                    </button>
+                  ))}
+                </div>
+                <p className="mt-2 text-sm text-slate-500">
+                  {t(`colors.${selection.color}`)}
+                </p>
+              </fieldset>
+            </Reveal>
+          )}
 
           <Reveal
             delayMs={140}

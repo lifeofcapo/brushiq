@@ -267,38 +267,33 @@
     }
   },
   "products": {
-    "seoTitle": "Sklep BrushIQ — Wszystkie edycje",
-    "seoDescription": "Zobacz wszystkie edycje BrushIQ: Błękit Signature, Perłowa biel, Czerń Midnight oraz zestaw rodzinny. Darmowa wysyłka na całym świecie przy każdym zamówieniu.",
-    "heading": "Sklep BrushIQ",
-    "subheading": "Wybierz edycję pasującą do Twojej rutyny — każda szczoteczka pozostaje w pełni konfigurowalna w kolejnym kroku.",
+    "seoTitle": "Kup BrushIQ — Wszystkie edycje",
+    "seoDescription": "Poznaj każdą edycję BrushIQ: Sygnaturowy Róż, Perłowa Biel, Ciemna Zieleń i Błękit Nieba. Darmowa wysyłka na całym świecie przy każdym zamówieniu.",
+    "heading": "Kup BrushIQ",
+    "subheading": "Wybierz edycję, która pasuje do Twojej rutyny — każda szczoteczka jest w pełni konfigurowalna w kolejnym kroku.",
     "viewDetails": "Zobacz szczegóły",
     "startingFrom": "Od",
-    "backToProducts": "Wróć do wszystkich produktów",
+    "backToProducts": "Powrót do wszystkich produktów",
     "items": {
-      "signature-blue": {
-        "name": "BrushIQ Błękit Signature",
-        "tagline": "Nasz najchętniej wybierany kolor, z trybem Standardowym w zestawie.",
-        "description": "BrushIQ Błękit Signature to edycja, od której zaczyna większość klientów: wyrazisty niebieski uchwyt, miękkie włosie domyślnie i wszystkie opcje nadal w pełni konfigurowalne przed płatnością."
+      "signature-pink": {
+        "name": "BrushIQ Sygnaturowy Róż",
+        "tagline": "Nasz najchętniej wybierany kolor, z trybem Standard w zestawie.",
+        "description": "BrushIQ Sygnaturowy Róż to edycja, od której zaczyna większość klientów: efektowna różowa rączka, miękkie włosie domyślnie i wszystkie opcje w pełni konfigurowalne przed finalizacją zamówienia."
       },
       "pearl-white": {
-        "name": "BrushIQ Perłowa biel",
+        "name": "BrushIQ Perłowa Biel",
         "tagline": "Czysty, minimalistyczny wygląd pasujący do każdej łazienki.",
-        "description": "BrushIQ Perłowa biel wnosi delikatny, minimalistyczny wygląd do Twojej łazienki, bez żadnych kompromisów w sonicznej wydajności wspólnej dla całej gamy BrushIQ."
+        "description": "BrushIQ Perłowa Biel wnosi delikatny, minimalistyczny wygląd do Twojej łazienki, nie rezygnując z soniczne wydajności wspólnej dla wszystkich BrushIQ."
       },
-      "midnight-black": {
-        "name": "BrushIQ Czerń Midnight",
-        "tagline": "Elegantsze, matowe wykończenie dla bardziej dyskretnego wyglądu.",
-        "description": "BrushIQ Czerń Midnight łączy matowe, stonowane wykończenie z tym samym precyzyjnym silnikiem sonicznym, który znajdziesz w całej gamie BrushIQ."
-      },
-      "family-pack": {
-        "name": "BrushIQ Zestaw rodzinny",
-        "tagline": "Trzy szczoteczki, jedno zamówienie — idealne dla całego domu.",
-        "description": "Zestaw rodzinny BrushIQ to trzy szczoteczki w lepszej cenie jednostkowej, z których każda pozostaje konfigurowalna pod względem koloru, rodzaju włosia i trybu."
+      "deep-teal": {
+        "name": "BrushIQ Ciemna Zieleń",
+        "tagline": "Bardziej intensywne, głębokie wykończenie w kolorze morskiej zieleni dla odważniejszego wyglądu.",
+        "description": "BrushIQ Ciemna Zieleń łączy głębokie, intensywne wykończenie z tym samym precyzyjnym silnikiem sonicznym obecnym w całej linii BrushIQ."
       },
       "sky-blue": {
-        "name": "BrushIQ Błękitne Niebo",
+        "name": "BrushIQ Błękit Nieba",
         "tagline": "Jaśniejsza, bardziej świetlista edycja o delikatniejszym wyglądzie.",
-        "description": "BrushIQ Błękitne Niebo wprowadza jaśniejszy odcień do gamy produktów, z tym samym precyzyjnym silnikiem sonicznym co cała linia BrushIQ."
+        "description": "BrushIQ Błękit Nieba wnosi jaśniejszy odcień do linii produktów, z tym samym precyzyjnym silnikiem sonicznym obecnym w całej linii BrushIQ."
       }
     },
     "shopNow": "Kup teraz",
@@ -306,11 +301,11 @@
     "external": {
       "nano-hydroxyapatite-toothpaste": {
         "name": "Pasta do zębów z nanohydroksyapatytem",
-        "description": "Wzmacnia i odbudowuje szkliwo, łagodzi nadwrażliwość i wybiela — delikatny dodatek bez fluoru do codziennej rutyny."
+        "description": "Wzmacnia i odbudowuje szkliwo, łagodzi nadwrażliwość i wybiela — łagodny, wolny od fluoru dodatek do codziennej rutyny."
       },
       "tongue-scraper": {
-        "name": "Stalowy skrobak do języka",
-        "description": "Szybko usuwa nalot z języka i nieświeży oddech. Prosty, stalowy nawyk dla czystszych ust i świeższego oddechu."
+        "name": "Skrobaczka do języka ze stali nierdzewnej",
+        "description": "Szybko usuwa nalot z języka i nieświeży oddech. Prosty nawyk ze stali nierdzewnej dla czystszych ust i świeższego oddechu."
       }
     }
   },

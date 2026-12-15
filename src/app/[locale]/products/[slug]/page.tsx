@@ -1,18 +1,22 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { Link } from "@/i18n/navigation";
 import {
   catalog,
   computeUnitPriceCents,
-  getCatalogEntry,
+  getCatalogEntryBySlug,
 } from "@/lib/products";
+import type { Locale } from "@/i18n/routing";
+import { locales } from "@/i18n/routing";
 import ProductConfigurator from "@/components/ProductConfigurator";
 import ReviewsSection from "@/components/ReviewsSection";
 import FAQSection from "@/components/FAQSection";
 
 export function generateStaticParams() {
-  return catalog.map((entry) => ({ slug: entry.slug }));
+  // One param set per (locale, localized slug) combination.
+  return locales.flatMap((locale) =>
+    catalog.map((entry) => ({ locale, slug: entry.slugs[locale] })),
+  );
 }
 
 export async function generateMetadata({
@@ -21,19 +25,27 @@ export async function generateMetadata({
   params: Promise<{ locale: string; slug: string }>;
 }): Promise<Metadata> {
   const { locale, slug } = await params;
-  const entry = getCatalogEntry(slug);
+  const entry = getCatalogEntryBySlug(locale as Locale, slug);
   if (!entry) return {};
 
   const t = await getTranslations({ locale, namespace: "products" });
   const siteUrl =
     process.env.NEXT_PUBLIC_SITE_URL ?? "https://brushiq-nine.vercel.app";
-  const name = t(`items.${slug}.name`);
-  const description = t(`items.${slug}.description`);
+  const name = t(`items.${entry.baseSlug}.name`);
+  const description = t(`items.${entry.baseSlug}.description`);
+
+  const languages: Record<string, string> = {};
+  locales.forEach((l) => {
+    languages[l] = `${siteUrl}/${l}/products/${entry.slugs[l]}`;
+  });
 
   return {
     title: name,
     description,
-    alternates: { canonical: `${siteUrl}/${locale}/products/${slug}` },
+    alternates: {
+      canonical: `${siteUrl}/${locale}/products/${slug}`,
+      languages,
+    },
     openGraph: {
       title: name,
       description,
@@ -49,7 +61,7 @@ export default async function ProductDetailPage({
   params: Promise<{ locale: string; slug: string }>;
 }) {
   const { locale, slug } = await params;
-  const entry = getCatalogEntry(slug);
+  const entry = getCatalogEntryBySlug(locale as Locale, slug);
   if (!entry) notFound();
 
   setRequestLocale(locale);
@@ -60,8 +72,8 @@ export default async function ProductDetailPage({
   const productJsonLd = {
     "@context": "https://schema.org",
     "@type": "Product",
-    name: t(`items.${slug}.name`),
-    description: t(`items.${slug}.description`),
+    name: t(`items.${entry.baseSlug}.name`),
+    description: t(`items.${entry.baseSlug}.description`),
     brand: { "@type": "Brand", name: "BrushIQ" },
     offers: {
       "@type": "Offer",
@@ -80,20 +92,19 @@ export default async function ProductDetailPage({
       />
 
       <div className="container-page pt-8">
-        <Link
-          href="/products"
+        <a
+          href={`/${locale}/products`}
           className="text-sm text-slate-400 hover:text-brand-blue"
         >
           ← {t("backToProducts")}
-        </Link>
+        </a>
       </div>
 
       <ProductConfigurator
         locale={locale}
         initialSelection={{ color: entry.color }}
+        lockColor
       />
-      <ReviewsSection />
-      <FAQSection />
     </>
   );
 }

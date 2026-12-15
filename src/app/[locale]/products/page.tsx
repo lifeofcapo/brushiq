@@ -5,7 +5,9 @@ import {
   catalog,
   computeUnitPriceCents,
   galleryKeysForColor,
+  productPath,
 } from "@/lib/products";
+import type { Locale } from "@/i18n/routing";
 import ProductImage from "@/components/ProductImage";
 import Reveal from "@/components/Reveal";
 
@@ -40,6 +42,10 @@ export default async function ProductsPage({
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "products" });
+  const typedLocale = locale as Locale;
+
+  const siteUrl =
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://brushiq-nine.vercel.app";
 
   const itemListJsonLd = {
     "@context": "https://schema.org",
@@ -47,8 +53,8 @@ export default async function ProductsPage({
     itemListElement: catalog.map((entry, index) => ({
       "@type": "ListItem",
       position: index + 1,
-      url: `${process.env.NEXT_PUBLIC_SITE_URL ?? "https://brushiq-nine.vercel.app"}/${locale}/products/${entry.slug}`,
-      name: t(`items.${entry.slug}.name`),
+      url: `${siteUrl}/${locale}${productPath(typedLocale, entry)}`,
+      name: t(`items.${entry.baseSlug}.name`),
     })),
   };
 
@@ -72,23 +78,23 @@ export default async function ProductsPage({
         {catalog.map((entry, index) => {
           const priceCents = computeUnitPriceCents({ color: entry.color });
           return (
-            <Reveal key={entry.slug} delayMs={index * 60}>
-              <Link
-                href={`/products/${entry.slug}`}
+            <Reveal key={entry.baseSlug} delayMs={index * 60}>
+              <a
+                href={`/${locale}${productPath(typedLocale, entry)}`}
                 className="group block overflow-hidden rounded-xl2 border border-slate-100 bg-white shadow-sm transition hover:shadow-soft"
               >
                 <ProductImage
                   imageKey={galleryKeysForColor(entry.color)[0]}
                   color={entry.color}
-                  alt={t(`items.${entry.slug}.name`)}
+                  alt={t(`items.${entry.baseSlug}.name`)}
                   className="aspect-square w-full transition group-hover:scale-[1.02]"
                 />
                 <div className="p-5">
                   <h2 className="font-bold text-slate-900">
-                    {t(`items.${entry.slug}.name`)}
+                    {t(`items.${entry.baseSlug}.name`)}
                   </h2>
                   <p className="mt-1 text-sm text-slate-500">
-                    {t(`items.${entry.slug}.tagline`)}
+                    {t(`items.${entry.baseSlug}.tagline`)}
                   </p>
                   <div className="mt-4 flex items-center justify-between">
                     <span className="text-sm text-slate-400">
@@ -105,7 +111,7 @@ export default async function ProductsPage({
                     {t("viewDetails")} →
                   </span>
                 </div>
-              </Link>
+              </a>
             </Reveal>
           );
         })}

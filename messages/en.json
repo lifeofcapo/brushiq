@@ -4,7 +4,7 @@
     "description": "Build your own BrushIQ smart electric toothbrush. Choose your color, bristle type and mode, and get free worldwide shipping."
   },
   "nav": {
-    "product": "Product",
+    "product": "Home",
     "reviews": "Reviews",
     "faq": "FAQ",
     "cart": "Cart",
@@ -195,31 +195,31 @@
   "privacy": {
     "title": "Privacy Policy",
     "lastUpdated": "Last updated: December 2026",
-    "intro": "This Privacy Policy explains how BrushIQ (\"we\", \"us\") collects, uses and protects your personal information when you visit brushiq.store or place an order.",
+    "intro": "This Privacy Policy explains how BrushIQ (\"we\", \"us\") collects, uses and protects your personal information when you visit brushiq.store, create an account, or place an order.",
     "sections": {
       "s1": {
         "heading": "Information we collect",
-        "body": "We collect the information you provide when placing an order, such as your name, email address, phone number and shipping address, as well as technical data like your browser type and IP address."
+        "body": "If you create an account, we collect the email address and password you provide. When you place an order, your name, shipping address, phone number and email address are collected securely by Stripe during checkout and shared with us to fulfil your order. We also collect technical data such as your browser type and IP address."
       },
       "s2": {
         "heading": "Cookies and local storage",
-        "body": "We use cookies and browser local storage to remember the contents of your shopping cart and your language preference. No account or login is required to use our store."
+        "body": "We use cookies and browser local storage to remember the contents of your shopping cart, your language preference, and to keep you signed in if you have an account. Creating an account is optional — you can also check out as a guest."
       },
       "s3": {
-        "heading": "Payment processing",
-        "body": "All payments are processed securely by Stripe, Inc. We never store your full card details on our servers; Stripe handles this information in accordance with its own privacy policy."
+        "heading": "Payment and checkout processing",
+        "body": "Your name, shipping address, phone number and payment details are collected and processed directly by Stripe, Inc. on its own secure checkout page — we never see or store your full card details. Stripe shares the order's shipping and contact details with us so we can fulfil and track your order; this information is handled in accordance with Stripe's own privacy policy."
       },
       "s4": {
         "heading": "How we use your information",
-        "body": "We use your information to process and ship your order, respond to customer support requests, and improve our website and products."
+        "body": "We use your information to process and ship your order, let you sign in and view your order history, respond to customer support requests, and improve our website and products."
       },
       "s5": {
         "heading": "Sharing your information",
-        "body": "We share your information only with service providers who help us run our store, such as payment processors and shipping carriers, strictly to fulfil your order."
+        "body": "We share your information only with service providers who help us run our store, such as Stripe for payment processing and shipping carriers, strictly to fulfil your order."
       },
       "s6": {
         "heading": "Your rights",
-        "body": "Depending on your location, you may have the right to access, correct or delete your personal data. Contact us at support@brushiq.store to exercise these rights."
+        "body": "Depending on your location, you may have the right to access, correct or delete your personal data, including your account. Contact us at support@brushiq.store to exercise these rights."
       },
       "s7": {
         "heading": "Contact us",
@@ -268,32 +268,27 @@
   },
   "products": {
     "seoTitle": "Shop BrushIQ — All editions",
-    "seoDescription": "Browse every BrushIQ edition: Signature Blue, Pearl White, Midnight Black and the Family Pack. Free worldwide shipping on every order.",
+    "seoDescription": "Browse every BrushIQ edition: Blossom Pink, Pearl White, Deep Teal and Sky Blue. Free worldwide shipping on every order.",
     "heading": "Shop BrushIQ",
     "subheading": "Pick the edition that fits your routine — every brush is fully customizable on the next step.",
     "viewDetails": "View details",
     "startingFrom": "From",
     "backToProducts": "Back to all products",
     "items": {
-      "signature-blue": {
-        "name": "BrushIQ Signature Blue",
+      "signature-pink": {
+        "name": "BrushIQ Blossom Pink",
         "tagline": "Our best-selling color, with the Standard mode included.",
-        "description": "The BrushIQ Signature Blue is the edition most customers start with: a striking blue handle, soft bristles by default, and every option still fully customizable before checkout."
+        "description": "The BrushIQ Blossom Pink is the edition most customers start with: a soft pink handle, soft bristles by default, and every option still fully customizable before checkout."
       },
       "pearl-white": {
         "name": "BrushIQ Pearl White",
         "tagline": "A clean, minimal look that fits any bathroom counter.",
         "description": "The BrushIQ Pearl White brings a soft, minimal look to your bathroom counter without compromising on the sonic performance every BrushIQ shares."
       },
-      "midnight-black": {
-        "name": "BrushIQ Midnight Black",
-        "tagline": "A sleeker, matte finish for a more discreet look.",
-        "description": "The BrushIQ Midnight Black pairs a matte, understated finish with the same precision sonic motor found across the entire BrushIQ range."
-      },
-      "family-pack": {
-        "name": "BrushIQ Family Pack",
-        "tagline": "Three brushes, one order — ideal for the whole household.",
-        "description": "The BrushIQ Family Pack bundles three brushes together at a better price per brush, with each one still configurable by color, bristle type and mode."
+      "deep-teal": {
+        "name": "BrushIQ Deep Teal",
+        "tagline": "A richer, deep green-blue finish for a bolder look.",
+        "description": "The BrushIQ Deep Teal pairs a rich, deep green-blue finish with the same precision sonic motor found across the entire BrushIQ range."
       },
       "sky-blue": {
         "name": "BrushIQ Sky Blue",

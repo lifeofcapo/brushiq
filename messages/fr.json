@@ -267,38 +267,33 @@
     }
   },
   "products": {
-    "seoTitle": "Boutique BrushIQ — Toutes les éditions",
-    "seoDescription": "Découvrez toutes les éditions BrushIQ : Bleu Signature, Blanc Perle, Noir Minuit et le Pack Famille. Livraison gratuite dans le monde entier sur chaque commande.",
-    "heading": "Boutique BrushIQ",
-    "subheading": "Choisissez l'édition adaptée à votre routine — chaque brosse reste entièrement personnalisable à l'étape suivante.",
+    "seoTitle": "Découvrez BrushIQ — Toutes les éditions",
+    "seoDescription": "Découvrez toutes les éditions BrushIQ : Rose Signature, Blanc Perle, Vert Canard et Bleu Ciel. Livraison gratuite dans le monde entier sur chaque commande.",
+    "heading": "Découvrez BrushIQ",
+    "subheading": "Choisissez l'édition qui correspond à votre routine — chaque brosse est entièrement personnalisable à l'étape suivante.",
     "viewDetails": "Voir les détails",
     "startingFrom": "À partir de",
     "backToProducts": "Retour à tous les produits",
     "items": {
-      "signature-blue": {
-        "name": "BrushIQ Bleu Signature",
+      "signature-pink": {
+        "name": "BrushIQ Rose Signature",
         "tagline": "Notre couleur la plus vendue, avec le mode Standard inclus.",
-        "description": "La BrushIQ Bleu Signature est l'édition par laquelle commencent la plupart des clients : un manche bleu éclatant, des poils souples par défaut, et toutes les options restent personnalisables avant le paiement."
+        "description": "Le BrushIQ Rose Signature est l'édition par laquelle la plupart de nos clients commencent : un manche rose éclatant, des poils souples par défaut, et toutes les options restent entièrement personnalisables avant le paiement."
       },
       "pearl-white": {
         "name": "BrushIQ Blanc Perle",
-        "tagline": "Un look épuré et minimaliste qui s'adapte à toutes les salles de bain.",
-        "description": "La BrushIQ Blanc Perle apporte une allure douce et minimaliste à votre salle de bain, sans rien sacrifier des performances soniques communes à toute la gamme BrushIQ."
+        "tagline": "Un look épuré et minimaliste qui s'intègre à toutes les salles de bain.",
+        "description": "Le BrushIQ Blanc Perle apporte une allure douce et minimaliste à votre salle de bain sans compromettre la performance sonique commune à tous les BrushIQ."
       },
-      "midnight-black": {
-        "name": "BrushIQ Noir Minuit",
-        "tagline": "Une finition mate et discrète pour un look plus sobre.",
-        "description": "La BrushIQ Noir Minuit associe une finition mate et discrète au même moteur sonique de précision que l'on retrouve dans toute la gamme BrushIQ."
-      },
-      "family-pack": {
-        "name": "BrushIQ Pack Famille",
-        "tagline": "Trois brosses, une seule commande — idéal pour toute la famille.",
-        "description": "Le Pack Famille BrushIQ regroupe trois brosses à un meilleur prix unitaire, chacune personnalisable en couleur, type de poils et mode."
+      "deep-teal": {
+        "name": "BrushIQ Vert Canard",
+        "tagline": "Une finition vert canard plus intense pour un look plus affirmé.",
+        "description": "Le BrushIQ Vert Canard associe une finition riche et profonde au même moteur sonique de précision présent dans toute la gamme BrushIQ."
       },
       "sky-blue": {
         "name": "BrushIQ Bleu Ciel",
         "tagline": "Une édition plus claire et lumineuse pour un look plus doux.",
-        "description": "La BrushIQ Bleu Ciel apporte une teinte plus claire à la gamme, avec le même moteur sonique de précision que toute la gamme BrushIQ."
+        "description": "Le BrushIQ Bleu Ciel apporte une teinte plus claire à la gamme, avec le même moteur sonique de précision présent dans toute la gamme BrushIQ."
       }
     },
     "shopNow": "Acheter maintenant",
@@ -306,11 +301,11 @@
     "external": {
       "nano-hydroxyapatite-toothpaste": {
         "name": "Dentifrice à la nano-hydroxyapatite",
-        "description": "Renforce et répare l'émail, apaise la sensibilité et blanchit — un complément doux et sans fluor à votre routine quotidienne."
+        "description": "Renforce et restaure l'émail, soulage la sensibilité et blanchit — un ajout doux et sans fluor à votre routine quotidienne."
       },
       "tongue-scraper": {
         "name": "Gratte-langue en acier inoxydable",
-        "description": "Élimine rapidement les résidus de la langue et la mauvaise haleine. Un geste simple en acier inoxydable pour une bouche plus propre et une haleine plus fraîche."
+        "description": "Élimine rapidement les dépôts sur la langue et la mauvaise haleine. Une habitude simple en acier inoxydable pour une bouche plus propre et une haleine plus fraîche."
       }
     }
   },
