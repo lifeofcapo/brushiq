@@ -1,20 +1,15 @@
 import type { MetadataRoute } from "next";
 import { locales } from "@/i18n/routing";
-import { catalog } from "@/lib/products";
+import type { Locale } from "@/i18n/routing";
+import { catalog, productPath } from "@/lib/products";
 
-const routes = [
-  "",
-  "/products",
-  ...catalog.map((entry) => `/products/${entry.slug}`),
-  "/privacy-policy",
-  "/terms-of-use",
-];
+const staticRoutes = ["", "/products", "/privacy-policy", "/terms-of-use"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const siteUrl =
     process.env.NEXT_PUBLIC_SITE_URL ?? "https://brushiq-nine.vercel.app";
 
-  return routes.flatMap((route) =>
+  const staticEntries: MetadataRoute.Sitemap = staticRoutes.flatMap((route) =>
     locales.map((locale) => ({
       url: `${siteUrl}/${locale}${route}`,
       lastModified: new Date(),
@@ -27,4 +22,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
       },
     })),
   );
+
+  const productEntries: MetadataRoute.Sitemap = catalog.flatMap((entry) =>
+    locales.map((locale) => ({
+      url: `${siteUrl}/${locale}${productPath(locale as Locale, entry)}`,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.5,
+      alternates: {
+        languages: Object.fromEntries(
+          locales.map((l) => [
+            l,
+            `${siteUrl}/${l}${productPath(l as Locale, entry)}`,
+          ]),
+        ),
+      },
+    })),
+  );
+
+  return [...staticEntries, ...productEntries];
 }
