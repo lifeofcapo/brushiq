@@ -4,12 +4,13 @@
     "description": "Crea tu propio cepillo de dientes eléctrico BrushIQ. Elige tu color, tipo de cerdas y modo, con envío gratuito a todo el mundo."
   },
   "nav": {
-    "product": "Producto",
+    "product": "Inicio",
     "reviews": "Opiniones",
     "faq": "Preguntas frecuentes",
     "cart": "Carrito",
     "products": "Productos",
-    "account": "Cuenta"
+    "account": "Cuenta",
+    "menu": "Menú"
   },
   "product": {
     "eyebrow": "Cepillo inteligente BrushIQ",
@@ -193,37 +194,37 @@
     "backToCart": "Volver al carrito"
   },
   "privacy": {
-    "title": "Política de Privacidad",
+    "title": "Política de privacidad",
     "lastUpdated": "Última actualización: diciembre de 2026",
-    "intro": "Esta Política de Privacidad explica cómo BrushIQ (\"nosotros\") recopila, utiliza y protege tu información personal cuando visitas brushiq.store o realizas un pedido.",
+    "intro": "Esta Política de Privacidad explica cómo BrushIQ (\"nosotros\") recopila, utiliza y protege tu información personal cuando visitas brushiq.store, creas una cuenta o realizas un pedido.",
     "sections": {
       "s1": {
         "heading": "Información que recopilamos",
-        "body": "Recopilamos la información que proporcionas al realizar un pedido, como tu nombre, correo electrónico, número de teléfono y dirección de envío, así como datos técnicos como tu tipo de navegador y dirección IP."
+        "body": "Si creas una cuenta, recopilamos la dirección de correo electrónico y la contraseña que proporcionas. Al realizar un pedido, tu nombre, dirección de envío, número de teléfono y correo electrónico son recopilados de forma segura por Stripe durante el pago y compartidos con nosotros para gestionar tu pedido. También recopilamos datos técnicos como el tipo de navegador y la dirección IP."
       },
       "s2": {
         "heading": "Cookies y almacenamiento local",
-        "body": "Utilizamos cookies y el almacenamiento local del navegador para recordar el contenido de tu carrito y tu idioma preferido. No se necesita cuenta ni inicio de sesión para usar nuestra tienda."
+        "body": "Utilizamos cookies y almacenamiento local del navegador para recordar el contenido de tu carrito, tu preferencia de idioma y mantener tu sesión iniciada si tienes una cuenta. Crear una cuenta es opcional — también puedes pagar como invitado."
       },
       "s3": {
-        "heading": "Procesamiento de pagos",
-        "body": "Todos los pagos son procesados de forma segura por Stripe, Inc. Nunca almacenamos los datos completos de tu tarjeta en nuestros servidores; Stripe gestiona esta información conforme a su propia política de privacidad."
+        "heading": "Procesamiento de pagos y pedidos",
+        "body": "Tu nombre, dirección de envío, teléfono y datos de pago son recopilados y procesados directamente por Stripe, Inc. en su propia página segura de pago — nunca vemos ni almacenamos los datos completos de tu tarjeta. Stripe nos comparte los datos de envío y contacto del pedido para que podamos gestionarlo y hacer su seguimiento; esta información se gestiona conforme a la propia política de privacidad de Stripe."
       },
       "s4": {
         "heading": "Cómo usamos tu información",
-        "body": "Utilizamos tu información para procesar y enviar tu pedido, responder a solicitudes de atención al cliente y mejorar nuestro sitio web y productos."
+        "body": "Usamos tu información para procesar y enviar tu pedido, permitirte iniciar sesión y ver tu historial de pedidos, responder a solicitudes de soporte y mejorar nuestro sitio web y productos."
       },
       "s5": {
-        "heading": "Compartir tu información",
-        "body": "Solo compartimos tu información con proveedores de servicios que nos ayudan a operar la tienda, como procesadores de pago y empresas de mensajería, estrictamente para completar tu pedido."
+        "heading": "Cómo compartimos tu información",
+        "body": "Compartimos tu información solo con proveedores de servicios que nos ayudan a operar la tienda, como Stripe para el procesamiento de pagos y transportistas de envío, estrictamente para gestionar tu pedido."
       },
       "s6": {
         "heading": "Tus derechos",
-        "body": "Según tu ubicación, puedes tener derecho a acceder, corregir o eliminar tus datos personales. Contáctanos en support@brushiq.store para ejercer estos derechos."
+        "body": "Según tu ubicación, puedes tener derecho a acceder, corregir o eliminar tus datos personales, incluida tu cuenta. Contáctanos en support@brushiq.store para ejercer estos derechos."
       },
       "s7": {
         "heading": "Contáctanos",
-        "body": "Si tienes alguna pregunta sobre esta Política de Privacidad, escríbenos a support@brushiq.store."
+        "body": "Si tienes alguna pregunta sobre esta Política de Privacidad, contáctanos en support@brushiq.store."
       }
     }
   },

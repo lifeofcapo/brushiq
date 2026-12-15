@@ -4,12 +4,13 @@
     "description": "Stelle dir deine eigene BrushIQ Zahnbürste zusammen. Wähle Farbe, Borstenart und Modus — mit kostenlosem weltweiten Versand."
   },
   "nav": {
-    "product": "Produkt",
+    "product": "Startseite",
     "reviews": "Bewertungen",
     "faq": "FAQ",
     "cart": "Warenkorb",
     "products": "Produkte",
-    "account": "Konto"
+    "account": "Konto",
+    "menu": "Menü"
   },
   "product": {
     "eyebrow": "BrushIQ Smart-Zahnbürste",

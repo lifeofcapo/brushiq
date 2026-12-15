@@ -4,12 +4,13 @@
     "description": "Crea il tuo spazzolino elettrico BrushIQ. Scegli colore, tipo di setole e modalità, con spedizione gratuita in tutto il mondo."
   },
   "nav": {
-    "product": "Prodotto",
+    "product": "Home",
     "reviews": "Recensioni",
     "faq": "FAQ",
     "cart": "Carrello",
     "products": "Prodotti",
-    "account": "Account"
+    "account": "Account",
+    "menu": "Menu"
   },
   "product": {
     "eyebrow": "Spazzolino smart BrushIQ",

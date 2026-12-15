@@ -4,12 +4,13 @@
     "description": "Monte a sua própria escova de dentes elétrica BrushIQ. Escolha a cor, o tipo de cerdas e o modo, com envio grátis para todo o mundo."
   },
   "nav": {
-    "product": "Produto",
+    "product": "Início",
     "reviews": "Avaliações",
     "faq": "Perguntas frequentes",
     "cart": "Carrinho",
     "products": "Produtos",
-    "account": "Conta"
+    "account": "Conta",
+    "menu": "Menu"
   },
   "product": {
     "eyebrow": "Escova inteligente BrushIQ",

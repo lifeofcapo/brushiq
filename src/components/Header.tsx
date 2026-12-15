@@ -11,8 +11,26 @@ export default function Header() {
   const locale = useLocale();
   const totalQuantity = useCartStore((s) => s.totalQuantity());
   const [mounted, setMounted] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => setMounted(true), []);
+
+  // Close the menu whenever the viewport grows back to desktop width.
+  useEffect(() => {
+    function onResize() {
+      if (window.innerWidth >= 768) setMenuOpen(false);
+    }
+    window.addEventListener("resize", onResize);
+    return () => window.removeEventListener("resize", onResize);
+  }, []);
+
+  // Lock page scroll while the mobile menu is open.
+  useEffect(() => {
+    document.body.style.overflow = menuOpen ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [menuOpen]);
 
   return (
     <header className="sticky top-0 z-50 border-b border-slate-100 bg-white/90 backdrop-blur">
@@ -101,8 +119,91 @@ export default function Header() {
               </span>
             )}
           </Link>
+
+          <button
+            type="button"
+            onClick={() => setMenuOpen((v) => !v)}
+            aria-label={t("menu")}
+            aria-expanded={menuOpen}
+            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 text-slate-700 hover:border-brand-blue hover:text-brand-blue md:hidden"
+          >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              aria-hidden
+            >
+              <path
+                d="M4 7h16"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+              />
+              <path
+                d="M4 12h16"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+              />
+              <path
+                d="M4 17h16"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+              />
+            </svg>
+          </button>
         </div>
       </div>
+
+      {/* Mobile menu panel */}
+      {menuOpen && (
+        <nav className="border-t border-slate-100 bg-white md:hidden">
+          <div className="container-page flex flex-col gap-1 py-4 text-base font-medium text-slate-700">
+            <Link
+              href="/"
+              onClick={() => setMenuOpen(false)}
+              className="rounded-lg px-3 py-3 hover:bg-slate-50 hover:text-brand-blue"
+            >
+              {t("product")}
+            </Link>
+            <a
+              href={`/${locale}#reviews`}
+              onClick={() => setMenuOpen(false)}
+              className="rounded-lg px-3 py-3 hover:bg-slate-50 hover:text-brand-blue"
+            >
+              {t("reviews")}
+            </a>
+            <a
+              href={`/${locale}#faq`}
+              onClick={() => setMenuOpen(false)}
+              className="rounded-lg px-3 py-3 hover:bg-slate-50 hover:text-brand-blue"
+            >
+              {t("faq")}
+            </a>
+            <Link
+              href="/cart"
+              onClick={() => setMenuOpen(false)}
+              className="flex items-center justify-between rounded-lg px-3 py-3 hover:bg-slate-50 hover:text-brand-blue"
+            >
+              {t("cart")}
+              {mounted && totalQuantity > 0 && (
+                <span className="flex h-5 min-w-5 items-center justify-center rounded-full bg-brand-blue px-1 text-[11px] font-bold text-white">
+                  {totalQuantity}
+                </span>
+              )}
+            </Link>
+            <Link
+              href="/account"
+              onClick={() => setMenuOpen(false)}
+              className="rounded-lg px-3 py-3 hover:bg-slate-50 hover:text-brand-blue"
+            >
+              {t("account")}
+            </Link>
+          </div>
+        </nav>
+      )}
     </header>
   );
 }

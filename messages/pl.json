@@ -4,12 +4,13 @@
     "description": "Skonfiguruj własną elektryczną szczoteczkę BrushIQ. Wybierz kolor, rodzaj włosia i tryb pracy — z darmową wysyłką na całym świecie."
   },
   "nav": {
-    "product": "Produkt",
+    "product": "Strona główna",
     "reviews": "Opinie",
     "faq": "FAQ",
     "cart": "Koszyk",
     "products": "Produkty",
-    "account": "Konto"
+    "account": "Konto",
+    "menu": "Menu"
   },
   "product": {
     "eyebrow": "Inteligentna szczoteczka BrushIQ",

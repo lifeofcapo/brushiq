@@ -4,12 +4,13 @@
     "description": "Composez votre propre brosse à dents électrique BrushIQ. Choisissez la couleur, le type de poils et le mode, avec livraison gratuite dans le monde entier."
   },
   "nav": {
-    "product": "Produit",
+    "product": "Accueil",
     "reviews": "Avis",
     "faq": "FAQ",
     "cart": "Panier",
     "products": "Produits",
-    "account": "Compte"
+    "account": "Compte",
+    "menu": "Menu"
   },
   "product": {
     "eyebrow": "Brosse intelligente BrushIQ",
