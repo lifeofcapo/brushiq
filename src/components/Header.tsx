@@ -39,11 +39,8 @@ export default function Header() {
           href="/"
           className="flex items-center gap-2 font-extrabold text-brand-blue"
         >
-          <span
-            className="inline-block h-8 w-8 rounded-full bg-brand-blue"
-            aria-hidden
-          />
-          <span className="text-lg tracking-tight">BrushIQ</span>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/brushiq-logo.svg" alt="BrushIQ" className="h-8 w-auto" />
         </Link>
 
         <nav className="hidden items-center gap-8 text-base font-medium text-slate-700 md:flex">

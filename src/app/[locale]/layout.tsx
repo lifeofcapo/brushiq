@@ -51,7 +51,7 @@ export async function generateMetadata({
       description: t("description"),
       url: `${siteUrl}/${locale}`,
       siteName: "BrushIQ",
-      images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
+      images: [{ url: "/og-image.png", width: 1200, height: 630 }],
       locale,
       type: "website",
     },
@@ -61,8 +61,17 @@ export async function generateMetadata({
       description: t("description"),
     },
     icons: {
-      icon: "/favicon.ico",
+      icon: [
+        { url: "favicon.ico" },
+        { url: "/favicon.svg", type: "image/svg+xml" },
+        { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+        { url: "/favicon-96x96.png", sizes: "96x96", type: "image/png" },
+      ],
+      apple: [
+        { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+      ],
     },
+    manifest: "/site.webmanifest",
   };
 }
 
