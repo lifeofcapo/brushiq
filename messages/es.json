@@ -73,15 +73,15 @@
     }
   },
   "reviews": {
-    "heading": "Miles de sonrisas lo adoran",
-    "subheading": "Opiniones reales de clientes reales de BrushIQ.",
+    "heading": "Amado por miles de sonrisas",
+    "subheading": "Comentarios reales de clientes reales de BrushIQ.",
     "items": {
       "r1": {
         "text": "Mis dientes se sienten notablemente más limpios después de solo una semana. La batería realmente dura un mes.",
         "author": "Olivia R."
       },
       "r2": {
-        "text": "El estuche Pro con desinfección UV es un gran detalle. Se siente premium y bien fabricado.",
+        "text": "El estuche Pro con esterilización UV es un detalle muy agradable. Se siente premium y bien hecho.",
         "author": "Marco T."
       },
       "r3": {
@@ -89,42 +89,40 @@
         "author": "Hana K."
       },
       "r4": {
-        "text": "Compré el pack familiar para toda la casa: muy buena relación calidad-precio y a los niños les encantan los colores.",
-        "author": "David P."
+        "text": "Compré el paquete familiar para todos en casa — excelente relación calidad-precio y a los niños les encantan los colores.",
+        "author": "Katrin P."
       },
       "r5": {
-        "text": "Cambié de un cepillo manual y sinceramente ojalá lo hubiera hecho años antes. El estuche de viaje del modo Pro es genial.",
+        "text": "Cambié de un cepillo manual y sinceramente desearía haberlo hecho hace años. El estuche de viaje en modo Pro es brillante.",
         "author": "Priya S."
       },
       "r6": {
-        "text": "Silencioso, cómodo de sujetar, y la sencillez sin aplicación es un alivio. Lo recomendaría a cualquiera.",
+        "text": "Silencioso, cómodo de sujetar y la simplicidad sin aplicación es refrescante. Lo recomendaría a cualquiera.",
         "author": "Tom B."
-      }
-    }
-  },
-  "faq": {
-    "heading": "Preguntas frecuentes",
-    "subheading": "Todo lo que necesitas saber antes de pedir.",
-    "items": {
-      "q1": {
-        "question": "¿Cuánto dura la batería?",
-        "answer": "Una sola carga completa dura hasta 30 días de cepillado dos veces al día, según el modo seleccionado."
       },
-      "q2": {
-        "question": "¿Es impermeable el cepillo?",
-        "answer": "Sí, BrushIQ es completamente impermeable (IPX7) y es seguro usarlo en la ducha."
+      "r7": {
+        "text": "esta cosa es increíble realmente recomiendo comprarla, no tengo mucho tiempo por las mañanas así que esto realmente me ahorra mucho tiempo por la mañana y simplemente me encanta",
+        "author": "TEN K."
       },
-      "q3": {
-        "question": "¿Qué incluye el modo Pro?",
-        "answer": "La opción Pro añade un estuche de viaje con desinfección UV integrada, que limpia el cabezal entre usos."
+      "r8": {
+        "text": "Se ve bien y se siente de alta calidad, hay que tener en cuenta que las cerdas son finas.",
+        "author": "Avidan Z."
       },
-      "q4": {
-        "question": "¿Cuánto tarda el envío?",
-        "answer": "Los pedidos se envían en 1-2 días hábiles y suelen llegar en 5-9 días hábiles según tu ubicación."
+      "r9": {
+        "text": "Excelente calidad y bien empaquetado. Llega cargado.",
+        "author": "Campbell W."
       },
-      "q5": {
-        "question": "¿Cuál es la política de devoluciones?",
-        "answer": "Puedes devolver tu BrushIQ dentro de los 30 días posteriores a la entrega para obtener un reembolso completo si no quedas satisfecho."
+      "r10": {
+        "text": "Funciona pero no se puede cargar usando la base adjunta.",
+        "author": "Ahmed A."
+      },
+      "r11": {
+        "text": "Muy bueno, me encantó, vale cada centavo, llegó muy rápido.",
+        "author": "Jorge Daniel M."
+      },
+      "r12": {
+        "text": "Bien recibido en buenas condiciones.",
+        "author": "Flavio M."
       }
     }
   },

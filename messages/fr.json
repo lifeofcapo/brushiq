@@ -73,32 +73,56 @@
     }
   },
   "reviews": {
-    "heading": "Adopté par des milliers de sourires",
+    "heading": "Adoré par des milliers de sourires",
     "subheading": "De vrais avis de vrais clients BrushIQ.",
     "items": {
       "r1": {
-        "text": "Mes dents sont nettement plus propres après une seule semaine. La batterie tient vraiment un mois.",
+        "text": "Mes dents semblent nettement plus propres après seulement une semaine. La batterie dure vraiment un mois.",
         "author": "Olivia R."
       },
       "r2": {
-        "text": "L'étui Pro avec désinfection UV est une excellente attention. Ça fait très qualitatif.",
+        "text": "L'étui Pro avec désinfection UV est un détail très agréable. Il a un aspect haut de gamme et est bien fabriqué.",
         "author": "Marco T."
       },
       "r3": {
-        "text": "Livraison rapide et la couleur choisie correspondait exactement à l'aperçu.",
+        "text": "La livraison a été rapide et la couleur choisie correspondait exactement à l'aperçu.",
         "author": "Hana K."
       },
       "r4": {
-        "text": "J'ai acheté le pack famille pour toute la maison : excellent rapport qualité-prix et les enfants adorent les couleurs.",
-        "author": "David P."
+        "text": "J'ai acheté le pack famille pour tout le monde à la maison — excellent rapport qualité-prix et les enfants adorent les couleurs.",
+        "author": "Katrin P."
       },
       "r5": {
-        "text": "Je suis passée d'une brosse manuelle et je regrette de ne pas l'avoir fait plus tôt. L'étui de voyage du mode Pro est excellent.",
+        "text": "Je suis passé d'une brosse manuelle et honnêtement j'aurais aimé le faire il y a des années. L'étui de voyage en mode Pro est brillant.",
         "author": "Priya S."
       },
       "r6": {
-        "text": "Silencieuse, agréable à tenir, et la simplicité sans application est appréciable. Je la recommande sans hésiter.",
+        "text": "Silencieuse, confortable à tenir et la simplicité sans application est rafraîchissante. Je la recommanderais à tout le monde.",
         "author": "Tom B."
+      },
+      "r7": {
+        "text": "ce truc est incroyable je recommande vraiment de l'acheter, je n'ai pas beaucoup de temps le matin donc ce truc me fait vraiment gagner beaucoup de temps le matin et je l'adore",
+        "author": "TEN K."
+      },
+      "r8": {
+        "text": "Bon aspect et sensation de haute qualité, il faut tenir compte du fait que les fibres sont fines.",
+        "author": "Avidan Z."
+      },
+      "r9": {
+        "text": "Excellente qualité et bien emballé. Arrive chargé.",
+        "author": "Campbell W."
+      },
+      "r10": {
+        "text": "Ça fonctionne mais impossible de le charger en utilisant la base fournie.",
+        "author": "Ahmed A."
+      },
+      "r11": {
+        "text": "Vraiment sympa, j'ai adoré, ça vaut chaque centime, arrivé vraiment vite.",
+        "author": "Jorge Daniel M."
+      },
+      "r12": {
+        "text": "Bien reçu en bon état.",
+        "author": "Flavio M."
       }
     }
   },

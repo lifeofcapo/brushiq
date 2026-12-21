@@ -74,31 +74,55 @@
   },
   "reviews": {
     "heading": "Amado por milhares de sorrisos",
-    "subheading": "Opiniões reais de clientes reais da BrushIQ.",
+    "subheading": "Feedback real de clientes reais da BrushIQ.",
     "items": {
       "r1": {
-        "text": "Os meus dentes ficaram visivelmente mais limpos logo na primeira semana. A bateria realmente dura um mês.",
+        "text": "Meus dentes parecem visivelmente mais limpos depois de apenas uma semana. A bateria realmente dura um mês.",
         "author": "Olivia R."
       },
       "r2": {
-        "text": "O estojo Pro com desinfeção UV é um toque muito especial. Parece premium e bem construído.",
+        "text": "O estojo Pro com esterilização UV é um detalhe muito agradável. Parece premium e bem feito.",
         "author": "Marco T."
       },
       "r3": {
-        "text": "O envio foi rápido e a cor que escolhi ficou exatamente como na pré-visualização.",
+        "text": "O envio foi rápido e a cor que escolhi ficou exatamente como na prévia.",
         "author": "Hana K."
       },
       "r4": {
-        "text": "Comprei o pacote família para toda a casa — ótimo custo-benefício e as crianças adoram as cores.",
-        "author": "David P."
+        "text": "Comprei o pacote familiar para todos em casa — ótimo custo-benefício e as crianças adoram as cores.",
+        "author": "Katrin P."
       },
       "r5": {
-        "text": "Troquei de uma escova manual e sinceramente gostava de ter feito isso há anos. O estojo de viagem do modo Pro é excelente.",
+        "text": "Troquei a escova manual e, sinceramente, queria ter feito isso há anos. A bolsa de viagem do modo Pro é brilhante.",
         "author": "Priya S."
       },
       "r6": {
-        "text": "Silenciosa, confortável de segurar, e a simplicidade sem aplicação é um alívio. Recomendaria a qualquer pessoa.",
+        "text": "Silenciosa, confortável de segurar e a simplicidade sem aplicativo é revigorante. Recomendo a qualquer pessoa.",
         "author": "Tom B."
+      },
+      "r7": {
+        "text": "essa coisa é incrível eu realmente recomendo comprar, não tenho muito tempo de manhã então essa coisa realmente me poupa muito tempo de manhã e eu simplesmente amo",
+        "author": "TEN K."
+      },
+      "r8": {
+        "text": "Parece bom e tem alta qualidade, é preciso considerar que as cerdas são finas.",
+        "author": "Avidan Z."
+      },
+      "r9": {
+        "text": "Excelente qualidade e bem embalado. Vem carregado.",
+        "author": "Campbell W."
+      },
+      "r10": {
+        "text": "Funciona, mas não pode ser carregado usando a base acoplada.",
+        "author": "Ahmed A."
+      },
+      "r11": {
+        "text": "Muito bom, eu amei, vale cada centavo, chegou muito rápido.",
+        "author": "Jorge Daniel M."
+      },
+      "r12": {
+        "text": "Bem recebido em boas condições.",
+        "author": "Flavio M."
       }
     }
   },

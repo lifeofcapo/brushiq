@@ -73,7 +73,7 @@
     }
   },
   "reviews": {
-    "heading": "Pokochały nas tysiące uśmiechów",
+    "heading": "Uwielbiany przez tysiące uśmiechów",
     "subheading": "Prawdziwe opinie prawdziwych klientów BrushIQ.",
     "items": {
       "r1": {
@@ -81,50 +81,48 @@
         "author": "Olivia R."
       },
       "r2": {
-        "text": "Etui Pro z dezynfekcją UV to naprawdę miły dodatek. Sprawia wrażenie solidnego i dopracowanego.",
+        "text": "Etui Pro z dezynfekcją UV to świetny dodatek. Wygląda i sprawia wrażenie premium, dobrze wykonane.",
         "author": "Marco T."
       },
       "r3": {
-        "text": "Wysyłka była szybka, a wybrany przeze mnie kolor wyglądał dokładnie tak jak na podglądzie.",
+        "text": "Wysyłka była szybka, a wybrany kolor wyglądał dokładnie tak jak na podglądzie.",
         "author": "Hana K."
       },
       "r4": {
-        "text": "Kupiłem zestaw rodzinny dla całego domu — świetny stosunek jakości do ceny, a dzieci uwielbiają kolory.",
-        "author": "David P."
+        "text": "Kupiłem zestaw rodzinny dla wszystkich w domu — świetna wartość i dzieci uwielbiają kolory.",
+        "author": "Katrin P."
       },
       "r5": {
-        "text": "Przeszłam ze szczoteczki manualnej i szczerze żałuję, że nie zrobiłam tego wcześniej. Etui podróżne w trybie Pro jest genialne.",
+        "text": "Przesiadłem się ze szczoteczki manualnej i szczerze żałuję, że nie zrobiłem tego lata temu. Etui podróżne w trybie Pro jest genialne.",
         "author": "Priya S."
       },
       "r6": {
-        "text": "Cicha, wygodna w trzymaniu, a prostota bez aplikacji to prawdziwa ulga. Polecam każdemu.",
+        "text": "Cicha, wygodna w trzymaniu, a prostota bez aplikacji jest odświeżająca. Poleciłbym każdemu.",
         "author": "Tom B."
-      }
-    }
-  },
-  "faq": {
-    "heading": "Najczęściej zadawane pytania",
-    "subheading": "Wszystko, co warto wiedzieć przed zamówieniem.",
-    "items": {
-      "q1": {
-        "question": "Jak długo wytrzymuje bateria?",
-        "answer": "Jedno pełne ładowanie wystarcza na do 30 dni szczotkowania dwa razy dziennie, w zależności od wybranego trybu."
       },
-      "q2": {
-        "question": "Czy szczoteczka jest wodoodporna?",
-        "answer": "Tak, BrushIQ jest w pełni wodoodporna (IPX7) i można jej bezpiecznie używać pod prysznicem."
+      "r7": {
+        "text": "ta rzecz jest niesamowita naprawdę polecam kupić, nie mam dużo czasu rano więc ta rzecz naprawdę oszczędza mi dużo czasu rano i po prostu ją uwielbiam",
+        "author": "TEN K."
       },
-      "q3": {
-        "question": "Co zawiera tryb Pro?",
-        "answer": "Opcja Pro zawiera etui podróżne z wbudowaną dezynfekcją UV, które czyści końcówkę szczoteczki między użyciami."
+      "r8": {
+        "text": "Wygląda dobrze i sprawia wrażenie wysokiej jakości, trzeba wziąć pod uwagę, że włókna są cienkie.",
+        "author": "Avidan Z."
       },
-      "q4": {
-        "question": "Jak długo trwa wysyłka?",
-        "answer": "Zamówienia są wysyłane w ciągu 1–2 dni roboczych i zazwyczaj docierają w ciągu 5–9 dni roboczych, w zależności od lokalizacji."
+      "r9": {
+        "text": "Doskonała jakość i dobrze zapakowane. Przychodzi naładowane.",
+        "author": "Campbell W."
       },
-      "q5": {
-        "question": "Jaka jest polityka zwrotów?",
-        "answer": "Możesz zwrócić swoją BrushIQ w ciągu 30 dni od dostawy i otrzymać pełny zwrot pieniędzy, jeśli nie jesteś zadowolony."
+      "r10": {
+        "text": "Działa, ale nie można go ładować za pomocą dołączonej podstawy.",
+        "author": "Ahmed A."
+      },
+      "r11": {
+        "text": "Naprawdę fajne, pokochałem to, warte każdej złotówki, przyszło naprawdę szybko.",
+        "author": "Jorge Daniel M."
+      },
+      "r12": {
+        "text": "Odebrane w dobrym stanie.",
+        "author": "Flavio M."
       }
     }
   },

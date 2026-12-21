@@ -4,7 +4,20 @@ import { useTranslations } from "next-intl";
 import { useState } from "react";
 import Reveal from "./Reveal";
 
-const REVIEW_IDS = ["r1", "r2", "r3", "r4", "r5", "r6"] as const;
+const REVIEW_IDS = [
+  "r1",
+  "r2",
+  "r3",
+  "r4",
+  "r5",
+  "r6",
+  "r7",
+  "r8",
+  "r9",
+  "r10",
+  "r11",
+  "r12",
+] as const;
 const RATINGS: Record<(typeof REVIEW_IDS)[number], number> = {
   r1: 5,
   r2: 5,
@@ -12,6 +25,12 @@ const RATINGS: Record<(typeof REVIEW_IDS)[number], number> = {
   r4: 5,
   r5: 5,
   r6: 4,
+  r7: 5,
+  r8: 5,
+  r9: 4,
+  r10: 5,
+  r11: 5,
+  r12: 4,
 };
 
 function Stars({ count }: { count: number }) {

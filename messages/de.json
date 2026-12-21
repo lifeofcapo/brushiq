@@ -73,58 +73,56 @@
     }
   },
   "reviews": {
-    "heading": "Von Tausenden geliebt",
-    "subheading": "Echte Erfahrungen von echten BrushIQ-Kund:innen.",
+    "heading": "Geliebt von tausenden Lächeln",
+    "subheading": "Echtes Feedback von echten BrushIQ-Kunden.",
     "items": {
       "r1": {
-        "text": "Meine Zähne fühlen sich schon nach einer Woche spürbar sauberer an. Der Akku hält wirklich einen ganzen Monat.",
+        "text": "Meine Zähne fühlen sich schon nach einer Woche spürbar sauberer an. Der Akku hält wirklich einen Monat.",
         "author": "Olivia R."
       },
       "r2": {
-        "text": "Das Pro-Etui mit UV-Desinfektion ist ein schönes Extra. Fühlt sich hochwertig und gut verarbeitet an.",
+        "text": "Das Pro-Etui mit UV-Desinfektion ist ein tolles Extra. Fühlt sich hochwertig und gut verarbeitet an.",
         "author": "Marco T."
       },
       "r3": {
-        "text": "Der Versand war schnell und die gewählte Farbe sah genau wie in der Vorschau aus.",
+        "text": "Der Versand war schnell und die gewählte Farbe sah genau aus wie in der Vorschau.",
         "author": "Hana K."
       },
       "r4": {
-        "text": "Habe das Familienpack für alle zu Hause gekauft — super Preis-Leistung, und die Kinder lieben die Farben.",
-        "author": "David P."
+        "text": "Habe das Familienpaket für alle zu Hause gekauft — tolles Preis-Leistungs-Verhältnis und die Kinder lieben die Farben.",
+        "author": "Katrin P."
       },
       "r5": {
-        "text": "Von einer manuellen Zahnbürste gewechselt und ich wünschte wirklich, ich hätte es schon vor Jahren getan. Das Reiseetui im Pro-Modus ist genial.",
+        "text": "Von der Handzahnbürste umgestiegen und wünschte ehrlich, ich hätte es schon vor Jahren getan. Die Reisehülle im Pro-Modus ist genial.",
         "author": "Priya S."
       },
       "r6": {
-        "text": "Leise, angenehm in der Hand, und die Einfachheit ohne App ist eine echte Erleichterung. Würde es jedem empfehlen.",
+        "text": "Leise, angenehm zu halten und die app-freie Einfachheit ist erfrischend. Würde ich jedem empfehlen.",
         "author": "Tom B."
-      }
-    }
-  },
-  "faq": {
-    "heading": "Häufig gestellte Fragen",
-    "subheading": "Alles, was du vor der Bestellung wissen musst.",
-    "items": {
-      "q1": {
-        "question": "Wie lange hält der Akku?",
-        "answer": "Eine vollständige Ladung hält je nach gewähltem Modus bis zu 30 Tage bei zweimal täglichem Putzen."
       },
-      "q2": {
-        "question": "Ist die Zahnbürste wasserdicht?",
-        "answer": "Ja, BrushIQ ist vollständig wasserdicht (IPX7) und kann bedenkenlos in der Dusche verwendet werden."
+      "r7": {
+        "text": "das ding ist großartig ich kann es wirklich empfehlen es zu kaufen, ich habe morgens nicht viel zeit also spart mir dieses ding morgens wirklich viel zeit und ich liebe es einfach",
+        "author": "TEN K."
       },
-      "q3": {
-        "question": "Was ist im Pro-Modus enthalten?",
-        "answer": "Die Pro-Option enthält ein Reiseetui mit integrierter UV-Desinfektion, das den Bürstenkopf zwischen den Anwendungen reinigt."
+      "r8": {
+        "text": "Sieht gut aus und fühlt sich hochwertig an, man muss beachten, dass die Borsten dünn sind.",
+        "author": "Avidan Z."
       },
-      "q4": {
-        "question": "Wie lange dauert der Versand?",
-        "answer": "Bestellungen werden innerhalb von 1-2 Werktagen versendet und treffen je nach Standort in der Regel nach 5-9 Werktagen ein."
+      "r9": {
+        "text": "Ausgezeichnete Qualität und gut verpackt. Kommt aufgeladen an.",
+        "author": "Campbell W."
       },
-      "q5": {
-        "question": "Wie lautet eure Rückgaberichtlinie?",
-        "answer": "Du kannst deine BrushIQ innerhalb von 30 Tagen nach Lieferung zurückgeben und erhältst bei Unzufriedenheit eine vollständige Rückerstattung."
+      "r10": {
+        "text": "Es funktioniert, kann aber nicht über die mitgelieferte Basis aufgeladen werden.",
+        "author": "Ahmed A."
+      },
+      "r11": {
+        "text": "Wirklich schön, ich liebe es, jeden Cent wert, kam wirklich schnell an.",
+        "author": "Jorge Daniel M."
+      },
+      "r12": {
+        "text": "Gut erhalten in gutem Zustand.",
+        "author": "Flavio M."
       }
     }
   },

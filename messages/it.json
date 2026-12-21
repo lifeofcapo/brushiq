@@ -74,31 +74,55 @@
   },
   "reviews": {
     "heading": "Amato da migliaia di sorrisi",
-    "subheading": "Recensioni vere di clienti BrushIQ reali.",
+    "subheading": "Feedback reali di veri clienti BrushIQ.",
     "items": {
       "r1": {
-        "text": "I miei denti sono notevolmente più puliti dopo solo una settimana. La batteria dura davvero un mese.",
+        "text": "I miei denti si sentono sensibilmente più puliti dopo appena una settimana. La batteria dura davvero un mese.",
         "author": "Olivia R."
       },
       "r2": {
-        "text": "La custodia Pro con sterilizzazione UV è un tocco in più davvero bello. Sembra premium e ben costruita.",
+        "text": "La custodia Pro con sanificazione UV è un tocco davvero piacevole. Sembra premium e ben fatta.",
         "author": "Marco T."
       },
       "r3": {
-        "text": "Spedizione veloce e il colore scelto era esattamente come nell'anteprima.",
+        "text": "La spedizione è stata veloce e il colore che ho scelto era esattamente come nell'anteprima.",
         "author": "Hana K."
       },
       "r4": {
-        "text": "Ho preso la confezione famiglia per tutti in casa: ottimo rapporto qualità-prezzo e ai bambini piacciono i colori.",
-        "author": "David P."
+        "text": "Ho comprato il pacchetto famiglia per tutti a casa — ottimo rapporto qualità-prezzo e i bambini adorano i colori.",
+        "author": "Katrin P."
       },
       "r5": {
-        "text": "Sono passata da uno spazzolino manuale e sinceramente avrei voluto farlo anni fa. La custodia da viaggio della modalità Pro è fantastica.",
+        "text": "Sono passato da uno spazzolino manuale e sinceramente vorrei averlo fatto anni fa. La custodia da viaggio in modalità Pro è brillante.",
         "author": "Priya S."
       },
       "r6": {
-        "text": "Silenzioso, comodo da tenere in mano, e la semplicità senza app è una boccata d'aria fresca. Lo consiglierei a chiunque.",
+        "text": "Silenzioso, comodo da tenere in mano e la semplicità senza app è rinfrescante. Lo consiglierei a chiunque.",
         "author": "Tom B."
+      },
+      "r7": {
+        "text": "questa cosa è fantastica consiglio davvero di comprarla, non ho molto tempo la mattina quindi questa cosa mi fa davvero risparmiare molto tempo la mattina e la adoro",
+        "author": "TEN K."
+      },
+      "r8": {
+        "text": "Ha un bell'aspetto e sembra di alta qualità, bisogna considerare che le setole sono sottili.",
+        "author": "Avidan Z."
+      },
+      "r9": {
+        "text": "Qualità eccellente e ben imballato. Arriva carico.",
+        "author": "Campbell W."
+      },
+      "r10": {
+        "text": "Funziona ma non può essere caricato usando la base allegata.",
+        "author": "Ahmed A."
+      },
+      "r11": {
+        "text": "Davvero bello, mi è piaciuto molto, vale ogni centesimo, arrivato molto veloce.",
+        "author": "Jorge Daniel M."
+      },
+      "r12": {
+        "text": "Ricevuto in buone condizioni.",
+        "author": "Flavio M."
       }
     }
   },
