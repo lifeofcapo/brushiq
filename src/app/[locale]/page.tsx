@@ -53,7 +53,7 @@ export default async function HomePage({
       priceCurrency: "USD",
       price: (BASE_PRICE_CENTS / 100).toFixed(2),
       availability: "https://schema.org/InStock",
-      url: `${process.env.NEXT_PUBLIC_SITE_URL ?? "https://brushiq-nine.vercel.app"}/${locale}`,
+      url: `${process.env.NEXT_PUBLIC_SITE_URL ?? "https://getbrushiq.com"}/${locale}`,
     },
     aggregateRating: {
       "@type": "AggregateRating",

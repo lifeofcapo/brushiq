@@ -6,8 +6,7 @@ import { catalog, productPath } from "@/lib/products";
 const staticRoutes = ["", "/products", "/privacy-policy", "/terms-of-use"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const siteUrl =
-    process.env.NEXT_PUBLIC_SITE_URL ?? "https://brushiq-nine.vercel.app";
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://getbrushiq.com";
 
   const staticEntries: MetadataRoute.Sitemap = staticRoutes.flatMap((route) =>
     locales.map((locale) => ({

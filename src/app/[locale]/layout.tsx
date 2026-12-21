@@ -26,8 +26,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "seo" });
-  const siteUrl =
-    process.env.NEXT_PUBLIC_SITE_URL ?? "https://brushiq-nine.vercel.app";
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://getbrushiq.com";
 
   const languages: Record<string, string> = {};
   locales.forEach((l) => {

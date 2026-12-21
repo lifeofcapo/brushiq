@@ -27,8 +27,7 @@ export async function generateMetadata({
   if (!entry) return {};
 
   const t = await getTranslations({ locale, namespace: "products" });
-  const siteUrl =
-    process.env.NEXT_PUBLIC_SITE_URL ?? "https://brushiq-nine.vercel.app";
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://getbrushiq.com";
   const name = t(`items.${entry.baseSlug}.name`);
   const description = t(`items.${entry.baseSlug}.description`);
 
@@ -64,8 +63,7 @@ export default async function ProductDetailPage({
 
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "products" });
-  const siteUrl =
-    process.env.NEXT_PUBLIC_SITE_URL ?? "https://brushiq-nine.vercel.app";
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://getbrushiq.com";
 
   const productJsonLd = {
     "@context": "https://schema.org",
