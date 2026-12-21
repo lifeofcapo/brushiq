@@ -57,9 +57,9 @@ export default function ProductConfigurator({
     setAdded(true);
   }
 
-  function handleBuyNow() {
+  function handleStickyAddToCart() {
     addItem(selection, 1);
-    router.push("/checkout");
+    router.push("/cart");
   }
 
   return (
@@ -132,15 +132,8 @@ export default function ProductConfigurator({
           >
             <button
               type="button"
-              onClick={handleBuyNow}
-              className="btn-primary"
-            >
-              {t("buyNow")}
-            </button>
-            <button
-              type="button"
               onClick={handleAddToCart}
-              className="btn-secondary"
+              className="btn-primary"
             >
               {added ? t("added") : t("addToCart")}
             </button>
@@ -163,8 +156,6 @@ export default function ProductConfigurator({
             </ul>
           </Reveal>
 
-          {/* Detailed description + specs — exists mainly to give this column
-              more height than the sticky photo beside it. */}
           <Reveal delayMs={0} className="mt-14 border-t border-slate-100 pt-10">
             <h2 className="text-xl font-bold text-slate-900">
               {t("detailedHeading")}
@@ -195,6 +186,26 @@ export default function ProductConfigurator({
           </Reveal>
         </div>
       </div>
+
+      <div
+        className="fixed inset-x-0 bottom-0 z-40 border-t border-slate-100 bg-white/95 px-4 pb-[max(env(safe-area-inset-bottom),0.75rem)] pt-3 shadow-[0_-4px_16px_rgba(15,23,42,0.08)] backdrop-blur md:hidden"
+        role="region"
+        aria-label={t("addToCart")}
+      >
+        <div className="flex items-center gap-3">
+          <span className="shrink-0 text-base font-bold text-brand-blue">
+            {formatPrice(unitPriceCents, locale)}
+          </span>
+          <button
+            type="button"
+            onClick={handleStickyAddToCart}
+            className="btn-primary flex-1"
+          >
+            {t("addToCart")}
+          </button>
+        </div>
+      </div>
+      <div className="h-20 md:hidden" aria-hidden />
     </section>
   );
 }
