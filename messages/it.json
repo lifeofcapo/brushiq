@@ -390,5 +390,34 @@
       "paid": "Pagato",
       "cancelled": "Annullato"
     }
+  },
+  "accessories": {
+    "eyebrow": "Essenziali BrushIQ",
+    "addToCart": "Aggiungi al carrello",
+    "added": "Aggiunto ✓",
+    "sectionHeading": "Completa la tua routine",
+    "sectionSubheading": "Qualche altro accessorio essenziale che si abbina bene al tuo BrushIQ — aggiungili con un tocco.",
+    "items": {
+      "tongueCareSet": {
+        "name": "Set per la cura della lingua",
+        "tagline": "Una sensazione di freschezza a ogni spazzolata.",
+        "description": "Un set dedicato di raschiatori per la lingua che rimuove l'accumulo di batteri che lo spazzolino non riesce a raggiungere, per un alito visibilmente più fresco dopo ogni utilizzo."
+      },
+      "hydroxyapatiteToothpaste": {
+        "name": "Dentifricio all'idrossiapatite — Menta delicata",
+        "tagline": "Menta delicata, cura orale quotidiana.",
+        "description": "Un dentifricio delicato e senza fluoro a base di idrossiapatite per aiutare a rafforzare lo smalto, attenuare la sensibilità e supportare la cura orale quotidiana con una delicata nota di menta."
+      },
+      "coolPeppermintMouthwash": {
+        "name": "Collutorio — Menta piperita fresca",
+        "tagline": "Menta piperita fresca, cura orale quotidiana.",
+        "description": "Un collutorio quotidiano dal gusto fresco di menta piperita che lascia tutta la bocca pulita a lungo dopo il risciacquo."
+      },
+      "pureMintMouthSpray": {
+        "name": "Spray orale alla menta — Menta pura",
+        "tagline": "Menta pura, ovunque.",
+        "description": "Uno spray orale compatto alla menta pura per una freschezza istantanea tra una spazzolata e l'altra — abbastanza piccolo da portarlo ovunque."
+      }
+    }
   }
 }

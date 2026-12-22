@@ -390,5 +390,34 @@
       "paid": "Payée",
       "cancelled": "Annulée"
     }
+  },
+  "accessories": {
+    "eyebrow": "Essentiels BrushIQ",
+    "addToCart": "Ajouter au panier",
+    "added": "Ajouté ✓",
+    "sectionHeading": "Complétez votre routine",
+    "sectionSubheading": "Quelques essentiels supplémentaires qui s'associent parfaitement à votre BrushIQ — ajoutez-les en un geste.",
+    "items": {
+      "tongueCareSet": {
+        "name": "Kit de soin de la langue",
+        "tagline": "Une sensation de fraîcheur à chaque brossage.",
+        "description": "Un kit dédié de grattoirs à langue qui élimine l'accumulation de bactéries que la brosse à dents ne peut atteindre, pour une haleine nettement plus fraîche après chaque utilisation."
+      },
+      "hydroxyapatiteToothpaste": {
+        "name": "Dentifrice à l'hydroxyapatite — Menthe douce",
+        "tagline": "Menthe douce, soin bucco-dentaire quotidien.",
+        "description": "Un dentifrice doux et sans fluor formulé à base d'hydroxyapatite pour aider à renforcer l'émail, atténuer la sensibilité et soutenir le soin bucco-dentaire quotidien avec une note douce de menthe."
+      },
+      "coolPeppermintMouthwash": {
+        "name": "Bain de bouche — Menthe poivrée fraîche",
+        "tagline": "Menthe poivrée fraîche, soin bucco-dentaire quotidien.",
+        "description": "Un bain de bouche quotidien au goût frais de menthe poivrée qui laisse toute la bouche propre bien après le rinçage."
+      },
+      "pureMintMouthSpray": {
+        "name": "Spray buccal à la menthe — Menthe pure",
+        "tagline": "Menthe pure, en déplacement.",
+        "description": "Un spray buccal compact à la menthe pure pour une fraîcheur instantanée entre deux brossages — assez petit pour être emporté partout."
+      }
+    }
   }
 }

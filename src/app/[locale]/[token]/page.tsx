@@ -3,6 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { supabase } from "@/lib/supabase";
 import type { CartItem, Order } from "@/types";
 import { colorOptions } from "@/lib/products";
+import { accessories } from "@/lib/accessories";
 
 export const metadata = { robots: { index: false, follow: false } };
 
@@ -24,6 +25,7 @@ export default async function TrackOrderPage({
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "track" });
   const tp = await getTranslations({ locale, namespace: "product" });
+  const ta = await getTranslations({ locale, namespace: "accessories" });
 
   const { data: order, error } = await supabase
     .from("orders")
@@ -99,25 +101,32 @@ export default async function TrackOrderPage({
         </h2>
         <ul className="mt-4 space-y-3 text-sm">
           {items.map((item, index) => {
-            const hex = colorOptions.find(
-              (c) => c.id === item.selection.color,
-            )?.hex;
+            const isBrush = item.kind === "brush";
+            const color = isBrush ? item.selection?.color : undefined;
+            const hex = isBrush
+              ? colorOptions.find((c) => c.id === color)?.hex
+              : "#EAF1FF";
+            const accessory = !isBrush
+              ? accessories.find((a) => a.id === item.accessoryId)
+              : undefined;
+            const label = isBrush
+              ? `BrushIQ · ${tp(`colors.${color}`)}`
+              : accessory
+                ? ta(`items.${accessory.translationKey}.name`)
+                : item.accessoryId;
+
             return (
               <li key={index} className="flex items-center gap-3">
                 <span
                   className="h-6 w-6 shrink-0 rounded-full"
                   style={{
                     background: hex,
-                    border:
-                      item.selection.color === "white"
-                        ? "1px solid #E2E8F0"
-                        : "none",
+                    border: color === "white" ? "1px solid #E2E8F0" : "none",
                   }}
                   aria-hidden
                 />
                 <span className="text-slate-700">
-                  BrushIQ · {tp(`colors.${item.selection.color}`)} ×{" "}
-                  {item.quantity}
+                  {label} × {item.quantity}
                 </span>
               </li>
             );

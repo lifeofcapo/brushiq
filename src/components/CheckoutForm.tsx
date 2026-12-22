@@ -5,6 +5,7 @@ import { useTranslations, useLocale } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { useCartStore } from "@/lib/cart-store";
 import { supabase } from "@/lib/supabase";
+import { accessories } from "@/lib/accessories";
 
 function formatPrice(cents: number, locale: string) {
   return new Intl.NumberFormat(locale, {
@@ -16,6 +17,7 @@ function formatPrice(cents: number, locale: string) {
 export default function CheckoutForm() {
   const t = useTranslations("checkout");
   const tp = useTranslations("product");
+  const ta = useTranslations("accessories");
   const locale = useLocale();
   const items = useCartStore((s) => s.items);
   const totalCents = useCartStore((s) => s.totalCents());
@@ -131,17 +133,28 @@ export default function CheckoutForm() {
             {t("orderSummary")}
           </h2>
           <ul className="mt-4 space-y-3 text-sm text-slate-600">
-            {items.map((item) => (
-              <li key={item.id} className="flex justify-between">
-                <span>
-                  BrushIQ · {tp(`colors.${item.selection.color}`)} ×{" "}
-                  {item.quantity}
-                </span>
-                <span>
-                  {formatPrice(item.unitPriceCents * item.quantity, locale)}
-                </span>
-              </li>
-            ))}
+            {items.map((item) => {
+              const isBrush = item.kind === "brush";
+              const accessory = !isBrush
+                ? accessories.find((a) => a.id === item.accessoryId)
+                : undefined;
+              const label = isBrush
+                ? `BrushIQ · ${tp(`colors.${item.selection?.color}`)}`
+                : accessory
+                  ? ta(`items.${accessory.translationKey}.name`)
+                  : item.accessoryId;
+
+              return (
+                <li key={item.id} className="flex justify-between">
+                  <span>
+                    {label} × {item.quantity}
+                  </span>
+                  <span>
+                    {formatPrice(item.unitPriceCents * item.quantity, locale)}
+                  </span>
+                </li>
+              );
+            })}
           </ul>
           <div className="mt-4 flex items-center justify-between border-t border-slate-100 pt-4 text-base font-bold text-slate-900">
             <span>{t("total")}</span>

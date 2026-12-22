@@ -364,5 +364,34 @@
       "paid": "Bezahlt",
       "cancelled": "Storniert"
     }
+  },
+  "accessories": {
+    "eyebrow": "BrushIQ Essentials",
+    "addToCart": "In den Warenkorb",
+    "added": "Hinzugefügt ✓",
+    "sectionHeading": "Vervollständigen Sie Ihre Routine",
+    "sectionSubheading": "Ein paar weitere Essentials, die perfekt zu Ihrem BrushIQ passen – mit nur einem Tipp hinzufügen.",
+    "items": {
+      "tongueCareSet": {
+        "name": "Zungenreinigungsset",
+        "tagline": "Ein frischeres Finish für jede Zahnbürste.",
+        "description": "Ein spezielles Zungenschaber-Set, das Bakterienablagerungen entfernt, die eine Zahnbürste nicht erreicht – für spürbar frischeren Atem nach jeder Anwendung."
+      },
+      "hydroxyapatiteToothpaste": {
+        "name": "Hydroxylapatit-Zahnpasta — Sanfte Minze",
+        "tagline": "Sanfte Minze, tägliche Mundpflege.",
+        "description": "Eine sanfte, fluoridfreie Zahnpasta auf Basis von Hydroxylapatit, die den Zahnschmelz stärkt, Empfindlichkeit lindert und die tägliche Mundpflege mit einer sanften Minznote unterstützt."
+      },
+      "coolPeppermintMouthwash": {
+        "name": "Mundspülung — Kühle Pfefferminze",
+        "tagline": "Kühle Pfefferminze, tägliche Mundpflege.",
+        "description": "Eine tägliche Mundspülung mit erfrischendem Geschmack nach kühler Pfefferminze, die den ganzen Mund noch lange nach dem Spülen sauber anfühlen lässt."
+      },
+      "pureMintMouthSpray": {
+        "name": "Minz-Mundspray — Reine Minze",
+        "tagline": "Reine Minze, für unterwegs.",
+        "description": "Ein kompaktes Mundspray mit reiner Minze für einen sofortigen Frischekick zwischen dem Zähneputzen – klein genug, um es überallhin mitzunehmen."
+      }
+    }
   }
 }

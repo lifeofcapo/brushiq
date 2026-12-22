@@ -173,7 +173,12 @@
     "shipping": "Shipping",
     "free": "Free",
     "total": "Total",
-    "checkout": "Proceed to checkout"
+    "checkout": "Proceed to checkout",
+    "compliments": {
+      "heading": "Complete your routine",
+      "subheading": "Quick to add, no extra steps at checkout.",
+      "add": "Add to cart"
+    }
   },
   "checkout": {
     "heading": "Checkout",
@@ -389,6 +394,35 @@
       "pending": "Processing",
       "paid": "Paid",
       "cancelled": "Cancelled"
+    }
+  },
+  "accessories": {
+    "eyebrow": "BrushIQ Essentials",
+    "addToCart": "Add to cart",
+    "added": "Added ✓",
+    "sectionHeading": "Complete your routine",
+    "sectionSubheading": "A few more essentials that pair well with your BrushIQ — add them in one tap.",
+    "items": {
+      "tongueCareSet": {
+        "name": "Tongue Care Set",
+        "tagline": "A fresher finish to every brush.",
+        "description": "A dedicated tongue scraper set that clears away the bacteria buildup a toothbrush can't reach, for noticeably fresher breath after every use."
+      },
+      "hydroxyapatiteToothpaste": {
+        "name": "Hydroxyapatite Toothpaste — Gentle Mint",
+        "tagline": "Gentle mint, daily oral care.",
+        "description": "A gentle, fluoride-free toothpaste built around hydroxyapatite to help strengthen enamel, ease sensitivity and support daily oral care with a soft mint finish."
+      },
+      "coolPeppermintMouthwash": {
+        "name": "Mouthwash — Cool Peppermint",
+        "tagline": "Cool peppermint, daily oral care.",
+        "description": "A daily mouthwash with a crisp cool peppermint flavor that leaves your whole mouth feeling clean long after you've rinsed."
+      },
+      "pureMintMouthSpray": {
+        "name": "Mint Mouth Spray — Pure Mint",
+        "tagline": "Pure mint, on the go.",
+        "description": "A compact pure mint mouth spray for an instant freshness boost between brushes — small enough to carry everywhere."
+      }
     }
   }
 }

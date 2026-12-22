@@ -51,7 +51,7 @@ export default function Footer() {
               href="mailto:support@brushiq.store"
               className="hover:text-brand-blue"
             >
-              support@brushiq.store
+              contact@brushiq.store
             </a>
           </p>
         </div>

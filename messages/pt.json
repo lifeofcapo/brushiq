@@ -390,5 +390,34 @@
       "paid": "Paga",
       "cancelled": "Cancelada"
     }
+  },
+  "accessories": {
+    "eyebrow": "Essenciais BrushIQ",
+    "addToCart": "Adicionar ao carrinho",
+    "added": "Adicionado ✓",
+    "sectionHeading": "Complete a sua rotina",
+    "sectionSubheading": "Mais alguns essenciais que combinam bem com o seu BrushIQ — adicione-os com um toque.",
+    "items": {
+      "tongueCareSet": {
+        "name": "Conjunto de cuidados com a língua",
+        "tagline": "Um acabamento mais fresco para cada escovação.",
+        "description": "Um conjunto dedicado de raspadores de língua que elimina o acúmulo de bactérias que a escova de dentes não alcança, para um hálito visivelmente mais fresco após cada uso."
+      },
+      "hydroxyapatiteToothpaste": {
+        "name": "Pasta de dentes com hidroxiapatita — Menta suave",
+        "tagline": "Menta suave, cuidados orais diários.",
+        "description": "Uma pasta de dentes suave e sem flúor à base de hidroxiapatita para ajudar a fortalecer o esmalte, aliviar a sensibilidade e apoiar os cuidados orais diários com um toque suave de menta."
+      },
+      "coolPeppermintMouthwash": {
+        "name": "Elixir bucal — Menta-pimenta fresca",
+        "tagline": "Menta-pimenta fresca, cuidados orais diários.",
+        "description": "Um elixir bucal diário com um sabor fresco de menta-pimenta que deixa toda a boca limpa por muito tempo depois de bochechar."
+      },
+      "pureMintMouthSpray": {
+        "name": "Spray bucal de menta — Menta pura",
+        "tagline": "Menta pura, em qualquer lugar.",
+        "description": "Um spray bucal compacto de menta pura para um impulso de frescura instantâneo entre escovações — pequeno o suficiente para levar para todo lado."
+      }
+    }
   }
 }

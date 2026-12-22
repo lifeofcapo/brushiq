@@ -364,5 +364,34 @@
       "paid": "Opłacone",
       "cancelled": "Anulowane"
     }
+  },
+  "accessories": {
+    "eyebrow": "Niezbędnik BrushIQ",
+    "addToCart": "Dodaj do koszyka",
+    "added": "Dodano ✓",
+    "sectionHeading": "Uzupełnij swoją rutynę",
+    "sectionSubheading": "Kilka dodatkowych niezbędników, które świetnie pasują do Twojego BrushIQ — dodaj je jednym kliknięciem.",
+    "items": {
+      "tongueCareSet": {
+        "name": "Zestaw do pielęgnacji języka",
+        "tagline": "Świeższe wykończenie każdego szczotkowania.",
+        "description": "Specjalistyczny zestaw skrobaczek do języka, który usuwa nagromadzenie bakterii niedostępne dla szczoteczki, zapewniając zauważalnie świeższy oddech po każdym użyciu."
+      },
+      "hydroxyapatiteToothpaste": {
+        "name": "Pasta do zębów z hydroksyapatytem — Delikatna mięta",
+        "tagline": "Delikatna mięta, codzienna higiena jamy ustnej.",
+        "description": "Delikatna pasta do zębów bez fluoru oparta na hydroksyapatycie, która pomaga wzmocnić szkliwo, złagodzić wrażliwość i wspiera codzienną higienę jamy ustnej z delikatną nutą mięty."
+      },
+      "coolPeppermintMouthwash": {
+        "name": "Płyn do ust — Chłodna mięta pieprzowa",
+        "tagline": "Chłodna mięta pieprzowa, codzienna higiena jamy ustnej.",
+        "description": "Codzienny płyn do płukania ust o orzeźwiającym smaku chłodnej mięty pieprzowej, który pozostawia uczucie czystości w całej jamie ustnej na długo po wypłukaniu."
+      },
+      "pureMintMouthSpray": {
+        "name": "Spray do ust miętowy — Czysta mięta",
+        "tagline": "Czysta mięta, w podróży.",
+        "description": "Kompaktowy spray do ust o smaku czystej mięty dla natychmiastowego orzeźwienia między szczotkowaniami — wystarczająco mały, by zabrać go wszędzie."
+      }
+    }
   }
 }

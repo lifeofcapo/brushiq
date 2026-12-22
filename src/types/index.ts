@@ -4,9 +4,15 @@ export interface ProductSelection {
   color: ColorOptionId;
 }
 
+export type CartItemKind = "brush" | "accessory";
+
 export interface CartItem {
   id: string;
-  selection: ProductSelection;
+  kind: CartItemKind;
+  /** Present when kind === "brush". */
+  selection?: ProductSelection;
+  /** Present when kind === "accessory" — see AccessoryId in lib/accessories.ts. */
+  accessoryId?: string;
   quantity: number;
   unitPriceCents: number;
 }
@@ -19,6 +25,16 @@ export interface Order {
   email: string | null;
   phone: string | null;
   shipping: {
+    name?: string | null;
+    line1?: string | null;
+    line2?: string | null;
+    city?: string | null;
+    state?: string | null;
+    postal_code?: string | null;
+    country?: string | null;
+  } | null;
+
+  billing: {
     name?: string | null;
     line1?: string | null;
     line2?: string | null;
