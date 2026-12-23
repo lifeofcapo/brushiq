@@ -70,6 +70,10 @@
         "label": "Poids",
         "value": "Environ 95 g (manche seul)"
       }
+    },
+    "launchOffer": {
+      "badge": "Offre de lancement",
+      "youSave": "Vous économisez {amount}"
     }
   },
   "reviews": {
@@ -159,7 +163,9 @@
     "termsOfUse": "Conditions d'utilisation",
     "cart": "Panier",
     "contactHeading": "Contact",
-    "rightsReserved": "Tous droits réservés."
+    "rightsReserved": "Tous droits réservés.",
+    "about": "À propos",
+    "followHeading": "Suivez-nous"
   },
   "cart": {
     "heading": "Votre panier",
@@ -173,7 +179,23 @@
     "shipping": "Livraison",
     "free": "Gratuite",
     "total": "Total",
-    "checkout": "Passer au paiement"
+    "checkout": "Passer au paiement",
+    "compliments": {
+      "heading": "Complétez votre routine",
+      "subheading": "Ajout rapide, sans étape supplémentaire au paiement.",
+      "add": "Ajouter au panier"
+    },
+    "decreaseQuantity": "Diminuer la quantité",
+    "increaseQuantity": "Augmenter la quantité",
+    "payNow": "Payer maintenant",
+    "redirecting": "Redirection vers le paiement sécurisé…",
+    "errorGeneric": "Une erreur est survenue lors de l'ouverture du paiement. Veuillez réessayer.",
+    "shippingDetails": {
+      "heading": "Informations de livraison",
+      "collectedNotice": "Votre adresse de livraison, votre téléphone et votre e-mail sont recueillis en toute sécurité à l'étape suivante, par Stripe.",
+      "orderNoteNotice": "Vous pourrez ajouter une note facultative pour votre commande (instructions de livraison, message cadeau, etc.) sur la page de paiement sécurisé suivante.",
+      "signedInAs": "Nous utiliserons l'adresse e-mail de votre compte :"
+    }
   },
   "checkout": {
     "heading": "Paiement",
@@ -202,7 +224,8 @@
       "invalidPhone": "Veuillez saisir un numéro de téléphone valide."
     },
     "stripeCollectsNotice": "Votre adresse de livraison, votre téléphone et votre e-mail sont recueillis en toute sécurité à l'étape suivante, par Stripe.",
-    "signedInAs": "Connecté en tant que"
+    "signedInAs": "Connecté en tant que",
+    "orderNoteMovedNotice": "Vous pourrez ajouter une note facultative pour votre commande (instructions de livraison, message cadeau, etc.) sur la page de paiement sécurisé suivante."
   },
   "checkoutSuccess": {
     "heading": "Merci pour votre commande !",
@@ -220,31 +243,31 @@
   "privacy": {
     "title": "Politique de confidentialité",
     "lastUpdated": "Dernière mise à jour : décembre 2026",
-    "intro": "Cette politique de confidentialité explique comment BrushIQ (« nous ») collecte, utilise et protège vos données personnelles lorsque vous visitez brushiq.store ou passez une commande.",
+    "intro": "Cette politique de confidentialité explique comment BrushIQ (« nous ») collecte, utilise et protège vos données personnelles lorsque vous visitez brushiq.store, créez un compte ou passez une commande.",
     "sections": {
       "s1": {
         "heading": "Informations que nous collectons",
-        "body": "Nous collectons les informations que vous fournissez lors d'une commande, telles que votre nom, votre adresse e-mail, votre numéro de téléphone et votre adresse de livraison, ainsi que des données techniques comme le type de navigateur et l'adresse IP."
+        "body": "Si vous créez un compte, nous collectons l'adresse e-mail et le mot de passe que vous fournissez. Lorsque vous passez une commande, votre nom, votre adresse de livraison, votre numéro de téléphone et votre adresse e-mail sont recueillis en toute sécurité par Stripe lors du paiement et partagés avec nous afin d'honorer votre commande. Nous collectons également des données techniques comme le type de navigateur et l'adresse IP."
       },
       "s2": {
         "heading": "Cookies et stockage local",
-        "body": "Nous utilisons des cookies et le stockage local du navigateur pour mémoriser le contenu de votre panier et votre préférence linguistique. Aucun compte ni connexion n'est nécessaire pour utiliser notre boutique."
+        "body": "Nous utilisons des cookies et le stockage local du navigateur pour mémoriser le contenu de votre panier, votre préférence linguistique et vous maintenir connecté si vous avez un compte. La création d'un compte est facultative — vous pouvez également commander en tant qu'invité."
       },
       "s3": {
-        "heading": "Traitement des paiements",
-        "body": "Tous les paiements sont traités de manière sécurisée par Stripe, Inc. Nous ne stockons jamais les données complètes de votre carte sur nos serveurs ; Stripe gère ces informations conformément à sa propre politique de confidentialité."
+        "heading": "Traitement des paiements et des commandes",
+        "body": "Votre nom, votre adresse de livraison, votre numéro de téléphone et vos données de paiement sont recueillis et traités directement par Stripe, Inc. sur sa propre page de paiement sécurisée — nous ne voyons ni ne stockons jamais les données complètes de votre carte. Stripe nous partage les informations de livraison et de contact de la commande afin que nous puissions l'honorer et la suivre ; ces informations sont gérées conformément à la politique de confidentialité de Stripe."
       },
       "s4": {
         "heading": "Utilisation de vos informations",
-        "body": "Nous utilisons vos informations pour traiter et expédier votre commande, répondre aux demandes du service client et améliorer notre site et nos produits."
+        "body": "Nous utilisons vos informations pour traiter et expédier votre commande, vous permettre de vous connecter et de consulter votre historique de commandes, répondre aux demandes du service client et améliorer notre site et nos produits."
       },
       "s5": {
         "heading": "Partage de vos informations",
-        "body": "Nous ne partageons vos informations qu'avec des prestataires qui nous aident à exploiter la boutique, tels que les processeurs de paiement et les transporteurs, strictement pour honorer votre commande."
+        "body": "Nous ne partageons vos informations qu'avec des prestataires qui nous aident à exploiter la boutique, tels que Stripe pour le traitement des paiements et les transporteurs, strictement pour honorer votre commande."
       },
       "s6": {
         "heading": "Vos droits",
-        "body": "Selon votre lieu de résidence, vous pouvez disposer d'un droit d'accès, de rectification ou de suppression de vos données personnelles. Contactez-nous à support@brushiq.store pour exercer ces droits."
+        "body": "Selon votre lieu de résidence, vous pouvez disposer d'un droit d'accès, de rectification ou de suppression de vos données personnelles, y compris de votre compte. Contactez-nous à support@brushiq.store pour exercer ces droits."
       },
       "s7": {
         "heading": "Nous contacter",
@@ -293,7 +316,7 @@
   },
   "products": {
     "seoTitle": "Découvrez BrushIQ — Toutes les éditions",
-    "seoDescription": "Découvrez toutes les éditions BrushIQ : Rose Signature, Blanc Perle, Vert Canard et Bleu Ciel. Livraison gratuite dans le monde entier sur chaque commande.",
+    "seoDescription": "Découvrez toutes les éditions BrushIQ : Rose Fleur, Blanc Nacré, Bleu Canard Foncé et Bleu Ciel. Livraison gratuite dans le monde entier sur chaque commande.",
     "heading": "Découvrez BrushIQ",
     "subheading": "Choisissez l'édition qui correspond à votre routine — chaque brosse est entièrement personnalisable à l'étape suivante.",
     "viewDetails": "Voir les détails",
@@ -301,19 +324,19 @@
     "backToProducts": "Retour à tous les produits",
     "items": {
       "signature-pink": {
-        "name": "BrushIQ Rose Signature",
+        "name": "BrushIQ Rose Fleur",
         "tagline": "Notre couleur la plus vendue, avec le mode Standard inclus.",
-        "description": "Le BrushIQ Rose Signature est l'édition par laquelle la plupart de nos clients commencent : un manche rose éclatant, des poils souples par défaut, et toutes les options restent entièrement personnalisables avant le paiement."
+        "description": "Le BrushIQ Rose Fleur est l'édition par laquelle la plupart de nos clients commencent : un manche rose doux, des poils souples par défaut, et toutes les options restent entièrement personnalisables avant le paiement."
       },
       "pearl-white": {
-        "name": "BrushIQ Blanc Perle",
+        "name": "BrushIQ Blanc Nacré",
         "tagline": "Un look épuré et minimaliste qui s'intègre à toutes les salles de bain.",
-        "description": "Le BrushIQ Blanc Perle apporte une allure douce et minimaliste à votre salle de bain sans compromettre la performance sonique commune à tous les BrushIQ."
+        "description": "Le BrushIQ Blanc Nacré apporte une allure douce et minimaliste à votre salle de bain sans compromettre la performance sonique commune à tous les BrushIQ."
       },
       "deep-teal": {
-        "name": "BrushIQ Vert Canard",
-        "tagline": "Une finition vert canard plus intense pour un look plus affirmé.",
-        "description": "Le BrushIQ Vert Canard associe une finition riche et profonde au même moteur sonique de précision présent dans toute la gamme BrushIQ."
+        "name": "BrushIQ Bleu Canard Foncé",
+        "tagline": "Une finition bleu canard plus intense pour un look plus affirmé.",
+        "description": "Le BrushIQ Bleu Canard Foncé associe une finition riche et profonde au même moteur sonique de précision présent dans toute la gamme BrushIQ."
       },
       "sky-blue": {
         "name": "BrushIQ Bleu Ciel",
@@ -337,7 +360,7 @@
   "lifestyle": {
     "eyebrow": "Rituel quotidien",
     "heading": "Un sourire plus éclatant, chaque jour",
-    "body": "La tête sonique à 360° de BrushIQ nettoie toutes les surfaces en même temps, élimine la plaque dentaire et soutient une routine de blanchiment quotidienne — pour que l'haleine fraîche et des gencives plus saines fassent partie de votre matinée, sans effort supplémentaire.",
+    "body": "La tête sonique à 360° de BrushIQ nettoie toutes les surfaces en même temps, élimine la plaque dentaire et soutient une routine de blanchiment quotidienne — pour que l'haleine fraîche et des gencives plus saines fassent partie de votre matin habituel, sans effort supplémentaire.",
     "photoAlt": "Femme souriante tenant la brosse à dents électrique BrushIQ sur un fond blanc uni.",
     "photoPlaceholder": "Photo à venir",
     "stat1": "Sensation de propreté dès la première utilisation",
@@ -419,5 +442,39 @@
         "description": "Un spray buccal compact à la menthe pure pour une fraîcheur instantanée entre deux brossages — assez petit pour être emporté partout."
       }
     }
+  },
+  "about": {
+    "seoTitle": "À propos de BrushIQ — Des soins bucco-dentaires plus intelligents",
+    "seoDescription": "BrushIQ conçoit des produits de soins bucco-dentaires simples et fondés sur la science — de notre brosse à dents à l'hydroxyapatite au dentifrice, bain de bouche et spray buccal — pensés pour une routine quotidienne facile.",
+    "eyebrow": "À propos",
+    "heading": "Des soins bucco-dentaires, en toute simplicité",
+    "intro": "BrushIQ est né d'une frustration simple : les routines de soins bucco-dentaires étaient devenues inutilement compliquées, tandis que l'essentiel — une bonne brosse, un bon dentifrice, une haleine fraîche — passait au second plan. Nous concevons des produits simples qui rendent la routine quotidienne plus facile, pas plus difficile.",
+    "story": {
+      "heading": "Notre histoire",
+      "body": "Nous voulions concevoir une brosse à dents qui n'avait besoin ni d'application, ni d'abonnement, ni de mode d'emploi — juste une prise confortable, les bons poils et des couleurs que les gens aiment vraiment. Cette même idée traverse aujourd'hui tout ce que nous fabriquons, du dentifrice au spray buccal dans votre sac."
+    },
+    "mission": {
+      "heading": "Notre mission",
+      "body": "Rendre des soins bucco-dentaires efficaces et doux accessibles à tous — sans gadgets, sans complexité inutile et sans une routine qui prend plus de temps qu'elle ne le devrait."
+    },
+    "values": {
+      "heading": "Ce qui nous tient à cœur",
+      "items": {
+        "science": {
+          "heading": "Fondé sur la science",
+          "body": "De l'hydroxyapatite de notre dentifrice à la conception des poils de notre brosse à dents, chaque choix de produit repose sur le fonctionnement réel des soins bucco-dentaires."
+        },
+        "simplicity": {
+          "heading": "Gardé simple",
+          "body": "Une routine que vous suivrez vraiment vaut mieux qu'une routine compliquée que vous abandonnerez au bout d'une semaine. Nous concevons pour cela."
+        },
+        "sustainability": {
+          "heading": "Conçu pour durer",
+          "body": "Des matériaux durables et une conception réfléchie, pour que nos produits résistent à l'usage quotidien au lieu de devoir être remplacés en permanence."
+        }
+      }
+    },
+    "shopCta": "Découvrez BrushIQ",
+    "contactCta": "Nous contacter"
   }
 }

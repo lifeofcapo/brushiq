@@ -70,6 +70,10 @@
         "label": "Peso",
         "value": "Aprox. 95 g (apenas o cabo)"
       }
+    },
+    "launchOffer": {
+      "badge": "Oferta de lançamento",
+      "youSave": "Poupa {amount}"
     }
   },
   "reviews": {
@@ -159,7 +163,9 @@
     "termsOfUse": "Termos de Utilização",
     "cart": "Carrinho",
     "contactHeading": "Contacto",
-    "rightsReserved": "Todos os direitos reservados."
+    "rightsReserved": "Todos os direitos reservados.",
+    "about": "Sobre nós",
+    "followHeading": "Siga-nos"
   },
   "cart": {
     "heading": "O seu carrinho",
@@ -173,7 +179,23 @@
     "shipping": "Envio",
     "free": "Grátis",
     "total": "Total",
-    "checkout": "Avançar para o pagamento"
+    "checkout": "Avançar para o pagamento",
+    "compliments": {
+      "heading": "Complete a sua rotina",
+      "subheading": "Adição rápida, sem passos extra no checkout.",
+      "add": "Adicionar ao carrinho"
+    },
+    "decreaseQuantity": "Diminuir quantidade",
+    "increaseQuantity": "Aumentar quantidade",
+    "payNow": "Pagar agora",
+    "redirecting": "A redirecionar para o pagamento seguro…",
+    "errorGeneric": "Algo correu mal ao iniciar o pagamento. Por favor, tente novamente.",
+    "shippingDetails": {
+      "heading": "Dados de envio",
+      "collectedNotice": "O seu endereço de entrega, telefone e email são recolhidos de forma segura no passo seguinte, pela Stripe.",
+      "orderNoteNotice": "Poderá adicionar uma nota opcional à sua encomenda (instruções de entrega, mensagem de presente, etc.) na página de pagamento seguro seguinte.",
+      "signedInAs": "Utilizaremos o email da sua conta:"
+    }
   },
   "checkout": {
     "heading": "Checkout",
@@ -202,7 +224,8 @@
       "invalidPhone": "Introduza um número de telefone válido."
     },
     "stripeCollectsNotice": "O seu endereço de entrega, telefone e email são recolhidos de forma segura no passo seguinte, pela Stripe.",
-    "signedInAs": "Sessão iniciada como"
+    "signedInAs": "Sessão iniciada como",
+    "orderNoteMovedNotice": "Poderá adicionar uma nota opcional à sua encomenda (instruções de entrega, mensagem de presente, etc.) na página de pagamento seguro seguinte."
   },
   "checkoutSuccess": {
     "heading": "Obrigado pela sua encomenda!",
@@ -220,31 +243,31 @@
   "privacy": {
     "title": "Política de Privacidade",
     "lastUpdated": "Última atualização: dezembro de 2026",
-    "intro": "Esta Política de Privacidade explica como a BrushIQ (\"nós\") recolhe, utiliza e protege os seus dados pessoais quando visita brushiq.store ou faz uma encomenda.",
+    "intro": "Esta Política de Privacidade explica como a BrushIQ (\"nós\") recolhe, utiliza e protege os seus dados pessoais quando visita brushiq.store, cria uma conta ou faz uma encomenda.",
     "sections": {
       "s1": {
         "heading": "Informação que recolhemos",
-        "body": "Recolhemos a informação que fornece ao fazer uma encomenda, como nome, email, número de telefone e morada de envio, bem como dados técnicos como o tipo de navegador e o endereço IP."
+        "body": "Se criar uma conta, recolhemos o endereço de email e a palavra-passe que fornecer. Ao fazer uma encomenda, o seu nome, morada de envio, número de telefone e endereço de email são recolhidos de forma segura pela Stripe durante o checkout e partilhados connosco para cumprir a sua encomenda. Recolhemos também dados técnicos como o tipo de navegador e o endereço IP."
       },
       "s2": {
         "heading": "Cookies e armazenamento local",
-        "body": "Utilizamos cookies e o armazenamento local do navegador para guardar o conteúdo do seu carrinho e a sua preferência de idioma. Não é necessária conta nem início de sessão para usar a nossa loja."
+        "body": "Utilizamos cookies e o armazenamento local do navegador para guardar o conteúdo do seu carrinho, a sua preferência de idioma e mantê-lo com sessão iniciada se tiver uma conta. Criar uma conta é opcional — também pode finalizar a compra como convidado."
       },
       "s3": {
-        "heading": "Processamento de pagamentos",
-        "body": "Todos os pagamentos são processados de forma segura pela Stripe, Inc. Nunca armazenamos os dados completos do seu cartão nos nossos servidores; a Stripe trata esta informação de acordo com a sua própria política de privacidade."
+        "heading": "Processamento de pagamentos e encomendas",
+        "body": "O seu nome, morada de envio, número de telefone e dados de pagamento são recolhidos e processados diretamente pela Stripe, Inc. na sua própria página de pagamento segura — nunca vemos nem armazenamos os dados completos do seu cartão. A Stripe partilha connosco os dados de envio e de contacto da encomenda para que possamos cumpri-la e acompanhá-la; estas informações são tratadas de acordo com a política de privacidade da própria Stripe."
       },
       "s4": {
         "heading": "Como utilizamos a sua informação",
-        "body": "Utilizamos a sua informação para processar e enviar a sua encomenda, responder a pedidos de apoio ao cliente e melhorar o nosso site e produtos."
+        "body": "Utilizamos a sua informação para processar e enviar a sua encomenda, permitir-lhe iniciar sessão e ver o histórico de encomendas, responder a pedidos de apoio ao cliente e melhorar o nosso site e produtos."
       },
       "s5": {
         "heading": "Partilha da sua informação",
-        "body": "Apenas partilhamos a sua informação com prestadores de serviços que nos ajudam a gerir a loja, como processadores de pagamento e transportadoras, estritamente para cumprir a sua encomenda."
+        "body": "Apenas partilhamos a sua informação com prestadores de serviços que nos ajudam a gerir a loja, como a Stripe para processamento de pagamentos e transportadoras, estritamente para cumprir a sua encomenda."
       },
       "s6": {
         "heading": "Os seus direitos",
-        "body": "Dependendo da sua localização, poderá ter o direito de aceder, corrigir ou eliminar os seus dados pessoais. Contacte-nos em support@brushiq.store para exercer estes direitos."
+        "body": "Dependendo da sua localização, poderá ter o direito de aceder, corrigir ou eliminar os seus dados pessoais, incluindo a sua conta. Contacte-nos em support@brushiq.store para exercer estes direitos."
       },
       "s7": {
         "heading": "Contacte-nos",
@@ -293,7 +316,7 @@
   },
   "products": {
     "seoTitle": "Compre BrushIQ — Todas as edições",
-    "seoDescription": "Conheça todas as edições BrushIQ: Rosa Signature, Branco Pérola, Verde Petróleo e Azul Celeste. Envio gratuito para todo o mundo em cada pedido.",
+    "seoDescription": "Conheça todas as edições BrushIQ: Rosa Flor, Branco Pérola, Verde Azulado Escuro e Azul Céu. Envio gratuito para todo o mundo em cada pedido.",
     "heading": "Compre BrushIQ",
     "subheading": "Escolha a edição que melhor se adapta à sua rotina — cada escova é totalmente personalizável na próxima etapa.",
     "viewDetails": "Ver detalhes",
@@ -301,24 +324,24 @@
     "backToProducts": "Voltar a todos os produtos",
     "items": {
       "signature-pink": {
-        "name": "BrushIQ Rosa Signature",
-        "tagline": "Nossa cor mais vendida, com o modo Standard incluído.",
-        "description": "A BrushIQ Rosa Signature é a edição pela qual a maioria dos clientes começa: um cabo rosa marcante, cerdas macias por padrão, e todas as opções continuam totalmente personalizáveis antes do checkout."
+        "name": "BrushIQ Rosa Flor",
+        "tagline": "Nossa cor mais vendida, com o modo Padrão incluído.",
+        "description": "A BrushIQ Rosa Flor é a edição pela qual a maioria dos clientes começa: um cabo rosa suave, cerdas macias por padrão, e todas as opções continuam totalmente personalizáveis antes do checkout."
       },
       "pearl-white": {
         "name": "BrushIQ Branco Pérola",
-        "tagline": "Um visual limpo e minimalista que combina com qualquer banheiro.",
-        "description": "A BrushIQ Branco Pérola traz um visual suave e minimalista para o seu banheiro, sem abrir mão do desempenho sônico presente em toda a BrushIQ."
+        "tagline": "Um visual limpo e minimalista que combina com qualquer casa de banho.",
+        "description": "A BrushIQ Branco Pérola traz um visual suave e minimalista para a sua casa de banho, sem abrir mão do desempenho sónico presente em toda a BrushIQ."
       },
       "deep-teal": {
-        "name": "BrushIQ Verde Petróleo",
-        "tagline": "Um acabamento verde petróleo mais intenso para um visual mais ousado.",
-        "description": "A BrushIQ Verde Petróleo combina um acabamento profundo e intenso com o mesmo motor sônico de precisão presente em toda a linha BrushIQ."
+        "name": "BrushIQ Verde Azulado Escuro",
+        "tagline": "Um acabamento verde azulado mais intenso para um visual mais ousado.",
+        "description": "A BrushIQ Verde Azulado Escuro combina um acabamento profundo e intenso com o mesmo motor sónico de precisão presente em toda a linha BrushIQ."
       },
       "sky-blue": {
-        "name": "BrushIQ Azul Celeste",
+        "name": "BrushIQ Azul Céu",
         "tagline": "Uma edição mais clara e luminosa para um visual mais suave.",
-        "description": "A BrushIQ Azul Celeste traz um tom mais claro para a linha, com o mesmo motor sônico de precisão presente em toda a linha BrushIQ."
+        "description": "A BrushIQ Azul Céu traz um tom mais claro para a linha, com o mesmo motor sónico de precisão presente em toda a linha BrushIQ."
       }
     },
     "shopNow": "Comprar agora",
@@ -419,5 +442,39 @@
         "description": "Um spray bucal compacto de menta pura para um impulso de frescura instantâneo entre escovações — pequeno o suficiente para levar para todo lado."
       }
     }
+  },
+  "about": {
+    "seoTitle": "Sobre a BrushIQ — Cuidados orais mais inteligentes",
+    "seoDescription": "A BrushIQ cria produtos simples e baseados na ciência para cuidados orais — da nossa escova de dentes com hidroxiapatita à pasta de dentes, elixir bucal e spray bucal — pensados para uma rotina diária fácil.",
+    "eyebrow": "Sobre nós",
+    "heading": "Cuidados orais, de forma simples",
+    "intro": "A BrushIQ nasceu de uma frustração simples: as rotinas de cuidados orais tornaram-se desnecessariamente complicadas, enquanto o essencial — uma boa escova, uma boa pasta, hálito fresco — ficava para trás. Criamos produtos simples que tornam a rotina diária mais fácil, não mais difícil.",
+    "story": {
+      "heading": "A nossa história",
+      "body": "Propusemo-nos desenhar uma escova de dentes que não precisasse de aplicação, subscrição ou manual — apenas de um cabo confortável, das cerdas certas e de cores que as pessoas realmente gostam. Essa mesma ideia percorre hoje tudo o que fazemos, desde a pasta de dentes ao spray bucal na sua bolsa."
+    },
+    "mission": {
+      "heading": "A nossa missão",
+      "body": "Tornar os cuidados orais eficazes e suaves acessíveis a todos — sem truques, sem complexidade desnecessária e sem uma rotina que demore mais do que devia."
+    },
+    "values": {
+      "heading": "O que nos importa",
+      "items": {
+        "science": {
+          "heading": "Baseado na ciência",
+          "body": "Da hidroxiapatita na nossa pasta de dentes ao design das cerdas da nossa escova, cada escolha de produto baseia-se em como os cuidados orais realmente funcionam."
+        },
+        "simplicity": {
+          "heading": "Mantido simples",
+          "body": "Uma rotina que realmente vai seguir é melhor do que uma complicada que vai abandonar ao fim de uma semana. Desenhamos para isso."
+        },
+        "sustainability": {
+          "heading": "Feito para durar",
+          "body": "Materiais duráveis e um design cuidado, para que os nossos produtos resistam ao uso diário em vez de precisarem de substituição constante."
+        }
+      }
+    },
+    "shopCta": "Compre BrushIQ",
+    "contactCta": "Contacte-nos"
   }
 }

@@ -70,6 +70,10 @@
         "label": "Waga",
         "value": "Ok. 95 g (sam uchwyt)"
       }
+    },
+    "launchOffer": {
+      "badge": "Oferta premierowa",
+      "youSave": "Oszczędzasz {amount}"
     }
   },
   "reviews": {
@@ -126,6 +130,32 @@
       }
     }
   },
+  "faq": {
+    "heading": "Najczęściej zadawane pytania",
+    "subheading": "Wszystko, co musisz wiedzieć przed złożeniem zamówienia.",
+    "items": {
+      "q1": {
+        "question": "Jak długo wytrzymuje bateria?",
+        "answer": "Jedno pełne ładowanie wystarcza na do 30 dni szczotkowania dwa razy dziennie, w zależności od wybranego trybu."
+      },
+      "q2": {
+        "question": "Czy szczoteczka jest wodoodporna?",
+        "answer": "Tak, BrushIQ jest w pełni wodoodporna (IPX7) i bezpieczna w użyciu pod prysznicem."
+      },
+      "q3": {
+        "question": "Co zawiera tryb Pro?",
+        "answer": "Opcja Pro dodaje etui podróżne z wbudowaną dezynfekcją UV, które czyści głowicę między użyciami."
+      },
+      "q4": {
+        "question": "Ile trwa wysyłka?",
+        "answer": "Zamówienia są wysyłane w ciągu 1–2 dni roboczych i zwykle docierają w ciągu 5–9 dni roboczych, w zależności od lokalizacji."
+      },
+      "q5": {
+        "question": "Jaka jest polityka zwrotów?",
+        "answer": "Możesz zwrócić BrushIQ w ciągu 30 dni od dostawy, aby otrzymać pełny zwrot pieniędzy, jeśli nie jesteś zadowolony."
+      }
+    }
+  },
   "footer": {
     "tagline": "Inteligentne szczoteczki elektryczne, zaprojektowane dla Ciebie.",
     "companyHeading": "Firma",
@@ -133,7 +163,9 @@
     "termsOfUse": "Warunki korzystania",
     "cart": "Koszyk",
     "contactHeading": "Kontakt",
-    "rightsReserved": "Wszelkie prawa zastrzeżone."
+    "rightsReserved": "Wszelkie prawa zastrzeżone.",
+    "about": "O nas",
+    "followHeading": "Obserwuj nas"
   },
   "cart": {
     "heading": "Twój koszyk",
@@ -147,7 +179,23 @@
     "shipping": "Wysyłka",
     "free": "Bezpłatna",
     "total": "Razem",
-    "checkout": "Przejdź do płatności"
+    "checkout": "Przejdź do płatności",
+    "compliments": {
+      "heading": "Uzupełnij swoją rutynę",
+      "subheading": "Szybkie dodanie, bez dodatkowych kroków przy płatności.",
+      "add": "Dodaj do koszyka"
+    },
+    "decreaseQuantity": "Zmniejsz ilość",
+    "increaseQuantity": "Zwiększ ilość",
+    "payNow": "Zapłać teraz",
+    "redirecting": "Przekierowanie do bezpiecznej płatności…",
+    "errorGeneric": "Coś poszło nie tak podczas rozpoczynania płatności. Spróbuj ponownie.",
+    "shippingDetails": {
+      "heading": "Dane do wysyłki",
+      "collectedNotice": "Twój adres dostawy, numer telefonu i email zostaną bezpiecznie zebrane w kolejnym kroku przez Stripe.",
+      "orderNoteNotice": "W kolejnym, bezpiecznym kroku płatności będziesz mógł dodać opcjonalną notatkę do zamówienia (instrukcje dostawy, wiadomość na prezent itp.).",
+      "signedInAs": "Użyjemy adresu e-mail z Twojego konta:"
+    }
   },
   "checkout": {
     "heading": "Płatność",
@@ -176,7 +224,8 @@
       "invalidPhone": "Podaj prawidłowy numer telefonu."
     },
     "stripeCollectsNotice": "Twój adres dostawy, numer telefonu i email zostaną bezpiecznie zebrane w kolejnym kroku przez Stripe.",
-    "signedInAs": "Zalogowano jako"
+    "signedInAs": "Zalogowano jako",
+    "orderNoteMovedNotice": "W kolejnym, bezpiecznym kroku płatności będziesz mógł dodać opcjonalną notatkę do zamówienia (instrukcje dostawy, wiadomość na prezent itp.)."
   },
   "checkoutSuccess": {
     "heading": "Dziękujemy za zamówienie!",
@@ -194,31 +243,31 @@
   "privacy": {
     "title": "Polityka prywatności",
     "lastUpdated": "Ostatnia aktualizacja: grudzień 2026",
-    "intro": "Niniejsza Polityka prywatności wyjaśnia, w jaki sposób BrushIQ („my”) gromadzi, wykorzystuje i chroni Twoje dane osobowe podczas odwiedzania brushiq.store lub składania zamówienia.",
+    "intro": "Niniejsza Polityka prywatności wyjaśnia, w jaki sposób BrushIQ („my”) gromadzi, wykorzystuje i chroni Twoje dane osobowe podczas odwiedzania brushiq.store, tworzenia konta lub składania zamówienia.",
     "sections": {
       "s1": {
         "heading": "Informacje, które gromadzimy",
-        "body": "Gromadzimy informacje podane przez Ciebie podczas składania zamówienia, takie jak imię i nazwisko, adres e-mail, numer telefonu i adres dostawy, a także dane techniczne, takie jak typ przeglądarki i adres IP."
+        "body": "Jeśli utworzysz konto, gromadzimy podany przez Ciebie adres e-mail i hasło. Gdy składasz zamówienie, Twoje imię i nazwisko, adres dostawy, numer telefonu i adres e-mail są bezpiecznie zbierane przez Stripe podczas płatności i udostępniane nam w celu realizacji zamówienia. Gromadzimy również dane techniczne, takie jak typ przeglądarki i adres IP."
       },
       "s2": {
         "heading": "Pliki cookie i pamięć lokalna",
-        "body": "Używamy plików cookie oraz lokalnej pamięci przeglądarki, aby zapamiętać zawartość koszyka i preferowany język. Korzystanie z naszego sklepu nie wymaga zakładania konta ani logowania."
+        "body": "Używamy plików cookie oraz lokalnej pamięci przeglądarki, aby zapamiętać zawartość koszyka, preferowany język oraz utrzymać Cię zalogowanego, jeśli masz konto. Utworzenie konta jest opcjonalne — możesz też złożyć zamówienie jako gość."
       },
       "s3": {
-        "heading": "Przetwarzanie płatności",
-        "body": "Wszystkie płatności są przetwarzane bezpiecznie przez Stripe, Inc. Nigdy nie przechowujemy pełnych danych Twojej karty na naszych serwerach; Stripe przetwarza te informacje zgodnie z własną polityką prywatności."
+        "heading": "Przetwarzanie płatności i zamówień",
+        "body": "Twoje imię i nazwisko, adres dostawy, numer telefonu i dane płatnicze są zbierane i przetwarzane bezpośrednio przez Stripe, Inc. na jego własnej, bezpiecznej stronie płatności — nigdy nie widzimy ani nie przechowujemy pełnych danych Twojej karty. Stripe udostępnia nam dane dostawy i kontaktowe zamówienia, abyśmy mogli je zrealizować i śledzić; informacje te są przetwarzane zgodnie z polityką prywatności Stripe."
       },
       "s4": {
         "heading": "Jak wykorzystujemy Twoje dane",
-        "body": "Wykorzystujemy Twoje dane do realizacji i wysyłki zamówienia, odpowiadania na zapytania obsługi klienta oraz ulepszania naszej strony i produktów."
+        "body": "Wykorzystujemy Twoje dane do realizacji i wysyłki zamówienia, umożliwienia Ci zalogowania się i przeglądania historii zamówień, odpowiadania na zapytania obsługi klienta oraz ulepszania naszej strony i produktów."
       },
       "s5": {
         "heading": "Udostępnianie Twoich danych",
-        "body": "Udostępniamy Twoje dane wyłącznie dostawcom usług pomagającym nam prowadzić sklep, takim jak operatorzy płatności i firmy kurierskie, wyłącznie w celu realizacji zamówienia."
+        "body": "Udostępniamy Twoje dane wyłącznie dostawcom usług pomagającym nam prowadzić sklep, takim jak Stripe do przetwarzania płatności i firmy kurierskie, wyłącznie w celu realizacji zamówienia."
       },
       "s6": {
         "heading": "Twoje prawa",
-        "body": "W zależności od miejsca zamieszkania możesz mieć prawo dostępu, poprawiania lub usunięcia swoich danych osobowych. Skontaktuj się z nami pod adresem support@brushiq.store, aby skorzystać z tych praw."
+        "body": "W zależności od miejsca zamieszkania możesz mieć prawo dostępu, poprawiania lub usunięcia swoich danych osobowych, w tym konta. Skontaktuj się z nami pod adresem support@brushiq.store, aby skorzystać z tych praw."
       },
       "s7": {
         "heading": "Kontakt",
@@ -267,7 +316,7 @@
   },
   "products": {
     "seoTitle": "Kup BrushIQ — Wszystkie edycje",
-    "seoDescription": "Poznaj każdą edycję BrushIQ: Sygnaturowy Róż, Perłowa Biel, Ciemna Zieleń i Błękit Nieba. Darmowa wysyłka na całym świecie przy każdym zamówieniu.",
+    "seoDescription": "Poznaj każdą edycję BrushIQ: Kwiatowy Róż, Perłowa Biel, Ciemny Morski i Błękit Nieba. Darmowa wysyłka na całym świecie przy każdym zamówieniu.",
     "heading": "Kup BrushIQ",
     "subheading": "Wybierz edycję, która pasuje do Twojej rutyny — każda szczoteczka jest w pełni konfigurowalna w kolejnym kroku.",
     "viewDetails": "Zobacz szczegóły",
@@ -275,19 +324,19 @@
     "backToProducts": "Powrót do wszystkich produktów",
     "items": {
       "signature-pink": {
-        "name": "BrushIQ Sygnaturowy Róż",
+        "name": "BrushIQ Kwiatowy Róż",
         "tagline": "Nasz najchętniej wybierany kolor, z trybem Standard w zestawie.",
-        "description": "BrushIQ Sygnaturowy Róż to edycja, od której zaczyna większość klientów: efektowna różowa rączka, miękkie włosie domyślnie i wszystkie opcje w pełni konfigurowalne przed finalizacją zamówienia."
+        "description": "BrushIQ Kwiatowy Róż to edycja, od której zaczyna większość klientów: delikatna różowa rączka, miękkie włosie domyślnie i wszystkie opcje w pełni konfigurowalne przed finalizacją zamówienia."
       },
       "pearl-white": {
         "name": "BrushIQ Perłowa Biel",
         "tagline": "Czysty, minimalistyczny wygląd pasujący do każdej łazienki.",
-        "description": "BrushIQ Perłowa Biel wnosi delikatny, minimalistyczny wygląd do Twojej łazienki, nie rezygnując z soniczne wydajności wspólnej dla wszystkich BrushIQ."
+        "description": "BrushIQ Perłowa Biel wnosi delikatny, minimalistyczny wygląd do Twojej łazienki, nie rezygnując z sonicznej wydajności wspólnej dla wszystkich BrushIQ."
       },
       "deep-teal": {
-        "name": "BrushIQ Ciemna Zieleń",
-        "tagline": "Bardziej intensywne, głębokie wykończenie w kolorze morskiej zieleni dla odważniejszego wyglądu.",
-        "description": "BrushIQ Ciemna Zieleń łączy głębokie, intensywne wykończenie z tym samym precyzyjnym silnikiem sonicznym obecnym w całej linii BrushIQ."
+        "name": "BrushIQ Ciemny Morski",
+        "tagline": "Bardziej intensywne, głębokie wykończenie w kolorze ciemnego morskiego dla odważniejszego wyglądu.",
+        "description": "BrushIQ Ciemny Morski łączy głębokie, intensywne wykończenie z tym samym precyzyjnym silnikiem sonicznym obecnym w całej linii BrushIQ."
       },
       "sky-blue": {
         "name": "BrushIQ Błękit Nieba",
@@ -311,7 +360,7 @@
   "lifestyle": {
     "eyebrow": "Codzienny rytuał",
     "heading": "Bielszy uśmiech każdego dnia",
-    "body": "Soniczna głowica 360° BrushIQ czyści wszystkie powierzchnie jednocześnie, usuwając płytkę nazębną i wspierając codzienną rutynę wybielania — dzięki czemu świeży oddech i zdrowsze dziąsła stają się naturalną częścią poranka, bez dodatkowego wysiłku.",
+    "body": "Soniczna głowica 360° BrushIQ czyści wszystkie powierzchnie jednocześnie, usuwając płytkę nazębną i wspierając codzienną rutynę wybielania — dzięki czemu świeży oddech i zdrowsze dziąsła stają się naturalną częścią zwykłego poranka, bez dodatkowego wysiłku.",
     "photoAlt": "Uśmiechnięta kobieta trzymająca elektryczną szczoteczkę BrushIQ na jednolitym białym tle.",
     "photoPlaceholder": "Zdjęcie wkrótce",
     "stat1": "Uczucie czystości już po jednym użyciu",
@@ -393,5 +442,39 @@
         "description": "Kompaktowy spray do ust o smaku czystej mięty dla natychmiastowego orzeźwienia między szczotkowaniami — wystarczająco mały, by zabrać go wszędzie."
       }
     }
+  },
+  "about": {
+    "seoTitle": "O BrushIQ — Inteligentniejsza higiena jamy ustnej",
+    "seoDescription": "BrushIQ tworzy proste, oparte na nauce produkty do higieny jamy ustnej — od naszej szczoteczki z hydroksyapatytem po pastę do zębów, płyn do płukania ust i spray do ust — zaprojektowane dla łatwej codziennej rutyny.",
+    "eyebrow": "O nas",
+    "heading": "Higiena jamy ustnej, w prosty sposób",
+    "intro": "BrushIQ powstał z prostej frustracji: rutyny higieny jamy ustnej stały się niepotrzebnie skomplikowane, podczas gdy podstawy — dobra szczoteczka, dobra pasta, świeży oddech — schodziły na dalszy plan. Tworzymy proste produkty, które ułatwiają codzienną rutynę, a nie utrudniają jej.",
+    "story": {
+      "heading": "Nasza historia",
+      "body": "Chcieliśmy zaprojektować szczoteczkę, która nie potrzebuje aplikacji, subskrypcji ani instrukcji — tylko wygodnego uchwytu, odpowiedniego włosia i kolorów, które ludzie naprawdę lubią. Ta sama idea przyświeca dziś wszystkiemu, co tworzymy, od pasty do zębów po spray do ust w Twojej torbie."
+    },
+    "mission": {
+      "heading": "Nasza misja",
+      "body": "Uczynić skuteczną i delikatną higienę jamy ustnej dostępną dla wszystkich — bez sztuczek, bez zbędnej złożoności i bez rutyny, która zajmuje więcej czasu, niż powinna."
+    },
+    "values": {
+      "heading": "Na czym nam zależy",
+      "items": {
+        "science": {
+          "heading": "Oparte na nauce",
+          "body": "Od hydroksyapatytu w naszej paście do zębów po projekt włosia naszej szczoteczki — każdy wybór produktowy opiera się na tym, jak naprawdę działa higiena jamy ustnej."
+        },
+        "simplicity": {
+          "heading": "Prosto",
+          "body": "Rutyna, której naprawdę przestrzegasz, jest lepsza niż skomplikowana, którą porzucisz po tygodniu. Projektujemy właśnie pod to."
+        },
+        "sustainability": {
+          "heading": "Stworzone, by służyć długo",
+          "body": "Trwałe materiały i przemyślany design, aby nasze produkty wytrzymywały codzienne użytkowanie, zamiast wymagać ciągłej wymiany."
+        }
+      }
+    },
+    "shopCta": "Kup BrushIQ",
+    "contactCta": "Skontaktuj się z nami"
   }
 }

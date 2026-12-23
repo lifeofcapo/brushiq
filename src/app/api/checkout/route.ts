@@ -127,7 +127,7 @@ export async function POST(req: NextRequest) {
           },
           type: "text",
           optional: true,
-          text: { maximum_length: 500 },
+          text: { maximum_length: 255 },
         },
       ],
       expires_at: expiresAt,

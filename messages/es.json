@@ -70,6 +70,10 @@
         "label": "Peso",
         "value": "Aprox. 95 g (solo el mango)"
       }
+    },
+    "launchOffer": {
+      "badge": "Oferta de lanzamiento",
+      "youSave": "Ahorras {amount}"
     }
   },
   "reviews": {
@@ -126,6 +130,32 @@
       }
     }
   },
+  "faq": {
+    "heading": "Preguntas frecuentes",
+    "subheading": "Todo lo que necesitas saber antes de hacer tu pedido.",
+    "items": {
+      "q1": {
+        "question": "¿Cuánto dura la batería?",
+        "answer": "Una carga completa dura hasta 30 días de cepillado dos veces al día, según el modo seleccionado."
+      },
+      "q2": {
+        "question": "¿El cepillo es resistente al agua?",
+        "answer": "Sí, BrushIQ es totalmente resistente al agua (IPX7) y seguro de usar en la ducha."
+      },
+      "q3": {
+        "question": "¿Qué incluye el modo Pro?",
+        "answer": "La opción Pro añade un estuche de viaje con esterilización UV integrada, que limpia el cabezal entre usos."
+      },
+      "q4": {
+        "question": "¿Cuánto tarda el envío?",
+        "answer": "Los pedidos se envían en 1-2 días hábiles y suelen llegar en 5-9 días hábiles según tu ubicación."
+      },
+      "q5": {
+        "question": "¿Cuál es vuestra política de devoluciones?",
+        "answer": "Puedes devolver tu BrushIQ dentro de los 30 días posteriores a la entrega para obtener un reembolso completo si no estás satisfecho."
+      }
+    }
+  },
   "footer": {
     "tagline": "Cepillos de dientes eléctricos inteligentes, diseñados para ti.",
     "companyHeading": "Empresa",
@@ -133,7 +163,9 @@
     "termsOfUse": "Condiciones de Uso",
     "cart": "Carrito",
     "contactHeading": "Contacto",
-    "rightsReserved": "Todos los derechos reservados."
+    "rightsReserved": "Todos los derechos reservados.",
+    "about": "Sobre nosotros",
+    "followHeading": "Síguenos"
   },
   "cart": {
     "heading": "Tu carrito",
@@ -147,7 +179,23 @@
     "shipping": "Envío",
     "free": "Gratis",
     "total": "Total",
-    "checkout": "Continuar al pago"
+    "checkout": "Continuar al pago",
+    "compliments": {
+      "heading": "Completa tu rutina",
+      "subheading": "Añádelo rápido, sin pasos extra al pagar.",
+      "add": "Añadir al carrito"
+    },
+    "decreaseQuantity": "Reducir cantidad",
+    "increaseQuantity": "Aumentar cantidad",
+    "payNow": "Pagar ahora",
+    "redirecting": "Redirigiendo al pago seguro…",
+    "errorGeneric": "Algo salió mal al iniciar el pago. Por favor, inténtalo de nuevo.",
+    "shippingDetails": {
+      "heading": "Datos de envío",
+      "collectedNotice": "Tu dirección de envío, teléfono y correo electrónico se recogen de forma segura en el siguiente paso, a través de Stripe.",
+      "orderNoteNotice": "Podrás añadir una nota opcional para tu pedido (instrucciones de entrega, mensaje de regalo, etc.) en la siguiente página de pago seguro.",
+      "signedInAs": "Usaremos el correo electrónico de tu cuenta:"
+    }
   },
   "checkout": {
     "heading": "Pago",
@@ -176,7 +224,8 @@
       "invalidPhone": "Introduce un número de teléfono válido."
     },
     "stripeCollectsNotice": "Tu dirección de envío, teléfono y correo electrónico se recogen de forma segura en el siguiente paso, a través de Stripe.",
-    "signedInAs": "Sesión iniciada como"
+    "signedInAs": "Sesión iniciada como",
+    "orderNoteMovedNotice": "Podrás añadir una nota opcional para tu pedido (instrucciones de entrega, mensaje de regalo, etc.) en la siguiente página de pago seguro."
   },
   "checkoutSuccess": {
     "heading": "¡Gracias por tu pedido!",
@@ -267,7 +316,7 @@
   },
   "products": {
     "seoTitle": "Compra BrushIQ — Todas las ediciones",
-    "seoDescription": "Explora cada edición de BrushIQ: Rosa Signature, Blanco Perla, Verde Azulado y Azul Cielo. Envío gratuito a todo el mundo en cada pedido.",
+    "seoDescription": "Explora cada edición de BrushIQ: Rosa Flor, Blanco Perla, Verde Azulado Oscuro y Azul Cielo. Envío gratuito a todo el mundo en cada pedido.",
     "heading": "Compra BrushIQ",
     "subheading": "Elige la edición que mejor se adapte a tu rutina — cada cepillo es totalmente personalizable en el siguiente paso.",
     "viewDetails": "Ver detalles",
@@ -275,9 +324,9 @@
     "backToProducts": "Volver a todos los productos",
     "items": {
       "signature-pink": {
-        "name": "BrushIQ Rosa Signature",
-        "tagline": "Nuestro color más vendido, con el modo Standard incluido.",
-        "description": "El BrushIQ Rosa Signature es la edición con la que empiezan la mayoría de nuestros clientes: un mango rosa llamativo, cerdas suaves por defecto, y todas las opciones totalmente personalizables antes de pagar."
+        "name": "BrushIQ Rosa Flor",
+        "tagline": "Nuestro color más vendido, con el modo Estándar incluido.",
+        "description": "El BrushIQ Rosa Flor es la edición con la que empiezan la mayoría de nuestros clientes: un mango rosa suave, cerdas suaves por defecto, y todas las opciones totalmente personalizables antes de pagar."
       },
       "pearl-white": {
         "name": "BrushIQ Blanco Perla",
@@ -393,5 +442,39 @@
         "description": "Un spray bucal compacto de menta pura para un impulso de frescura instantáneo entre cepillados, lo suficientemente pequeño para llevarlo a todas partes."
       }
     }
+  },
+  "about": {
+    "seoTitle": "Sobre BrushIQ — Cuidado bucal más inteligente",
+    "seoDescription": "BrushIQ crea productos de cuidado bucal sencillos y respaldados por la ciencia — desde nuestro cepillo de dientes con hidroxiapatita hasta pasta de dientes, enjuague bucal y spray bucal — diseñados para una rutina diaria sencilla.",
+    "eyebrow": "Sobre nosotros",
+    "heading": "Cuidado bucal, simple",
+    "intro": "BrushIQ nació de una frustración sencilla: las rutinas de cuidado bucal se habían vuelto innecesariamente complicadas, mientras que lo básico — un buen cepillo, una buena pasta, aliento fresco — se quedaba en segundo plano. Creamos productos sencillos que hacen la rutina diaria más fácil, no más difícil.",
+    "story": {
+      "heading": "Nuestra historia",
+      "body": "Nos propusimos diseñar un cepillo de dientes que no necesitara una app, una suscripción ni un manual — solo un mango cómodo, las cerdas adecuadas y colores que la gente realmente quiera. Esa misma idea ahora recorre todo lo que hacemos, desde la pasta de dientes hasta el spray bucal de tu bolso."
+    },
+    "mission": {
+      "heading": "Nuestra misión",
+      "body": "Hacer que el cuidado bucal eficaz y suave sea accesible para todos — sin trucos, sin complejidad innecesaria y sin una rutina que dure más de lo que debería."
+    },
+    "values": {
+      "heading": "Lo que nos importa",
+      "items": {
+        "science": {
+          "heading": "Respaldado por la ciencia",
+          "body": "Desde la hidroxiapatita de nuestra pasta de dientes hasta el diseño de las cerdas de nuestro cepillo, cada decisión de producto se basa en cómo funciona realmente el cuidado bucal."
+        },
+        "simplicity": {
+          "heading": "Mantenido simple",
+          "body": "Una rutina que de verdad mantendrás supera a una complicada que abandonarás en una semana. Diseñamos para eso."
+        },
+        "sustainability": {
+          "heading": "Hecho para durar",
+          "body": "Materiales duraderos y un diseño cuidado, para que nuestros productos aguanten el uso diario en lugar de necesitar reemplazos constantes."
+        }
+      }
+    },
+    "shopCta": "Compra BrushIQ",
+    "contactCta": "Contáctanos"
   }
 }

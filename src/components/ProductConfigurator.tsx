@@ -1,26 +1,15 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { useRouter } from "@/i18n/navigation";
 import clsx from "clsx";
-import {
-  colorOptions,
-  computeUnitPriceCents,
-  defaultSelection,
-} from "@/lib/products";
+import { colorOptions, defaultSelection } from "@/lib/products";
 import { useCartStore } from "@/lib/cart-store";
 import type { ProductSelection } from "@/types";
 import ProductGallery from "./ProductGallery";
 import Reveal from "./Reveal";
 import LaunchOfferBadge from "./LaunchOfferBadge";
-
-function formatPrice(cents: number, locale: string) {
-  return new Intl.NumberFormat(locale, {
-    style: "currency",
-    currency: "USD",
-  }).format(cents / 100);
-}
 
 const SPEC_IDS = ["s1", "s2", "s3", "s4"] as const;
 
@@ -39,11 +28,6 @@ export default function ProductConfigurator({
   const [selection, setSelection] =
     useState<ProductSelection>(initialSelection);
   const [added, setAdded] = useState(false);
-
-  const unitPriceCents = useMemo(
-    () => computeUnitPriceCents(selection),
-    [selection],
-  );
 
   function update<K extends keyof ProductSelection>(
     key: K,
@@ -194,9 +178,9 @@ export default function ProductConfigurator({
         aria-label={t("addToCart")}
       >
         <div className="flex items-center gap-3">
-          <span className="shrink-0 text-base font-bold text-brand-blue">
-            {formatPrice(unitPriceCents, locale)}
-          </span>
+          <div className="shrink-0">
+            <LaunchOfferBadge locale={locale} size="compact" />
+          </div>
           <button
             type="button"
             onClick={handleStickyAddToCart}

@@ -70,6 +70,10 @@
         "label": "Peso",
         "value": "Circa 95 g (solo manico)"
       }
+    },
+    "launchOffer": {
+      "badge": "Offerta di lancio",
+      "youSave": "Risparmi {amount}"
     }
   },
   "reviews": {
@@ -159,7 +163,9 @@
     "termsOfUse": "Termini di utilizzo",
     "cart": "Carrello",
     "contactHeading": "Contatti",
-    "rightsReserved": "Tutti i diritti riservati."
+    "rightsReserved": "Tutti i diritti riservati.",
+    "about": "Chi siamo",
+    "followHeading": "Seguici"
   },
   "cart": {
     "heading": "Il tuo carrello",
@@ -173,7 +179,23 @@
     "shipping": "Spedizione",
     "free": "Gratuita",
     "total": "Totale",
-    "checkout": "Procedi al pagamento"
+    "checkout": "Procedi al pagamento",
+    "compliments": {
+      "heading": "Completa la tua routine",
+      "subheading": "Aggiunta rapida, senza passaggi extra al checkout.",
+      "add": "Aggiungi al carrello"
+    },
+    "decreaseQuantity": "Diminuisci quantità",
+    "increaseQuantity": "Aumenta quantità",
+    "payNow": "Paga ora",
+    "redirecting": "Reindirizzamento al pagamento sicuro…",
+    "errorGeneric": "Qualcosa è andato storto nell'avvio del pagamento. Riprova.",
+    "shippingDetails": {
+      "heading": "Dettagli di spedizione",
+      "collectedNotice": "Il tuo indirizzo di spedizione, telefono ed email vengono raccolti in modo sicuro al passaggio successivo, tramite Stripe.",
+      "orderNoteNotice": "Potrai aggiungere una nota facoltativa per il tuo ordine (istruzioni per la consegna, messaggio regalo, ecc.) nella successiva pagina di pagamento sicuro.",
+      "signedInAs": "Useremo l'email del tuo account:"
+    }
   },
   "checkout": {
     "heading": "Pagamento",
@@ -202,7 +224,8 @@
       "invalidPhone": "Inserisci un numero di telefono valido."
     },
     "stripeCollectsNotice": "Il tuo indirizzo di spedizione, telefono ed email vengono raccolti in modo sicuro al passaggio successivo, tramite Stripe.",
-    "signedInAs": "Accesso effettuato come"
+    "signedInAs": "Accesso effettuato come",
+    "orderNoteMovedNotice": "Potrai aggiungere una nota facoltativa per il tuo ordine (istruzioni per la consegna, messaggio regalo, ecc.) nella successiva pagina di pagamento sicuro."
   },
   "checkoutSuccess": {
     "heading": "Grazie per il tuo ordine!",
@@ -220,31 +243,31 @@
   "privacy": {
     "title": "Informativa sulla privacy",
     "lastUpdated": "Ultimo aggiornamento: dicembre 2026",
-    "intro": "Questa Informativa sulla privacy spiega come BrushIQ (\"noi\") raccoglie, utilizza e protegge i tuoi dati personali quando visiti brushiq.store o effettui un ordine.",
+    "intro": "Questa Informativa sulla privacy spiega come BrushIQ (\"noi\") raccoglie, utilizza e protegge i tuoi dati personali quando visiti brushiq.store, crei un account o effettui un ordine.",
     "sections": {
       "s1": {
         "heading": "Informazioni che raccogliamo",
-        "body": "Raccogliamo le informazioni che fornisci effettuando un ordine, come nome, email, numero di telefono e indirizzo di spedizione, oltre a dati tecnici come tipo di browser e indirizzo IP."
+        "body": "Se crei un account, raccogliamo l'indirizzo email e la password che fornisci. Quando effettui un ordine, nome, indirizzo di spedizione, numero di telefono e indirizzo email vengono raccolti in modo sicuro da Stripe durante il checkout e condivisi con noi per evadere il tuo ordine. Raccogliamo anche dati tecnici come tipo di browser e indirizzo IP."
       },
       "s2": {
         "heading": "Cookie e archiviazione locale",
-        "body": "Utilizziamo cookie e l'archiviazione locale del browser per ricordare il contenuto del tuo carrello e la lingua preferita. Non è richiesto alcun account o accesso per utilizzare il nostro negozio."
+        "body": "Utilizziamo cookie e l'archiviazione locale del browser per ricordare il contenuto del tuo carrello, la tua preferenza di lingua e mantenerti connesso se hai un account. La creazione di un account è facoltativa — puoi anche procedere come ospite."
       },
       "s3": {
-        "heading": "Elaborazione dei pagamenti",
-        "body": "Tutti i pagamenti sono elaborati in modo sicuro da Stripe, Inc. Non memorizziamo mai i dati completi della tua carta sui nostri server; Stripe gestisce queste informazioni secondo la propria informativa sulla privacy."
+        "heading": "Elaborazione dei pagamenti e del checkout",
+        "body": "Nome, indirizzo di spedizione, numero di telefono e dati di pagamento vengono raccolti ed elaborati direttamente da Stripe, Inc. sulla propria pagina di pagamento sicura — non vediamo né memorizziamo mai i dati completi della tua carta. Stripe condivide con noi i dati di spedizione e di contatto dell'ordine affinché possiamo evaderlo e tracciarlo; queste informazioni sono gestite in conformità con l'informativa sulla privacy di Stripe."
       },
       "s4": {
         "heading": "Come utilizziamo le tue informazioni",
-        "body": "Utilizziamo le tue informazioni per elaborare e spedire il tuo ordine, rispondere alle richieste di assistenza clienti e migliorare il nostro sito e i nostri prodotti."
+        "body": "Utilizziamo le tue informazioni per elaborare e spedire il tuo ordine, consentirti di accedere e visualizzare la cronologia degli ordini, rispondere alle richieste di assistenza clienti e migliorare il nostro sito e i nostri prodotti."
       },
       "s5": {
         "heading": "Condivisione delle tue informazioni",
-        "body": "Condividiamo le tue informazioni solo con fornitori di servizi che ci aiutano a gestire il negozio, come i gestori dei pagamenti e i corrieri, esclusivamente per evadere il tuo ordine."
+        "body": "Condividiamo le tue informazioni solo con fornitori di servizi che ci aiutano a gestire il negozio, come Stripe per l'elaborazione dei pagamenti e i corrieri, esclusivamente per evadere il tuo ordine."
       },
       "s6": {
         "heading": "I tuoi diritti",
-        "body": "A seconda della tua posizione, potresti avere il diritto di accedere, correggere o eliminare i tuoi dati personali. Contattaci all'indirizzo support@brushiq.store per esercitare questi diritti."
+        "body": "A seconda della tua posizione, potresti avere il diritto di accedere, correggere o eliminare i tuoi dati personali, incluso il tuo account. Contattaci all'indirizzo support@brushiq.store per esercitare questi diritti."
       },
       "s7": {
         "heading": "Contattaci",
@@ -293,7 +316,7 @@
   },
   "products": {
     "seoTitle": "Acquista BrushIQ — Tutte le edizioni",
-    "seoDescription": "Scopri ogni edizione BrushIQ: Rosa Signature, Bianco Perla, Verde Petrolio e Blu Cielo. Spedizione gratuita in tutto il mondo su ogni ordine.",
+    "seoDescription": "Scopri ogni edizione BrushIQ: Rosa Fiore, Bianco Perla, Blu Petrolio Scuro e Azzurro Cielo. Spedizione gratuita in tutto il mondo su ogni ordine.",
     "heading": "Acquista BrushIQ",
     "subheading": "Scegli l'edizione più adatta alla tua routine — ogni spazzolino è completamente personalizzabile al passaggio successivo.",
     "viewDetails": "Vedi dettagli",
@@ -301,9 +324,9 @@
     "backToProducts": "Torna a tutti i prodotti",
     "items": {
       "signature-pink": {
-        "name": "BrushIQ Rosa Signature",
+        "name": "BrushIQ Rosa Fiore",
         "tagline": "Il nostro colore più venduto, con la modalità Standard inclusa.",
-        "description": "Il BrushIQ Rosa Signature è l'edizione da cui partono la maggior parte dei clienti: un manico rosa accattivante, setole morbide di default, e ogni opzione resta completamente personalizzabile prima del checkout."
+        "description": "Il BrushIQ Rosa Fiore è l'edizione da cui partono la maggior parte dei clienti: un manico rosa delicato, setole morbide di default, e ogni opzione resta completamente personalizzabile prima del checkout."
       },
       "pearl-white": {
         "name": "BrushIQ Bianco Perla",
@@ -311,14 +334,14 @@
         "description": "Il BrushIQ Bianco Perla porta un look morbido e minimale nel tuo bagno senza rinunciare alle prestazioni soniche che contraddistinguono ogni BrushIQ."
       },
       "deep-teal": {
-        "name": "BrushIQ Verde Petrolio",
-        "tagline": "Una finitura verde petrolio più intensa per un look più audace.",
-        "description": "Il BrushIQ Verde Petrolio abbina una finitura intensa e profonda allo stesso motore sonico di precisione presente in tutta la gamma BrushIQ."
+        "name": "BrushIQ Blu Petrolio Scuro",
+        "tagline": "Una finitura blu petrolio più intensa per un look più audace.",
+        "description": "Il BrushIQ Blu Petrolio Scuro abbina una finitura intensa e profonda allo stesso motore sonico di precisione presente in tutta la gamma BrushIQ."
       },
       "sky-blue": {
-        "name": "BrushIQ Blu Cielo",
+        "name": "BrushIQ Azzurro Cielo",
         "tagline": "Un'edizione più chiara e luminosa per un look più delicato.",
-        "description": "Il BrushIQ Blu Cielo porta una tonalità più chiara nella gamma, con lo stesso motore sonico di precisione presente in tutta la gamma BrushIQ."
+        "description": "Il BrushIQ Azzurro Cielo porta una tonalità più chiara nella gamma, con lo stesso motore sonico di precisione presente in tutta la gamma BrushIQ."
       }
     },
     "shopNow": "Acquista ora",
@@ -419,5 +442,39 @@
         "description": "Uno spray orale compatto alla menta pura per una freschezza istantanea tra una spazzolata e l'altra — abbastanza piccolo da portarlo ovunque."
       }
     }
+  },
+  "about": {
+    "seoTitle": "Informazioni su BrushIQ — Cura orale più intelligente",
+    "seoDescription": "BrushIQ crea prodotti semplici per la cura orale basati sulla scienza — dal nostro spazzolino all'idrossiapatite al dentifricio, collutorio e spray orale — pensati per una routine quotidiana facile.",
+    "eyebrow": "Chi siamo",
+    "heading": "Cura orale, in modo semplice",
+    "intro": "BrushIQ è nato da una frustrazione semplice: le routine di cura orale erano diventate inutilmente complicate, mentre l'essenziale — uno spazzolino buono, un dentifricio buono, un alito fresco — restava trascurato. Creiamo prodotti semplici che rendono la routine quotidiana più facile, non più difficile.",
+    "story": {
+      "heading": "La nostra storia",
+      "body": "Volevamo progettare uno spazzolino che non avesse bisogno di un'app, di un abbonamento o di un manuale — solo di una presa comoda, delle setole giuste e di colori che le persone apprezzano davvero. Questa stessa idea oggi attraversa tutto ciò che produciamo, dal dentifricio allo spray orale nella tua borsa."
+    },
+    "mission": {
+      "heading": "La nostra missione",
+      "body": "Rendere la cura orale efficace e delicata accessibile a tutti — senza trucchi, senza complessità inutili e senza una routine che richieda più tempo del necessario."
+    },
+    "values": {
+      "heading": "Ciò che ci sta a cuore",
+      "items": {
+        "science": {
+          "heading": "Basato sulla scienza",
+          "body": "Dall'idrossiapatite nel nostro dentifricio al design delle setole del nostro spazzolino, ogni scelta di prodotto si basa su come funziona realmente la cura orale."
+        },
+        "simplicity": {
+          "heading": "Mantenuto semplice",
+          "body": "Una routine che seguirai davvero vale più di una complicata che abbandonerai dopo una settimana. Progettiamo per questo."
+        },
+        "sustainability": {
+          "heading": "Fatto per durare",
+          "body": "Materiali durevoli e un design attento, così i nostri prodotti resistono all'uso quotidiano invece di dover essere sostituiti continuamente."
+        }
+      }
+    },
+    "shopCta": "Acquista BrushIQ",
+    "contactCta": "Contattaci"
   }
 }

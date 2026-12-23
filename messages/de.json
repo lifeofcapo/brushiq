@@ -70,6 +70,10 @@
         "label": "Gewicht",
         "value": "Ca. 95 g (nur Griff)"
       }
+    },
+    "launchOffer": {
+      "badge": "Startangebot",
+      "youSave": "Du sparst {amount}"
     }
   },
   "reviews": {
@@ -126,6 +130,32 @@
       }
     }
   },
+  "faq": {
+    "heading": "Häufig gestellte Fragen",
+    "subheading": "Alles, was du wissen musst, bevor du bestellst.",
+    "items": {
+      "q1": {
+        "question": "Wie lange hält der Akku?",
+        "answer": "Eine vollständige Ladung hält bei zweimal täglichem Putzen bis zu 30 Tage, je nach gewähltem Modus."
+      },
+      "q2": {
+        "question": "Ist die Zahnbürste wasserdicht?",
+        "answer": "Ja, BrushIQ ist vollständig wasserdicht (IPX7) und sicher in der Dusche verwendbar."
+      },
+      "q3": {
+        "question": "Was ist im Pro-Modus enthalten?",
+        "answer": "Die Pro-Option enthält ein Reiseetui mit integrierter UV-Desinfektion, das den Bürstenkopf zwischen den Anwendungen reinigt."
+      },
+      "q4": {
+        "question": "Wie lange dauert der Versand?",
+        "answer": "Bestellungen werden innerhalb von 1–2 Werktagen versandt und kommen je nach Standort in der Regel innerhalb von 5–9 Werktagen an."
+      },
+      "q5": {
+        "question": "Wie lautet eure Rückgaberegelung?",
+        "answer": "Du kannst deine BrushIQ innerhalb von 30 Tagen nach Lieferung zurückgeben und erhältst eine vollständige Rückerstattung, wenn du nicht zufrieden bist."
+      }
+    }
+  },
   "footer": {
     "tagline": "Smarte elektrische Zahnbürsten, ganz nach deinen Vorstellungen.",
     "companyHeading": "Unternehmen",
@@ -133,7 +163,9 @@
     "termsOfUse": "Nutzungsbedingungen",
     "cart": "Warenkorb",
     "contactHeading": "Kontakt",
-    "rightsReserved": "Alle Rechte vorbehalten."
+    "rightsReserved": "Alle Rechte vorbehalten.",
+    "about": "Über uns",
+    "followHeading": "Folge uns"
   },
   "cart": {
     "heading": "Dein Warenkorb",
@@ -147,7 +179,23 @@
     "shipping": "Versand",
     "free": "Kostenlos",
     "total": "Gesamt",
-    "checkout": "Zur Kasse"
+    "checkout": "Zur Kasse",
+    "compliments": {
+      "heading": "Vervollständige deine Routine",
+      "subheading": "Schnell hinzugefügt, ohne zusätzliche Schritte an der Kasse.",
+      "add": "In den Warenkorb"
+    },
+    "decreaseQuantity": "Menge verringern",
+    "increaseQuantity": "Menge erhöhen",
+    "payNow": "Jetzt bezahlen",
+    "redirecting": "Weiterleitung zur sicheren Zahlung…",
+    "errorGeneric": "Beim Starten der Kasse ist etwas schiefgelaufen. Bitte versuche es erneut.",
+    "shippingDetails": {
+      "heading": "Versanddetails",
+      "collectedNotice": "Deine Lieferadresse, Telefonnummer und E-Mail werden im nächsten Schritt sicher von Stripe erfasst.",
+      "orderNoteNotice": "Du kannst im nächsten sicheren Zahlungsschritt einen optionalen Hinweis zu deiner Bestellung hinzufügen (Lieferhinweise, Geschenkbotschaft usw.).",
+      "signedInAs": "Wir verwenden die E-Mail-Adresse deines Kontos:"
+    }
   },
   "checkout": {
     "heading": "Kasse",
@@ -176,7 +224,8 @@
       "invalidPhone": "Bitte gib eine gültige Telefonnummer ein."
     },
     "stripeCollectsNotice": "Deine Lieferadresse, Telefonnummer und E-Mail werden im nächsten Schritt sicher von Stripe erfasst.",
-    "signedInAs": "Angemeldet als"
+    "signedInAs": "Angemeldet als",
+    "orderNoteMovedNotice": "Du kannst im nächsten sicheren Zahlungsschritt einen optionalen Hinweis zu deiner Bestellung hinzufügen (Lieferhinweise, Geschenkbotschaft usw.)."
   },
   "checkoutSuccess": {
     "heading": "Danke für deine Bestellung!",
@@ -194,23 +243,23 @@
   "privacy": {
     "title": "Datenschutzerklärung",
     "lastUpdated": "Zuletzt aktualisiert: Dezember 2026",
-    "intro": "Diese Datenschutzerklärung erläutert, wie BrushIQ („wir“) deine personenbezogenen Daten erhebt, nutzt und schützt, wenn du brushiq.store besuchst oder eine Bestellung aufgibst.",
+    "intro": "Diese Datenschutzerklärung erläutert, wie BrushIQ („wir“) deine personenbezogenen Daten erhebt, nutzt und schützt, wenn du brushiq.store besuchst, ein Konto erstellst oder eine Bestellung aufgibst.",
     "sections": {
       "s1": {
         "heading": "Informationen, die wir erheben",
-        "body": "Wir erheben die Informationen, die du bei einer Bestellung angibst, wie Name, E-Mail-Adresse, Telefonnummer und Lieferadresse, sowie technische Daten wie Browsertyp und IP-Adresse."
+        "body": "Wenn du ein Konto erstellst, erheben wir die von dir angegebene E-Mail-Adresse und dein Passwort. Wenn du eine Bestellung aufgibst, werden dein Name, deine Lieferadresse, deine Telefonnummer und deine E-Mail-Adresse während des Checkouts sicher von Stripe erfasst und mit uns geteilt, um deine Bestellung zu erfüllen. Wir erheben außerdem technische Daten wie deinen Browsertyp und deine IP-Adresse."
       },
       "s2": {
         "heading": "Cookies und lokaler Speicher",
-        "body": "Wir verwenden Cookies und den lokalen Speicher des Browsers, um den Inhalt deines Warenkorbs und deine Sprachpräferenz zu speichern. Für unseren Shop ist kein Konto und keine Anmeldung erforderlich."
+        "body": "Wir verwenden Cookies und den lokalen Speicher des Browsers, um den Inhalt deines Warenkorbs und deine Sprachpräferenz zu speichern und dich angemeldet zu halten, wenn du ein Konto hast. Die Erstellung eines Kontos ist optional — du kannst auch als Gast bestellen."
       },
       "s3": {
-        "heading": "Zahlungsabwicklung",
-        "body": "Alle Zahlungen werden sicher von Stripe, Inc. verarbeitet. Wir speichern deine vollständigen Kartendaten niemals auf unseren Servern; Stripe verarbeitet diese Daten gemäß seiner eigenen Datenschutzerklärung."
+        "heading": "Zahlungs- und Checkout-Abwicklung",
+        "body": "Dein Name, deine Lieferadresse, deine Telefonnummer und deine Zahlungsdaten werden direkt von Stripe, Inc. auf dessen eigener sicherer Checkout-Seite erfasst und verarbeitet — wir sehen oder speichern deine vollständigen Kartendaten niemals. Stripe teilt uns die Versand- und Kontaktdaten der Bestellung mit, damit wir deine Bestellung erfüllen und verfolgen können; diese Informationen werden gemäß der eigenen Datenschutzerklärung von Stripe behandelt."
       },
       "s4": {
         "heading": "Wie wir deine Daten nutzen",
-        "body": "Wir nutzen deine Daten, um deine Bestellung zu bearbeiten und zu versenden, auf Kundenanfragen zu reagieren und unsere Website und Produkte zu verbessern."
+        "body": "Wir nutzen deine Informationen, um deine Bestellung zu bearbeiten und zu versenden, dir die Anmeldung und Anzeige deiner Bestellhistorie zu ermöglichen, auf Kundenanfragen zu reagieren und unsere Website und Produkte zu verbessern."
       },
       "s5": {
         "heading": "Weitergabe deiner Daten",
@@ -267,7 +316,7 @@
   },
   "products": {
     "seoTitle": "BrushIQ kaufen — Alle Editionen",
-    "seoDescription": "Entdecken Sie jede BrushIQ-Edition: Signature Pink, Perlweiß, Dunkles Petrol und Himmelblau. Kostenloser weltweiter Versand bei jeder Bestellung.",
+    "seoDescription": "Entdecken Sie jede BrushIQ-Edition: Blütenrosa, Perlweiß, Dunkles Blaugrün und Himmelblau. Kostenloser weltweiter Versand bei jeder Bestellung.",
     "heading": "BrushIQ kaufen",
     "subheading": "Wählen Sie die Edition, die zu Ihrer Routine passt — jede Zahnbürste ist im nächsten Schritt vollständig anpassbar.",
     "viewDetails": "Details ansehen",
@@ -275,9 +324,9 @@
     "backToProducts": "Zurück zu allen Produkten",
     "items": {
       "signature-pink": {
-        "name": "BrushIQ Signature Pink",
-        "tagline": "Unsere meistverkaufte Farbe, inklusive Standard-Modus.",
-        "description": "Die BrushIQ Signature Pink ist die Edition, mit der die meisten Kunden starten: ein auffälliger pinker Griff, standardmäßig weiche Borsten, und jede Option bleibt vor dem Checkout vollständig anpassbar."
+        "name": "BrushIQ Blütenrosa",
+        "tagline": "Unsere meistverkaufte Farbe, mit Standard-Modus.",
+        "description": "Die BrushIQ Blütenrosa ist die Edition, mit der die meisten Kunden starten: ein sanfter rosa Griff, standardmäßig weiche Borsten, und jede Option bleibt vor dem Checkout vollständig anpassbar."
       },
       "pearl-white": {
         "name": "BrushIQ Perlweiß",
@@ -285,9 +334,9 @@
         "description": "Die BrushIQ Perlweiß bringt einen sanften, minimalistischen Look in Ihr Badezimmer, ohne bei der Schallleistung zu kompromittieren, die jede BrushIQ teilt."
       },
       "deep-teal": {
-        "name": "BrushIQ Dunkles Petrol",
-        "tagline": "Ein kräftigeres, tiefes Petrol-Finish für einen mutigeren Look.",
-        "description": "Die BrushIQ Dunkles Petrol kombiniert ein tiefes, kräftiges Finish mit demselben Präzisions-Schallmotor, der in der gesamten BrushIQ-Reihe verbaut ist."
+        "name": "BrushIQ Dunkles Blaugrün",
+        "tagline": "Ein kräftigeres, tiefes blaugrünes Finish für einen mutigeren Look.",
+        "description": "Die BrushIQ Dunkles Blaugrün kombiniert ein tiefes, kräftiges Finish mit demselben Präzisions-Schallmotor, der in der gesamten BrushIQ-Reihe verbaut ist."
       },
       "sky-blue": {
         "name": "BrushIQ Himmelblau",
@@ -311,7 +360,7 @@
   "lifestyle": {
     "eyebrow": "Tägliches Ritual",
     "heading": "Ein strahlenderes Lächeln, jeden Tag",
-    "body": "Der 360°-Schallkopf von BrushIQ reinigt alle Oberflächen gleichzeitig, entfernt Plaque und unterstützt eine tägliche Aufhellungsroutine — damit frischer Atem und gesündere Zahnfleisch ganz selbstverständlich zu Ihrem Morgen gehören, ohne zusätzlichen Aufwand.",
+    "body": "Der 360°-Schallkopf von BrushIQ reinigt alle Oberflächen gleichzeitig, entfernt Plaque und unterstützt eine tägliche Aufhellungsroutine — damit frischer Atem und gesünderes Zahnfleisch ganz selbstverständlich zu deinem Morgen gehören, ohne zusätzlichen Aufwand.",
     "photoAlt": "Lächelnde Frau hält die elektrische BrushIQ-Zahnbürste vor einem schlichten weißen Hintergrund.",
     "photoPlaceholder": "Foto folgt in Kürze",
     "stat1": "Spürbar sauberes Gefühl nach einmaliger Anwendung",
@@ -393,5 +442,39 @@
         "description": "Ein kompaktes Mundspray mit reiner Minze für einen sofortigen Frischekick zwischen dem Zähneputzen – klein genug, um es überallhin mitzunehmen."
       }
     }
+  },
+  "about": {
+    "seoTitle": "Über BrushIQ — Intelligentere Mundpflege",
+    "seoDescription": "BrushIQ entwickelt einfache, wissenschaftlich fundierte Mundpflegeprodukte — von unserer Zahnbürste mit Hydroxylapatit bis zu Zahnpasta, Mundspülung und Mundspray — für eine unkomplizierte tägliche Routine.",
+    "eyebrow": "Über uns",
+    "heading": "Mundpflege, einfach gemacht",
+    "intro": "BrushIQ begann mit einer einfachen Frustration: Mundpflege-Routinen waren unnötig kompliziert geworden, während die Basics — eine gute Bürste, eine gute Paste, frischer Atem — zu kurz kamen. Wir entwickeln unkomplizierte Produkte, die die tägliche Routine einfacher machen, nicht schwieriger.",
+    "story": {
+      "heading": "Unsere Geschichte",
+      "body": "Wir wollten eine Zahnbürste entwerfen, die weder eine App noch ein Abo oder eine Anleitung braucht — nur einen bequemen Griff, die richtigen Borsten und Farben, die Menschen wirklich mögen. Dieselbe Idee prägt heute alles, was wir herstellen, von der Zahnpasta bis zum Mundspray in deiner Tasche."
+    },
+    "mission": {
+      "heading": "Unsere Mission",
+      "body": "Wirksame, sanfte Mundpflege für alle zugänglich zu machen — ohne Gimmicks, ohne unnötige Komplexität und ohne eine Routine, die länger dauert als nötig."
+    },
+    "values": {
+      "heading": "Was uns wichtig ist",
+      "items": {
+        "science": {
+          "heading": "Wissenschaftlich fundiert",
+          "body": "Von Hydroxylapatit in unserer Zahnpasta bis zum Borstendesign unserer Zahnbürste — jede Produktentscheidung basiert darauf, wie Mundpflege tatsächlich funktioniert."
+        },
+        "simplicity": {
+          "heading": "Einfach gehalten",
+          "body": "Eine Routine, die du wirklich durchhältst, ist besser als eine komplizierte, die du nach einer Woche aufgibst. Genau dafür entwerfen wir."
+        },
+        "sustainability": {
+          "heading": "Für Langlebigkeit gebaut",
+          "body": "Langlebige Materialien und durchdachtes Design, damit unsere Produkte dem täglichen Gebrauch standhalten, statt ständig ersetzt werden zu müssen."
+        }
+      }
+    },
+    "shopCta": "BrushIQ kaufen",
+    "contactCta": "Kontaktiere uns"
   }
 }

@@ -19,7 +19,7 @@ export const colorOptions: { id: ColorOptionId; hex: string }[] = [
 ];
 
 // Every color costs the same — the only choice left is color.
-export function computeUnitPriceCents(_selection: ProductSelection): number {
+export function computeUnitPriceCents(selection: ProductSelection): number {
   return BASE_PRICE_CENTS;
 }
 
