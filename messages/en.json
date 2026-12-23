@@ -70,6 +70,10 @@
         "label": "Weight",
         "value": "Approx. 95 g (handle only)"
       }
+    },
+    "launchOffer": {
+      "badge": "Launch offer",
+      "youSave": "You save {amount}"
     }
   },
   "reviews": {
@@ -159,7 +163,9 @@
     "termsOfUse": "Terms of Use",
     "cart": "Cart",
     "contactHeading": "Contact",
-    "rightsReserved": "All rights reserved."
+    "rightsReserved": "All rights reserved.",
+    "about": "About us",
+    "followHeading": "Follow us"
   },
   "cart": {
     "heading": "Your cart",
@@ -178,6 +184,17 @@
       "heading": "Complete your routine",
       "subheading": "Quick to add, no extra steps at checkout.",
       "add": "Add to cart"
+    },
+    "decreaseQuantity": "Decrease quantity",
+    "increaseQuantity": "Increase quantity",
+    "payNow": "Pay now",
+    "redirecting": "Redirecting to secure payment…",
+    "errorGeneric": "Something went wrong starting checkout. Please try again.",
+    "shippingDetails": {
+      "heading": "Shipping details",
+      "collectedNotice": "Your shipping address, phone number and email are collected securely on the next step, by Stripe.",
+      "orderNoteNotice": "You'll be able to add an optional note for your order (delivery instructions, gift message, etc.) on the next, secure payment page.",
+      "signedInAs": "We'll use the email on your account:"
     }
   },
   "checkout": {
@@ -207,7 +224,8 @@
       "invalidPhone": "Please enter a valid phone number."
     },
     "stripeCollectsNotice": "Your shipping address, phone number and email are collected securely on the next step, by Stripe.",
-    "signedInAs": "Signed in as"
+    "signedInAs": "Signed in as",
+    "orderNoteMovedNotice": "You'll be able to add an optional note for your order (delivery instructions, gift message, etc.) on the next, secure payment page."
   },
   "checkoutSuccess": {
     "heading": "Thank you for your order!",
@@ -424,5 +442,39 @@
         "description": "A compact pure mint mouth spray for an instant freshness boost between brushes — small enough to carry everywhere."
       }
     }
+  },
+  "about": {
+    "seoTitle": "About BrushIQ — Smarter Oral Care",
+    "seoDescription": "BrushIQ builds simple, science-backed oral care products — from our hydroxyapatite-powered toothbrush to toothpaste, mouthwash and mouth spray — designed for an easy daily routine.",
+    "eyebrow": "About us",
+    "heading": "Oral care, made simple",
+    "intro": "BrushIQ started with a simple frustration: oral care routines had become needlessly complicated, while the basics — a good brush, a good paste, fresh breath — kept getting overlooked. We build straightforward products that make the daily routine easier, not harder.",
+    "story": {
+      "heading": "Our story",
+      "body": "We set out to design a toothbrush that didn't need an app, a subscription, or a manual — just a comfortable grip, the right bristles, and colors people actually like. That same idea now runs through everything we make, from the toothpaste to the mouth spray in your bag."
+    },
+    "mission": {
+      "heading": "Our mission",
+      "body": "To make effective, gentle oral care accessible to everyone — without gimmicks, without unnecessary complexity, and without a routine that takes longer than it should."
+    },
+    "values": {
+      "heading": "What we care about",
+      "items": {
+        "science": {
+          "heading": "Backed by science",
+          "body": "From hydroxyapatite in our toothpaste to the bristle design of our toothbrush, every product choice is grounded in how oral care actually works."
+        },
+        "simplicity": {
+          "heading": "Kept simple",
+          "body": "A routine you'll actually stick to beats a complicated one you'll abandon after a week. We design for that."
+        },
+        "sustainability": {
+          "heading": "Built to last",
+          "body": "Durable materials and thoughtful design, so our products hold up to daily use instead of needing constant replacing."
+        }
+      }
+    },
+    "shopCta": "Shop BrushIQ",
+    "contactCta": "Contact us"
   }
 }

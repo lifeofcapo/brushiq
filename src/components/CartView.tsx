@@ -2,10 +2,11 @@
 
 import { useEffect, useState } from "react";
 import { useTranslations, useLocale } from "next-intl";
-import { Link, useRouter } from "@/i18n/navigation";
+import { Link } from "@/i18n/navigation";
 import { useCartStore } from "@/lib/cart-store";
 import { galleryKeysForColor } from "@/lib/products";
 import { accessories } from "@/lib/accessories";
+import { supabase } from "@/lib/supabase";
 import ProductImage from "./ProductImage";
 import AccessoryImage from "./AccessoryImage";
 import type { ColorOptionId } from "@/types";
@@ -22,15 +23,45 @@ export default function CartView() {
   const tp = useTranslations("product");
   const ta = useTranslations("accessories");
   const locale = useLocale();
-  const router = useRouter();
   const items = useCartStore((s) => s.items);
   const removeItem = useCartStore((s) => s.removeItem);
   const updateQuantity = useCartStore((s) => s.updateQuantity);
   const addAccessory = useCartStore((s) => s.addAccessory);
   const totalCents = useCartStore((s) => s.totalCents());
   const [mounted, setMounted] = useState(false);
+  const [accountEmail, setAccountEmail] = useState<string | null>(null);
+  const [loading, setLoading] = useState(false);
+  const [formError, setFormError] = useState<string | null>(null);
 
-  useEffect(() => setMounted(true), []);
+  useEffect(() => {
+    setMounted(true);
+    supabase.auth.getUser().then(({ data }) => {
+      setAccountEmail(data.user?.email ?? null);
+    });
+  }, []);
+
+  // The cart page is now the only step before Stripe: no more separate
+  // /checkout page in between. Shipping address, phone and order note are
+  // all collected on Stripe's own hosted page right after this.
+  async function handlePayNow() {
+    setFormError(null);
+    setLoading(true);
+    try {
+      const res = await fetch("/api/checkout", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ items, email: accountEmail, locale }),
+      });
+      const data = await res.json();
+      if (!res.ok || !data.url) {
+        throw new Error(data.error ?? "checkout_failed");
+      }
+      window.location.href = data.url;
+    } catch {
+      setFormError(t("errorGeneric"));
+      setLoading(false);
+    }
+  }
 
   if (!mounted) {
     return <div className="container-page py-16" />;
@@ -103,26 +134,51 @@ export default function CartView() {
                       <p className="text-sm text-slate-500">{subtitle}</p>
                     )}
                     <div className="mt-2 flex items-center gap-2">
-                      <label
-                        className="text-sm text-slate-500"
-                        htmlFor={`qty-${item.id}`}
-                      >
+                      <span className="text-sm text-slate-500">
                         {t("quantity")}
-                      </label>
-                      <input
-                        id={`qty-${item.id}`}
-                        type="number"
-                        min={1}
-                        max={10}
-                        value={item.quantity}
-                        onChange={(e) =>
-                          updateQuantity(
-                            item.id,
-                            Math.max(1, Number(e.target.value) || 1),
-                          )
-                        }
-                        className="w-16 rounded-lg border border-slate-200 px-2 py-1 text-sm"
-                      />
+                      </span>
+                      {/* A plain <input type="number"> has no +/- controls on
+                          mobile (iOS/Android don't draw the stepper arrows
+                          desktop browsers show), so tapping it just opens a
+                          keyboard with nothing obvious to tap — this
+                          explicit stepper works the same way on every
+                          device. */}
+                      <div className="flex items-center rounded-lg border border-slate-200">
+                        <button
+                          type="button"
+                          onClick={() =>
+                            updateQuantity(
+                              item.id,
+                              Math.max(1, item.quantity - 1),
+                            )
+                          }
+                          disabled={item.quantity <= 1}
+                          aria-label={t("decreaseQuantity")}
+                          className="flex h-9 w-9 items-center justify-center text-lg font-semibold text-slate-600 disabled:opacity-30"
+                        >
+                          −
+                        </button>
+                        <span
+                          className="w-8 text-center text-sm font-semibold text-slate-900"
+                          aria-live="polite"
+                        >
+                          {item.quantity}
+                        </span>
+                        <button
+                          type="button"
+                          onClick={() =>
+                            updateQuantity(
+                              item.id,
+                              Math.min(10, item.quantity + 1),
+                            )
+                          }
+                          disabled={item.quantity >= 10}
+                          aria-label={t("increaseQuantity")}
+                          className="flex h-9 w-9 items-center justify-center text-lg font-semibold text-slate-600 disabled:opacity-30"
+                        >
+                          +
+                        </button>
+                      </div>
                     </div>
                   </div>
                   <div className="text-right">
@@ -199,12 +255,37 @@ export default function CartView() {
             <span>{t("total")}</span>
             <span>{formatPrice(totalCents, locale)}</span>
           </div>
+
+          <div className="mt-6 border-t border-slate-100 pt-4">
+            <h3 className="text-sm font-bold text-slate-900">
+              {t("shippingDetails.heading")}
+            </h3>
+            <p className="mt-1 text-sm text-slate-500">
+              {t("shippingDetails.collectedNotice")}
+            </p>
+            <p className="mt-1 text-sm text-slate-500">
+              {t("shippingDetails.orderNoteNotice")}
+            </p>
+          </div>
+
+          {accountEmail && (
+            <p className="mt-4 rounded-lg bg-brand-sky/10 px-4 py-3 text-sm text-slate-700">
+              {t("shippingDetails.signedInAs")}{" "}
+              <span className="font-semibold">{accountEmail}</span>
+            </p>
+          )}
+
+          {formError && (
+            <p className="mt-4 text-sm text-red-500">{formError}</p>
+          )}
+
           <button
             type="button"
-            onClick={() => router.push("/checkout")}
+            onClick={handlePayNow}
+            disabled={loading}
             className="btn-primary mt-6 w-full"
           >
-            {t("checkout")}
+            {loading ? t("redirecting") : t("payNow")}
           </button>
           <Link
             href="/"

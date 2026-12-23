@@ -2,7 +2,14 @@ import { ColorOptionId, ProductSelection } from "@/types";
 import type { Locale } from "@/i18n/routing";
 import { locales } from "@/i18n/routing";
 
-export const BASE_PRICE_CENTS = 4900;
+// Launch offer: the toothbrush's real, charged price (every color costs
+// the same) ...
+export const BASE_PRICE_CENTS = 4995;
+// ... shown next to this "compare at" price, struck through, as the launch
+// discount. Update/remove both together when the promotion ends.
+export const ORIGINAL_PRICE_CENTS = 7136;
+export const LAUNCH_OFFER_SAVINGS_CENTS =
+  ORIGINAL_PRICE_CENTS - BASE_PRICE_CENTS;
 
 export const colorOptions: { id: ColorOptionId; hex: string }[] = [
   { id: "white", hex: "#F5F7FB" },

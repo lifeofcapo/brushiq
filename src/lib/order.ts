@@ -1,8 +1,5 @@
-/**
- * Generates a short, human-friendly order number — not a real shipping
- * tracking number, just a unique reference the customer can use on the
- * public /[locale]/[orderNumber] tracking page and quote in support emails.
- */
+export const ORDER_NOTE_FIELD_KEY = "order_note";
+
 export function generateOrderNumber(): string {
   const alphabet = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"; // no 0/O/1/I to avoid confusion
   let code = "";

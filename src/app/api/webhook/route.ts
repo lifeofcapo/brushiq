@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { stripe } from "@/lib/stripe";
 import { supabaseAdmin } from "@/lib/supabase-admin";
+import { ORDER_NOTE_FIELD_KEY } from "@/lib/order";
 import Stripe from "stripe";
 
 export async function POST(req: NextRequest) {
@@ -33,20 +34,20 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ received: true });
     }
 
-    // In this Stripe API version, the collected shipping address lives
-    // under collected_information.shipping_details (properly typed by the
-    // SDK). Falling back to customer_details.address covers the (unlikely)
-    // case where a session was created without shipping_address_collection
-    // and only a billing/customer address was captured.
     const customerDetails = session.customer_details;
     const shippingDetails =
       session.collected_information?.shipping_details ??
       (customerDetails?.address
         ? { name: customerDetails.name, address: customerDetails.address }
         : null);
+
     const billingDetails = customerDetails?.address
       ? { name: customerDetails.name, address: customerDetails.address }
       : null;
+
+    const orderNote =
+      session.custom_fields?.find((f) => f.key === ORDER_NOTE_FIELD_KEY)?.text
+        ?.value ?? null;
 
     const { error } = await supabaseAdmin
       .from("orders")
@@ -54,6 +55,7 @@ export async function POST(req: NextRequest) {
         status: "paid",
         email: customerDetails?.email ?? null,
         phone: customerDetails?.phone ?? null,
+        order_note: orderNote,
         shipping: shippingDetails
           ? {
               name: shippingDetails.name ?? null,

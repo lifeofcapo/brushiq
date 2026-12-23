@@ -13,6 +13,7 @@ import { useCartStore } from "@/lib/cart-store";
 import type { ProductSelection } from "@/types";
 import ProductGallery from "./ProductGallery";
 import Reveal from "./Reveal";
+import LaunchOfferBadge from "./LaunchOfferBadge";
 
 function formatPrice(cents: number, locale: string) {
   return new Intl.NumberFormat(locale, {
@@ -80,8 +81,8 @@ export default function ProductConfigurator({
             </h1>
             <p className="mt-4 text-base text-slate-600">{t("description")}</p>
 
-            <div className="mt-8 text-3xl font-bold text-brand-blue">
-              {formatPrice(unitPriceCents, locale)}
+            <div className="mt-8">
+              <LaunchOfferBadge locale={locale} />
             </div>
           </Reveal>
 

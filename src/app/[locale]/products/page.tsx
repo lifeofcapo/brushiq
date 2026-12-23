@@ -1,15 +1,11 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import {
-  catalog,
-  computeUnitPriceCents,
-  galleryKeysForColor,
-  productPath,
-} from "@/lib/products";
+import { catalog, galleryKeysForColor, productPath } from "@/lib/products";
 import { accessories, accessoryPath } from "@/lib/accessories";
 import type { Locale } from "@/i18n/routing";
 import ProductImage from "@/components/ProductImage";
 import AccessoryImage from "@/components/AccessoryImage";
+import LaunchOfferBadge from "@/components/LaunchOfferBadge";
 import Reveal from "@/components/Reveal";
 
 export async function generateMetadata({
@@ -19,8 +15,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "products" });
-  const siteUrl =
-    process.env.NEXT_PUBLIC_SITE_URL ?? "https://brushiq-nine.vercel.app";
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://getbrushiq.com";
 
   return {
     title: t("seoTitle"),
@@ -46,8 +41,7 @@ export default async function ProductsPage({
   const ta = await getTranslations({ locale, namespace: "accessories" });
   const typedLocale = locale as Locale;
 
-  const siteUrl =
-    process.env.NEXT_PUBLIC_SITE_URL ?? "https://brushiq-nine.vercel.app";
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://getbrushiq.com";
 
   const itemListJsonLd = {
     "@context": "https://schema.org",
@@ -86,7 +80,6 @@ export default async function ProductsPage({
 
       <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
         {catalog.map((entry, index) => {
-          const priceCents = computeUnitPriceCents({ color: entry.color });
           return (
             <Reveal key={entry.baseSlug} delayMs={index * 60}>
               <a
@@ -106,16 +99,8 @@ export default async function ProductsPage({
                   <p className="mt-1 text-sm text-slate-500">
                     {t(`items.${entry.baseSlug}.tagline`)}
                   </p>
-                  <div className="mt-4 flex items-center justify-between">
-                    <span className="text-sm text-slate-400">
-                      {t("startingFrom")}
-                    </span>
-                    <span className="font-bold text-brand-blue">
-                      {new Intl.NumberFormat(locale, {
-                        style: "currency",
-                        currency: "USD",
-                      }).format(priceCents / 100)}
-                    </span>
+                  <div className="mt-4">
+                    <LaunchOfferBadge locale={locale} size="compact" />
                   </div>
                   <span className="nav-link mt-4 inline-block text-sm font-semibold text-brand-blue">
                     {t("viewDetails")} →

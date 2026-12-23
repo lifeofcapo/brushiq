@@ -22,7 +22,6 @@ export default function CheckoutForm() {
   const items = useCartStore((s) => s.items);
   const totalCents = useCartStore((s) => s.totalCents());
   const [mounted, setMounted] = useState(false);
-  const [orderNote, setOrderNote] = useState("");
   const [accountEmail, setAccountEmail] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
   const [formError, setFormError] = useState<string | null>(null);
@@ -44,7 +43,6 @@ export default function CheckoutForm() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           items,
-          orderNote,
           email: accountEmail,
           locale,
         }),
@@ -97,22 +95,9 @@ export default function CheckoutForm() {
             </p>
           )}
 
-          <div>
-            <label
-              className="text-sm font-medium text-slate-700"
-              htmlFor="orderNote"
-            >
-              {t("orderNoteLabel")}
-            </label>
-            <textarea
-              id="orderNote"
-              rows={3}
-              value={orderNote}
-              onChange={(e) => setOrderNote(e.target.value)}
-              placeholder={t("orderNotePlaceholder")}
-              className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2"
-            />
-          </div>
+          <p className="rounded-lg bg-slate-50 px-4 py-3 text-sm text-slate-500">
+            {t("orderNoteMovedNotice")}
+          </p>
 
           {formError && <p className="text-sm text-red-500">{formError}</p>}
 
