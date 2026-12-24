@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import HeroSection from "@/components/HeroSection";
 import ProductConfigurator from "@/components/ProductConfigurator";
 import LifestyleBanner from "@/components/LifestyleBanner";
 import ReviewsSection from "@/components/ReviewsSection";
@@ -72,6 +73,7 @@ export default async function HomePage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
+      <HeroSection />
       <ProductConfigurator locale={locale} />
       <LifestyleBanner />
       <ReviewsSection />

@@ -77,6 +77,18 @@
     }
   },
   "reviews": {
+    "verifiedBadge": "Verified Reviewer",
+    "helpfulPrompt": "Was this helpful?",
+    "productHeading": "Customer Reviews",
+    "ratingSummary": "{rating} out of 5 · {count} reviews",
+    "noResults": "No reviews in this time range.",
+    "filter": {
+      "label": "Filter by",
+      "all": "All time",
+      "last30": "Last 30 days",
+      "last3months": "Last 3 months",
+      "last6months": "Last 6 months"
+    },
     "heading": "Loved by thousands of smiles",
     "subheading": "Real feedback from real BrushIQ customers.",
     "items": {
@@ -165,7 +177,21 @@
     "contactHeading": "Contact",
     "rightsReserved": "All rights reserved.",
     "about": "About us",
-    "followHeading": "Follow us"
+    "followHeading": "Follow us",
+    "legalHeading": "Legal",
+    "communityHeading": "Community",
+    "partnerWithUs": "Partner with us",
+    "legal": {
+      "termsOfUse": "Terms of Use",
+      "termsOfSaleInternational": "Terms of Sale – International Orders",
+      "copyright": "Copyright",
+      "privacyPolicy": "Privacy Policy",
+      "cookiePolicy": "Cookie Policy",
+      "cookiePreferences": "Cookie Preferences",
+      "consumerHealthDataPrivacy": "Consumer Health Data Privacy Policy",
+      "returnPolicy": "Return Policy",
+      "returnPolicyInternational": "Return Policy – International Orders"
+    }
   },
   "cart": {
     "heading": "Your cart",
@@ -314,6 +340,42 @@
       }
     }
   },
+  "hero": {
+    "eyebrow": "Brushing meets intelligence",
+    "headingLine1": "A smarter toothbrush.",
+    "headingLine2": "Built for real mornings.",
+    "subheading": "Oral health is linked to your overall health — BrushIQ makes the daily habit easier to keep, in four colors you'll actually like.",
+    "ratingValue": "4.8 Stars",
+    "trustedBy": "Loved by thousands of smiles",
+    "badges": {
+      "shipping": "Free worldwide shipping",
+      "warranty": "2-year warranty",
+      "returns": "30-day returns"
+    },
+    "imageAlt": "BrushIQ smart toothbrush"
+  },
+  "partnerWithUs": {
+    "eyebrow": "Community",
+    "title": "Partner with us",
+    "intro": "Run a dental practice, a wellness brand, or an audience that cares about oral health? Let's talk about working together.",
+    "benefits": {
+      "b1": {
+        "heading": "Affiliate & creator program",
+        "body": "Earn commission sharing BrushIQ with your audience, with tracked links and transparent payouts."
+      },
+      "b2": {
+        "heading": "Wholesale & retail",
+        "body": "Stock BrushIQ in your practice or store with wholesale pricing built for retail partners."
+      },
+      "b3": {
+        "heading": "Co-marketing",
+        "body": "Bundle, cross-promote, or collaborate on content with a brand your customers already trust."
+      }
+    },
+    "ctaHeading": "Let's talk",
+    "ctaBody": "Tell us a bit about your business and what you have in mind — we read every message.",
+    "ctaButton": "Email partners@brushiq.store"
+  },
   "products": {
     "seoTitle": "Shop BrushIQ — All editions",
     "seoDescription": "Browse every BrushIQ edition: Blossom Pink, Pearl White, Deep Teal and Sky Blue. Free worldwide shipping on every order.",
@@ -377,10 +439,23 @@
       "pending": "Order placed",
       "paid": "Payment confirmed"
     },
+    "estimatedDelivery": {
+      "heading": "Estimated delivery",
+      "disclaimer": "Estimated delivery window — actual delivery time may vary."
+    },
     "itemsHeading": "Items",
     "total": "Total",
     "shippingHeading": "Shipping to",
     "noteHeading": "Order note"
+  },
+  "newsletter": {
+    "heading": "Receive articles, tips, and offers from BrushIQ",
+    "placeholder": "Enter email or phone",
+    "submit": "Sign Up",
+    "smsDisclaimer": "Tick this box to opt-in to receive SMS text messages from BrushIQ. Standard rates and data may apply. Reply STOP to opt out. By signing up, you also agree to receive emails from BrushIQ.",
+    "confirmationTitle": "You're on the list!",
+    "confirmationBody": "Thanks — we've got your details and you'll start hearing from us soon.",
+    "confirmationClose": "Close"
   },
   "auth": {
     "signupHeading": "Create your account",

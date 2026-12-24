@@ -8,8 +8,14 @@ const staticRoutes = [
   "",
   "/products",
   "/about",
+  "/partner-with-us",
   "/privacy-policy",
   "/terms-of-use",
+  "/terms-of-sale-international",
+  "/copyright",
+  "/cookie-policy",
+  "/return-policy",
+  "/return-policy-international",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

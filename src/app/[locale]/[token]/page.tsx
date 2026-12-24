@@ -21,6 +21,8 @@ export default async function TrackOrderPage({
   if (!/^BQ-[A-Z0-9]{6,12}$/i.test(token)) {
     notFound();
   }
+  const estimatedDelivery = new Date();
+  estimatedDelivery.setDate(estimatedDelivery.getDate() + 10);
 
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "track" });
@@ -92,6 +94,24 @@ export default async function TrackOrderPage({
               )}
             </div>
           ))}
+        </div>
+      )}
+
+      {order.status === "paid" && (
+        <div className="card mt-8 bg-brand-sky/10">
+          <h2 className="text-lg font-bold text-slate-900">
+            {t("estimatedDelivery.heading")}
+          </h2>
+          <p className="mt-2 text-2xl font-extrabold text-brand-blue">
+            {new Intl.DateTimeFormat(locale, {
+              weekday: "long",
+              month: "long",
+              day: "numeric",
+            }).format(estimatedDelivery)}
+          </p>
+          <p className="mt-1 text-sm text-slate-500">
+            {t("estimatedDelivery.disclaimer")}
+          </p>
         </div>
       )}
 
