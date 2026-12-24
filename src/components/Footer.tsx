@@ -91,10 +91,10 @@ export default function Footer() {
           </h3>
           <p className="mt-3 text-sm text-slate-500">
             <a
-              href="mailto:support@brushiq.store"
+              href="mailto:contact@getbrishiq.com"
               className="hover:text-brand-blue"
             >
-              support@brushiq.store
+              contact@getbrishiq.com
             </a>
           </p>
 

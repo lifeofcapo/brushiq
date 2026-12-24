@@ -293,11 +293,11 @@
       },
       "s6": {
         "heading": "Your rights",
-        "body": "Depending on your location, you may have the right to access, correct or delete your personal data, including your account. Contact us at support@brushiq.store to exercise these rights."
+        "body": "Depending on your location, you may have the right to access, correct or delete your personal data, including your account. Contact us at contact@getbrishiq.com to exercise these rights."
       },
       "s7": {
         "heading": "Contact us",
-        "body": "If you have any questions about this Privacy Policy, please contact us at support@brushiq.store."
+        "body": "If you have any questions about this Privacy Policy, please contact us at contact@getbrishiq.com."
       }
     }
   },
@@ -340,11 +340,23 @@
       }
     }
   },
+
   "hero": {
     "eyebrow": "Brushing meets intelligence",
     "headingLine1": "A smarter toothbrush.",
     "headingLine2": "Built for real mornings.",
+    "headingAlternatives": [
+      "Sonic care, made simple.",
+      "A cleaner smile, every day.",
+      "Smile deserves care.",
+      "Better brushing starts here."
+    ],
     "subheading": "Oral health is linked to your overall health — BrushIQ makes the daily habit easier to keep, in four colors you'll actually like.",
+    "features": {
+      "affirm": "4 Easy Payments with Affirm",
+      "moneyBack": "Money-Back Guarantee",
+      "hsa": "HSA / FSA eligible"
+    },
     "ratingValue": "4.8 Stars",
     "trustedBy": "Loved by thousands of smiles",
     "badges": {
@@ -354,6 +366,7 @@
     },
     "imageAlt": "BrushIQ smart toothbrush"
   },
+
   "partnerWithUs": {
     "eyebrow": "Community",
     "title": "Partner with us",
@@ -374,7 +387,7 @@
     },
     "ctaHeading": "Let's talk",
     "ctaBody": "Tell us a bit about your business and what you have in mind — we read every message.",
-    "ctaButton": "Email partners@brushiq.store"
+    "ctaButton": "Email contact@getbrushiq.com"
   },
   "products": {
     "seoTitle": "Shop BrushIQ — All editions",

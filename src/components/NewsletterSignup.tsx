@@ -9,9 +9,6 @@ export default function NewsletterSignup() {
   const [smsOptIn, setSmsOptIn] = useState(false);
   const [showConfirmation, setShowConfirmation] = useState(false);
 
-  // No email/SMS service is wired up yet — this intentionally doesn't send
-  // anything anywhere. It just confirms the submission back to the person,
-  // via an in-page popup rather than a disruptive browser alert().
   function handleSubmit(e: FormEvent) {
     e.preventDefault();
     if (!value.trim()) return;
@@ -21,13 +18,13 @@ export default function NewsletterSignup() {
   }
 
   return (
-    <div className="bg-slate-900 py-12 text-white">
-      <div className="container-page">
+    <div className="bg-slate-900 py-12 text-center text-white">
+      <div className="container-page flex flex-col items-center">
         <h2 className="text-xl font-bold sm:text-2xl">{t("heading")}</h2>
 
         <form
           onSubmit={handleSubmit}
-          className="mt-5 flex flex-col gap-3 sm:flex-row sm:max-w-xl"
+          className="mt-5 flex w-full max-w-xl flex-col justify-center gap-3 sm:flex-row"
         >
           <input
             type="text"
@@ -37,8 +34,9 @@ export default function NewsletterSignup() {
             onChange={(e) => setValue(e.target.value)}
             placeholder={t("placeholder")}
             aria-label={t("placeholder")}
-            className="w-full rounded-full border border-white/20 bg-white px-5 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-blue sm:flex-1"
+            className="w-full rounded-full border border-white/20 bg-white px-5 py-3 text-center text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-blue sm:flex-1"
           />
+
           <button
             type="submit"
             className="shrink-0 rounded-full bg-brand-blue px-6 py-3 text-sm font-bold text-white transition hover:bg-brand-blue/90"
@@ -47,7 +45,7 @@ export default function NewsletterSignup() {
           </button>
         </form>
 
-        <label className="mt-3 flex max-w-xl items-start gap-2 text-xs text-slate-400">
+        <label className="mt-3 flex max-w-xl items-start justify-center gap-2 text-left text-xs text-slate-400">
           <input
             type="checkbox"
             checked={smsOptIn}

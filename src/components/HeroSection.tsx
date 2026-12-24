@@ -1,55 +1,84 @@
 import { getTranslations } from "next-intl/server";
 import Reveal from "./Reveal";
+import HeroRotatingHeading from "./HeroRotatingHeading";
 
 export default async function HeroSection() {
   const t = await getTranslations("hero");
 
   return (
-    <section className="container-page pt-10 lg:pt-16">
+    <section className="container-page isolate overflow-hidden pt-10 lg:overflow-visible lg:pt-16">
       <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
         <Reveal>
-          <p className="text-sm font-semibold uppercase tracking-wide text-brand-blue">
-            {t("eyebrow")}
-          </p>
-          <h1 className="mt-3 text-4xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-5xl">
-            {t("headingLine1")}
-            <br />
-            <span className="italic text-brand-blue">{t("headingLine2")}</span>
-          </h1>
-          <p className="mt-5 max-w-md text-base text-slate-600">
-            {t("subheading")}
-          </p>
+          <div className="relative z-10">
+            <p className="text-sm font-semibold uppercase tracking-wide text-brand-blue">
+              {t("eyebrow")}
+            </p>
 
-          <div className="mt-6 flex items-center gap-2 text-sm text-slate-600">
-            <span className="font-semibold text-slate-900">
-              {t("ratingValue")}
-            </span>
-            <span className="text-amber-400" aria-hidden>
-              ★★★★★
-            </span>
-            <span className="text-slate-300">|</span>
-            <span>{t("trustedBy")}</span>
-          </div>
-
-          <div className="mt-6 flex flex-wrap gap-3">
-            {(["shipping", "warranty", "returns"] as const).map((id) => (
-              <span
-                key={id}
-                className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 px-3 py-1.5 text-xs font-medium text-slate-600"
-              >
-                ✓ {t(`badges.${id}`)}
+            <h1 className="mt-3 text-4xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-5xl">
+              {t("headingLine1")}
+              <br />
+              <span className="italic text-brand-blue">
+                <HeroRotatingHeading />
               </span>
-            ))}
+            </h1>
+
+            <div className="mt-6 flex items-center gap-2 text-sm text-slate-600">
+              <span className="font-semibold text-slate-900">
+                {t("ratingValue")}
+              </span>
+
+              <span className="text-amber-400" aria-hidden>
+                ★★★★★
+              </span>
+
+              <span className="text-slate-300">|</span>
+              <span>{t("trustedBy")}</span>
+            </div>
+
+            <div className="mt-5 flex flex-col gap-2">
+              <div className="flex items-center gap-3">
+                <img
+                  src="https://feno.co/cdn/shop/t/132/assets/Affirm_Logo.svg?v=5353759715024229901788888659"
+                  alt="Affirm"
+                  className="h-7 w-10 object-contain"
+                />
+                <p className="text-base font-medium text-slate-600">
+                  {t("features.affirm")}
+                </p>
+              </div>
+
+              <div className="flex items-center gap-3">
+                <img
+                  src="https://feno.co/cdn/shop/files/vp-money-back.png?v=1751486518&width=800"
+                  alt=""
+                  className="h-7 w-7 object-contain"
+                />
+                <p className="text-base font-medium text-slate-600">
+                  {t("features.moneyBack")}
+                </p>
+              </div>
+
+              <div className="flex items-center gap-3">
+                <img
+                  src="https://feno.co/cdn/shop/files/checkmark-icon.png?v=1716927505&width=800"
+                  alt=""
+                  className="h-7 w-7 object-contain"
+                />
+                <p className="text-base font-medium text-slate-600">
+                  {t("features.hsa")}
+                </p>
+              </div>
+            </div>
           </div>
         </Reveal>
 
         <Reveal delayMs={100}>
-          <div className="aspect-[1536/864] w-full overflow-hidden rounded-xl2 bg-slate-50">
+          <div className="relative z-[-1] flex aspect-[4/5] w-full items-center justify-center sm:aspect-[1536/864] lg:ml-[-8%] lg:w-[115%]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/images/IMG_2207.webp"
+              src="/images/IMG_2207.png"
               alt={t("imageAlt")}
-              className="h-full w-full object-cover"
+              className="h-full w-full scale-105 object-contain sm:scale-110 lg:scale-[1.25]"
             />
           </div>
         </Reveal>
