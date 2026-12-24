@@ -16,7 +16,6 @@ const REVIEW_IDS = [
   "r9",
   "r10",
   "r11",
-  "r12",
 ] as const;
 const RATINGS: Record<(typeof REVIEW_IDS)[number], number> = {
   r1: 5,
@@ -30,7 +29,6 @@ const RATINGS: Record<(typeof REVIEW_IDS)[number], number> = {
   r9: 4,
   r10: 5,
   r11: 5,
-  r12: 4,
 };
 
 function Stars({ count }: { count: number }) {

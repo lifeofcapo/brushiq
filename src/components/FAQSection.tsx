@@ -5,7 +5,21 @@ import { useState } from "react";
 import clsx from "clsx";
 import Reveal from "./Reveal";
 
-const FAQ_IDS = ["q1", "q2", "q3", "q4", "q5"] as const;
+const FAQ_IDS = [
+  "q1",
+  "q2",
+  "q3",
+  "q4",
+  "q5",
+  "q6",
+  "q7",
+  "q8",
+  "q9",
+  "q10",
+  "q11",
+  "q12",
+  "q13",
+] as const;
 
 export default function FAQSection() {
   const t = useTranslations("faq");

@@ -161,6 +161,38 @@
       "q5": {
         "question": "What is your return policy?",
         "answer": "You can return your BrushIQ within 30 days of delivery for a full refund if you are not satisfied."
+      },
+      "q6": {
+        "question": "Which bristle type should I choose?",
+        "answer": "Soft bristles are a comfortable, gentle choice for most people and are recommended if you have sensitive teeth or gums. Medium bristles give a slightly firmer clean and suit people who prefer a more thorough feel, as long as you're not brushing too hard."
+      },
+      "q7": {
+        "question": "Can I use BrushIQ with regular toothpaste?",
+        "answer": "Yes. BrushIQ works with any toothpaste you like, including our own hydroxyapatite formula. There's no special cartridge or proprietary paste required."
+      },
+      "q8": {
+        "question": "How do I replace the brush head?",
+        "answer": "We recommend replacing the brush head every 3 months, or sooner if the bristles look frayed. Simply pull the old head straight off the handle and press a new one firmly into place."
+      },
+      "q9": {
+        "question": "Do you ship internationally?",
+        "answer": "Yes, we offer free worldwide shipping on every order. International delivery times and return terms are covered in our Return Policy – International Orders."
+      },
+      "q10": {
+        "question": "How can I track my order?",
+        "answer": "Once your order ships, you'll receive a confirmation email with your order number. You can track your order anytime from the confirmation page link or from the Account section if you created one."
+      },
+      "q11": {
+        "question": "What does the Pro mode include?",
+        "answer": "The Pro mode includes a travel case with built-in UV sanitizing, which cleans your brush head between uses and is ideal for frequent travelers."
+      },
+      "q12": {
+        "question": "Is BrushIQ covered by a warranty?",
+        "answer": "Yes, every BrushIQ comes with a 2-year warranty against manufacturing defects. See our Return Policy for full details on coverage and how to request a replacement."
+      },
+      "q13": {
+        "question": "Can I buy BrushIQ for the whole family?",
+        "answer": "Yes, our Family pack includes 3 brushes at a discounted price, so everyone at home can have their own color and settings."
       }
     }
   },
@@ -336,7 +368,191 @@
       }
     }
   },
-
+  "returnPolicy": {
+    "title": "Return Policy",
+    "lastUpdated": "Last updated: December 2026",
+    "intro": "This Return Policy explains how returns, refunds and replacements work for orders placed on getbrushiq.com. It applies to orders shipped within the United States; if your order shipped internationally, see our Return Policy – International Orders instead.",
+    "sections": {
+      "s1": {
+        "heading": "Cancelling before shipment",
+        "body": "If your order hasn't shipped yet, contact us at contact@getbrushiq.com and we'll cancel it for a full refund. Once an order has shipped, it can no longer be cancelled, but you can still return it once it arrives under the terms below."
+      },
+      "s2": {
+        "heading": "30-day returns",
+        "body": "You can return your BrushIQ within 30 days of delivery for a refund. Items should be unused, in their original condition, and in the original packaging whenever possible. If your brush arrived defective or damaged, we'll cover the cost of the return and send a replacement or refund at no extra charge."
+      },
+      "s3": {
+        "heading": "How to start a return",
+        "body": "Email contact@getbrushiq.com with your order number and the reason for the return. We'll confirm your return and provide instructions for sending the item back. Please wait for this confirmation before shipping anything back to us."
+      },
+      "s4": {
+        "heading": "Refund processing",
+        "body": "Once we receive and inspect your return, we'll process your refund to the original payment method within 7-10 business days. Shipping costs are non-refundable unless the return is due to our error or a product defect."
+      },
+      "s5": {
+        "heading": "Warranty and replacements",
+        "body": "Every BrushIQ is covered by a 2-year warranty against manufacturing defects. If your brush develops a fault within the warranty period, contact us for a free replacement or repair. The warranty does not cover damage from misuse, accidents, unauthorized modifications or normal wear of the bristles."
+      },
+      "s6": {
+        "heading": "Non-returnable items",
+        "body": "For hygiene reasons, opened bristle heads, toothpaste, mouthwash and other consumable accessories cannot be returned once used, unless they arrived damaged or defective."
+      }
+    }
+  },
+  "returnPolicyInternational": {
+    "title": "Return Policy – International Orders",
+    "lastUpdated": "Last updated: December 2026",
+    "intro": "This policy covers returns, refunds and replacements for orders shipped outside the United States. Shipping times, carriers and return logistics can vary by country, so the terms below may differ from our standard Return Policy.",
+    "sections": {
+      "s1": {
+        "heading": "Refunds",
+        "body": "Delivered orders can be refunded within 30 days if the item is returned to us in its original condition; return shipping for international orders is paid by the customer unless the item is defective. Orders that haven't shipped yet can be cancelled and refunded at any time. If your order is already in transit, we can only process a refund once it has been returned to us."
+      },
+      "s2": {
+        "heading": "Replacements for defective items",
+        "body": "If your BrushIQ arrives with a manufacturing or functional defect, we'll cover shipping for your first replacement. For later replacements that aren't related to a manufacturing defect, return and reshipping costs are the customer's responsibility."
+      },
+      "s3": {
+        "heading": "Lost or stolen packages",
+        "body": "Once a carrier marks a package as delivered, we're no longer able to guarantee its condition or location. If a package is lost or stolen after delivery, please file a claim directly with the carrier; we're happy to help where we can, but a refund or replacement may not be possible unless the item is returned to us."
+      },
+      "s4": {
+        "heading": "Incorrect or changed addresses",
+        "body": "We ship to the address provided at checkout. We can't take responsibility for delays or failed deliveries caused by an incorrect address or a change made after the order has shipped. If a package is returned to us because of an address issue, reshipping it will require the customer to cover the additional shipping cost."
+      },
+      "s5": {
+        "heading": "Need help?",
+        "body": "Email contact@getbrushiq.com with your order number and we'll help you figure out the next steps, wherever you're ordering from."
+      }
+    }
+  },
+  "cookiePolicy": {
+    "title": "Cookie Policy",
+    "lastUpdated": "Last updated: December 2026",
+    "intro": "This Cookie Policy explains how BrushIQ uses cookies and similar tracking technologies on getbrushiq.com, and the choices you have about them.",
+    "sections": {
+      "s1": {
+        "heading": "What cookies are",
+        "body": "Cookies are small text files placed on your device when you visit a website. We also use similar technologies such as browser local storage and pixels, which this policy refers to collectively as \"cookies.\""
+      },
+      "s2": {
+        "heading": "How we use cookies",
+        "body": "We use cookies to operate our website, such as remembering the contents of your cart and your language preference; to analyze and improve site performance; to support features like staying signed in; and, where permitted, to support advertising and measure the performance of our marketing."
+      },
+      "s3": {
+        "heading": "Third-party technologies",
+        "body": "Some cookies are set by service providers we work with, such as analytics and payment providers, to help us understand site usage and process orders securely. These providers may use the information according to their own privacy policies."
+      },
+      "s4": {
+        "heading": "Your choices",
+        "body": "You can control or delete cookies through your browser settings, and where available, through the cookie preferences on this site. Blocking some cookies may affect how parts of the site function, such as keeping items in your cart."
+      },
+      "s5": {
+        "heading": "Changes to this policy",
+        "body": "We may update this Cookie Policy from time to time to reflect changes in our practices. We'll post the updated version here with a new effective date."
+      },
+      "s6": {
+        "heading": "Contact us",
+        "body": "If you have questions about our use of cookies, contact us at contact@getbrushiq.com."
+      }
+    }
+  },
+  "cookiePreferences": {
+    "title": "Cookie Preferences",
+    "lastUpdated": "Last updated: December 2026",
+    "intro": "Here's how you can manage the cookies and similar technologies we use on getbrushiq.com. For more detail on what each category does, see our Cookie Policy.",
+    "sections": {
+      "s1": {
+        "heading": "Essential cookies",
+        "body": "These cookies are required for the site to work, such as keeping items in your cart and remembering you're signed in. Because they're necessary for core functionality, they can't be switched off."
+      },
+      "s2": {
+        "heading": "Performance and analytics cookies",
+        "body": "These help us understand how visitors use our site, so we can improve page load times, fix issues and make the shopping experience better. You can opt out of these in your browser settings at any time."
+      },
+      "s3": {
+        "heading": "Marketing cookies",
+        "body": "These are used to measure the performance of our marketing and, where permitted, to show you more relevant ads. You can disable these without affecting your ability to browse and purchase on our site."
+      },
+      "s4": {
+        "heading": "Managing your preferences",
+        "body": "Most browsers let you block or delete cookies in their settings menu. Since this varies by browser, check your browser's help section for instructions specific to the one you use."
+      }
+    }
+  },
+  "consumerHealthDataPrivacy": {
+    "title": "Consumer Health Data Privacy Policy",
+    "lastUpdated": "Last updated: December 2026",
+    "intro": "This policy describes how BrushIQ handles consumer health data, as defined by applicable state laws such as Washington's My Health My Data Act. It applies in addition to our main Privacy Policy.",
+    "sections": {
+      "s1": {
+        "heading": "What we mean by consumer health data",
+        "body": "Depending on how you use our products, this can include information about your oral health or brushing habits that you share with us, such as sensitivity, bleeding gums, or brushing consistency you report through our website or customer support."
+      },
+      "s2": {
+        "heading": "How we collect it",
+        "body": "We collect this information directly from you, such as through account details, order history, or messages to customer support. We do not use hidden tracking to infer health conditions."
+      },
+      "s3": {
+        "heading": "How we use it",
+        "body": "We use this information to respond to your questions, provide customer support, and improve our products and content. We do not use consumer health data to show you targeted advertising."
+      },
+      "s4": {
+        "heading": "Sharing",
+        "body": "We only share consumer health data with service providers who help us operate our business, such as customer support tools, and only as needed to provide our services. We do not sell consumer health data."
+      },
+      "s5": {
+        "heading": "Your rights",
+        "body": "You can request access to, correction of, or deletion of your consumer health data, and withdraw any consent you've given, by contacting us at contact@getbrushiq.com. We will respond within the timeframe required by applicable law."
+      },
+      "s6": {
+        "heading": "Changes to this policy",
+        "body": "If we make material changes to this policy, we'll notify you by email or through a notice on our website before the changes take effect."
+      }
+    }
+  },
+  "termsOfSaleInternational": {
+    "title": "Terms of Sale – International Orders",
+    "lastUpdated": "Last updated: December 2026",
+    "intro": "These Terms of Sale apply in addition to our general Terms of Use for orders shipped outside the United States. By placing an international order, you agree to the terms below.",
+    "sections": {
+      "s1": {
+        "heading": "Pricing and currency",
+        "body": "All prices on getbrushiq.com are listed and charged in US dollars. Your bank or card provider may apply its own currency conversion and foreign transaction fees, which are outside our control."
+      },
+      "s2": {
+        "heading": "Customs, duties and taxes",
+        "body": "International orders may be subject to import duties, customs fees or local taxes charged by your country. These charges, if any, are the responsibility of the customer and are collected by the carrier or customs authority, not by BrushIQ."
+      },
+      "s3": {
+        "heading": "Shipping times",
+        "body": "International delivery times vary by destination and can take longer than domestic orders, particularly if a package is held for customs processing. We'll provide an estimated delivery window at checkout and on your order tracking page."
+      },
+      "s4": {
+        "heading": "Returns and refunds",
+        "body": "International orders are covered by our Return Policy – International Orders rather than our standard return policy. Please review that policy for details on returns, refunds and replacements."
+      },
+      "s5": {
+        "heading": "Restricted destinations",
+        "body": "We reserve the right to decline or cancel orders to destinations where we're unable to ship reliably or where local regulations prevent the sale of our products."
+      }
+    }
+  },
+  "copyright": {
+    "title": "Copyright",
+    "lastUpdated": "Last updated: December 2026",
+    "intro": "BrushIQ respects the intellectual property rights of others and expects the same from visitors to our website.",
+    "sections": {
+      "s1": {
+        "heading": "Reporting claims of copyright infringement",
+        "body": "If you believe content on getbrushiq.com infringes your copyright, please send a notice to contact@getbrushiq.com including: a description of the copyrighted work you believe has been infringed; the location of the material on our site; your contact information; a statement that you have a good-faith belief the use is not authorized; and a statement, under penalty of perjury, that you are authorized to act on behalf of the copyright owner. Please note that knowingly submitting a false or misleading notice may result in liability under applicable law."
+      },
+      "s2": {
+        "heading": "Repeat infringers",
+        "body": "We may, in appropriate circumstances, disable or terminate the accounts of users who repeatedly infringe the intellectual property rights of others."
+      }
+    }
+  },
   "hero": {
     "eyebrow": "Brushing meets intelligence",
     "headingLine1": "A smarter toothbrush.",
@@ -362,7 +578,6 @@
     },
     "imageAlt": "BrushIQ smart toothbrush"
   },
-
   "partnerWithUs": {
     "eyebrow": "Community",
     "title": "Partner with us",
@@ -485,7 +700,14 @@
     "signUp": "Sign up",
     "invalidCredentials": "Incorrect email or password.",
     "checkEmailHeading": "Check your inbox",
-    "checkEmailBody": "We've sent a confirmation link to your email address. Click it to activate your account."
+    "checkEmailBody": "We've sent a confirmation link to your email address. Click it to activate your account.",
+    "loginVisualHeading": "Your smile's next favorite habit",
+    "loginVisualBody": "Sign in to track orders, manage your account, and pick up right where you left off.",
+    "loginVisualStatRating": "Average rating",
+    "loginVisualStatBattery": "Battery life",
+    "loginVisualStatCustomers": "Happy customers",
+    "signupVisualHeading": "Join thousands of happy smiles",
+    "signupVisualBody": "Create an account to track your orders, save your preferences, and checkout faster next time."
   },
   "account": {
     "heading": "My account",

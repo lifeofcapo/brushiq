@@ -21,8 +21,6 @@ export default async function TrackOrderPage({
   if (!/^BQ-[A-Z0-9]{6,12}$/i.test(token)) {
     notFound();
   }
-  const estimatedDelivery = new Date();
-  estimatedDelivery.setDate(estimatedDelivery.getDate() + 10);
 
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "track" });
@@ -43,6 +41,12 @@ export default async function TrackOrderPage({
   if (!order) {
     notFound();
   }
+
+  // Estimated delivery is 10 days out from when the order was placed, not
+  // from "now" — otherwise the countdown would silently reset and keep
+  // pushing the date forward every time someone reloads the tracking page.
+  const estimatedDelivery = new Date(order.created_at);
+  estimatedDelivery.setDate(estimatedDelivery.getDate() + 10);
 
   const items: CartItem[] = Array.isArray(order.items) ? order.items : [];
   const currentStepIndex =
@@ -97,7 +101,7 @@ export default async function TrackOrderPage({
         </div>
       )}
 
-      {order.status === "paid" && (
+      {order.status !== "cancelled" && (
         <div className="card mt-8 bg-brand-sky/10">
           <h2 className="text-lg font-bold text-slate-900">
             {t("estimatedDelivery.heading")}

@@ -12,7 +12,11 @@ async function offerToSaveCredential(email: string, password: string) {
     if ("PasswordCredential" in window && navigator.credentials) {
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
       const PasswordCredentialCtor = (window as any).PasswordCredential;
-      const credential = new PasswordCredentialCtor({ id: email, password, name: email });
+      const credential = new PasswordCredentialCtor({
+        id: email,
+        password,
+        name: email,
+      });
       await navigator.credentials.store(credential);
     }
   } catch {
@@ -25,9 +29,13 @@ export default function LoginForm() {
   const router = useRouter();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
-  const [errors, setErrors] = useState<{ email?: string; password?: string }>({});
+  const [showPassword, setShowPassword] = useState(false);
+  const [errors, setErrors] = useState<{ email?: string; password?: string }>(
+    {},
+  );
   const [loading, setLoading] = useState(false);
   const [formError, setFormError] = useState<string | null>(null);
+  const [focused, setFocused] = useState<"email" | "password" | null>(null);
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -40,7 +48,10 @@ export default function LoginForm() {
     if (Object.keys(nextErrors).length > 0) return;
 
     setLoading(true);
-    const { error } = await supabase.auth.signInWithPassword({ email: email.trim(), password });
+    const { error } = await supabase.auth.signInWithPassword({
+      email: email.trim(),
+      password,
+    });
     setLoading(false);
 
     if (error) {
@@ -53,61 +64,257 @@ export default function LoginForm() {
   }
 
   return (
-    <div className="container-page max-w-md py-14">
-      <h1 className="text-2xl font-extrabold text-slate-900">{t("loginHeading")}</h1>
+    <div
+      className="login-page-shell relative isolate flex flex-col items-stretch bg-white lg:flex-row"
+      style={{ minHeight: "calc(100dvh - 4rem)" }}
+    >
+      {/* ---------- Left: form ---------- */}
+      <div className="relative z-10 flex w-full flex-1 flex-col justify-center bg-white px-6 py-16 sm:px-12 lg:w-[46%] lg:flex-none lg:px-16 xl:px-20">
+        <div className="mx-auto w-full max-w-sm">
+          <div className="login-fade-in">
+            <div className="flex items-center gap-2">
+              <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-brand-blue/10">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/favicon.svg"
+                  alt=""
+                  className="h-5 w-5"
+                  aria-hidden
+                />
+              </span>
+              <span className="font-extrabold tracking-tight text-slate-900">
+                BrushIQ
+              </span>
+            </div>
 
-      <form onSubmit={handleSubmit} className="card mt-8 space-y-4">
-        <div>
-          <label className="text-sm font-medium text-slate-700" htmlFor="email">
-            {t("email")}
-          </label>
-          <input
-            id="email"
-            name="email"
-            type="email"
-            autoComplete="email"
-            required
-            value={email}
-            onChange={(e) => setEmail(e.target.value)}
-            className={`mt-1 w-full rounded-lg border px-3 py-2 ${
-              errors.email ? "border-red-400" : "border-slate-200"
-            }`}
-          />
-          {errors.email && <p className="mt-1 text-xs text-red-500">{errors.email}</p>}
+            <h1 className="mt-8 text-3xl font-extrabold tracking-tight text-slate-900">
+              {t("loginHeading")}
+            </h1>
+            <p className="mt-2 text-sm text-slate-500">
+              {t("noAccount")}{" "}
+              <Link
+                href="/signup"
+                className="nav-link font-semibold text-brand-blue"
+              >
+                {t("signUp")}
+              </Link>
+            </p>
+          </div>
+
+          <form
+            onSubmit={handleSubmit}
+            className="login-fade-in mt-9 space-y-5"
+            style={{ animationDelay: "90ms" }}
+          >
+            <div
+              className={`login-field ${focused === "email" ? "is-focused" : ""} ${
+                errors.email ? "is-error" : ""
+              }`}
+            >
+              <label className="login-field-label" htmlFor="email">
+                {t("email")}
+              </label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autoComplete="email"
+                required
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                onFocus={() => setFocused("email")}
+                onBlur={() => setFocused(null)}
+                className="login-field-input"
+                placeholder="you@example.com"
+              />
+            </div>
+            {errors.email && (
+              <p className="-mt-3 text-xs font-medium text-red-500">
+                {errors.email}
+              </p>
+            )}
+
+            <div
+              className={`login-field ${focused === "password" ? "is-focused" : ""} ${
+                errors.password ? "is-error" : ""
+              }`}
+            >
+              <label className="login-field-label" htmlFor="password">
+                {t("password")}
+              </label>
+              <div className="flex items-center">
+                <input
+                  id="password"
+                  name="current-password"
+                  type={showPassword ? "text" : "password"}
+                  autoComplete="current-password"
+                  required
+                  value={password}
+                  onChange={(e) => setPassword(e.target.value)}
+                  onFocus={() => setFocused("password")}
+                  onBlur={() => setFocused(null)}
+                  className="login-field-input"
+                  placeholder="••••••••"
+                />
+                <button
+                  type="button"
+                  onClick={() => setShowPassword((v) => !v)}
+                  tabIndex={-1}
+                  aria-label={showPassword ? "Hide password" : "Show password"}
+                  className="shrink-0 pr-1 text-slate-400 transition hover:text-brand-blue"
+                >
+                  {showPassword ? (
+                    <svg
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      aria-hidden
+                    >
+                      <path
+                        d="M3 3l18 18M10.6 10.7a2.5 2.5 0 0 0 3.4 3.4M9.3 5.5A10.6 10.6 0 0 1 12 5c5 0 8.8 3.3 10 7-.5 1.4-1.3 2.7-2.4 3.8M6.1 6.9C4.1 8.2 2.6 10 2 12c1.2 3.7 5 7 10 7 1.2 0 2.3-.2 3.4-.5"
+                        stroke="currentColor"
+                        strokeWidth="1.6"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      />
+                    </svg>
+                  ) : (
+                    <svg
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      aria-hidden
+                    >
+                      <path
+                        d="M2 12c1.2-3.7 5-7 10-7s8.8 3.3 10 7c-1.2 3.7-5 7-10 7s-8.8-3.3-10-7Z"
+                        stroke="currentColor"
+                        strokeWidth="1.6"
+                        strokeLinejoin="round"
+                      />
+                      <circle
+                        cx="12"
+                        cy="12"
+                        r="2.6"
+                        stroke="currentColor"
+                        strokeWidth="1.6"
+                      />
+                    </svg>
+                  )}
+                </button>
+              </div>
+            </div>
+            {errors.password && (
+              <p className="-mt-3 text-xs font-medium text-red-500">
+                {errors.password}
+              </p>
+            )}
+
+            {formError && (
+              <p className="rounded-lg bg-red-50 px-3 py-2 text-sm text-red-600">
+                {formError}
+              </p>
+            )}
+
+            <button
+              type="submit"
+              disabled={loading}
+              className="btn-primary login-submit-btn w-full"
+            >
+              <span className={loading ? "opacity-0" : "opacity-100"}>
+                {t("logIn")}
+              </span>
+              {loading && (
+                <span className="login-spinner" aria-hidden>
+                  <span />
+                  <span />
+                  <span />
+                </span>
+              )}
+            </button>
+          </form>
+        </div>
+      </div>
+
+      {/* ---------- Right: visual panel ---------- */}
+      <div className="login-visual-panel relative hidden flex-1 overflow-hidden lg:block">
+        <div className="login-visual-bg absolute inset-0" />
+
+        {/* floating blobs */}
+        <div className="login-blob login-blob-a" />
+        <div className="login-blob login-blob-b" />
+        <div className="login-blob login-blob-c" />
+
+        {/* floating bubble particles */}
+        <div className="pointer-events-none absolute inset-0">
+          {Array.from({ length: 14 }).map((_, i) => (
+            <span
+              key={i}
+              className="login-bubble"
+              style={{
+                left: `${(i * 37) % 100}%`,
+                width: `${6 + (i % 5) * 3}px`,
+                height: `${6 + (i % 5) * 3}px`,
+                animationDelay: `${(i % 7) * 1.1}s`,
+                animationDuration: `${9 + (i % 5) * 2}s`,
+              }}
+            />
+          ))}
         </div>
 
-        <div>
-          <label className="text-sm font-medium text-slate-700" htmlFor="password">
-            {t("password")}
-          </label>
-          <input
-            id="password"
-            name="current-password"
-            type="password"
-            autoComplete="current-password"
-            required
-            value={password}
-            onChange={(e) => setPassword(e.target.value)}
-            className={`mt-1 w-full rounded-lg border px-3 py-2 ${
-              errors.password ? "border-red-400" : "border-slate-200"
-            }`}
-          />
-          {errors.password && <p className="mt-1 text-xs text-red-500">{errors.password}</p>}
+        <div className="relative z-10 flex h-full flex-col items-center justify-center px-16 text-center">
+          <div className="login-float">
+            <div className="login-fade-in relative mx-auto flex h-56 w-56 items-center justify-center rounded-full bg-white/15 backdrop-blur-sm">
+              <div className="flex h-40 w-40 items-center justify-center rounded-full bg-white/90 shadow-soft">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/favicon.svg"
+                  alt=""
+                  className="h-16 w-16"
+                  aria-hidden
+                />
+              </div>
+            </div>
+          </div>
+
+          <h2 className="login-fade-in mt-10 max-w-sm text-2xl font-extrabold leading-snug text-white">
+            {t("loginVisualHeading")}
+          </h2>
+          <p
+            className="login-fade-in mt-3 max-w-xs text-sm text-white/80"
+            style={{ animationDelay: "120ms" }}
+          >
+            {t("loginVisualBody")}
+          </p>
+
+          <div
+            className="login-fade-in mt-9 flex items-center gap-6 text-white/90"
+            style={{ animationDelay: "200ms" }}
+          >
+            <div className="text-center">
+              <p className="text-xl font-extrabold">4.8★</p>
+              <p className="text-xs text-white/60">
+                {t("loginVisualStatRating")}
+              </p>
+            </div>
+            <div className="h-8 w-px bg-white/20" />
+            <div className="text-center">
+              <p className="text-xl font-extrabold">30d</p>
+              <p className="text-xs text-white/60">
+                {t("loginVisualStatBattery")}
+              </p>
+            </div>
+            <div className="h-8 w-px bg-white/20" />
+            <div className="text-center">
+              <p className="text-xl font-extrabold">40k+</p>
+              <p className="text-xs text-white/60">
+                {t("loginVisualStatCustomers")}
+              </p>
+            </div>
+          </div>
         </div>
-
-        {formError && <p className="text-sm text-red-500">{formError}</p>}
-
-        <button type="submit" disabled={loading} className="btn-primary w-full">
-          {loading ? t("loggingIn") : t("logIn")}
-        </button>
-      </form>
-
-      <p className="mt-4 text-center text-sm text-slate-500">
-        {t("noAccount")}{" "}
-        <Link href="/signup" className="nav-link font-semibold text-brand-blue">
-          {t("signUp")}
-        </Link>
-      </p>
+      </div>
     </div>
   );
 }

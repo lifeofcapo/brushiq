@@ -24,7 +24,7 @@ export default function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="mt-24 border-t border-slate-100 bg-slate-50">
+    <footer className="border-t border-slate-100 bg-slate-50">
       <NewsletterSignup />
 
       <div className="container-page grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-5">
@@ -91,10 +91,10 @@ export default function Footer() {
           </h3>
           <p className="mt-3 text-sm text-slate-500">
             <a
-              href="mailto:contact@getbrishiq.com"
+              href="mailto:contact@getbrushiq.com"
               className="hover:text-brand-blue"
             >
-              contact@getbrishiq.com
+              contact@getbrushiq.com
             </a>
           </p>
 

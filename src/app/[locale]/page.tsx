@@ -7,6 +7,22 @@ import ReviewsSection from "@/components/ReviewsSection";
 import FAQSection from "@/components/FAQSection";
 import { BASE_PRICE_CENTS } from "@/lib/products";
 
+const FAQ_IDS = [
+  "q1",
+  "q2",
+  "q3",
+  "q4",
+  "q5",
+  "q6",
+  "q7",
+  "q8",
+  "q9",
+  "q10",
+  "q11",
+  "q12",
+  "q13",
+] as const;
+
 export async function generateMetadata({
   params,
 }: {
@@ -32,7 +48,7 @@ export default async function HomePage({
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: ["q1", "q2", "q3", "q4", "q5"].map((id) => ({
+    mainEntity: FAQ_IDS.map((id) => ({
       "@type": "Question",
       name: t(`items.${id}.question`),
       acceptedAnswer: {
