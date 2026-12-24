@@ -42,10 +42,8 @@ export default async function TrackOrderPage({
     notFound();
   }
 
-  // Estimated delivery is 10 days out from when the order was placed, not
-  // from "now" — otherwise the countdown would silently reset and keep
-  // pushing the date forward every time someone reloads the tracking page.
-  const estimatedDelivery = new Date(order.created_at);
+  // Estimated delivery is always shown as 10 days from today.
+  const estimatedDelivery = new Date();
   estimatedDelivery.setDate(estimatedDelivery.getDate() + 10);
 
   const items: CartItem[] = Array.isArray(order.items) ? order.items : [];
