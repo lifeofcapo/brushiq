@@ -77,55 +77,63 @@
     }
   },
   "reviews": {
-    "heading": "Amado por miles de sonrisas",
-    "subheading": "Comentarios reales de clientes reales de BrushIQ.",
+    "verifiedBadge": "Comprador verificado",
+    "helpfulPrompt": "¿Te ha resultado útil esta opinión?",
+    "productHeading": "Opiniones de clientes",
+    "ratingSummary": "{rating} de 5 · {count} opiniones",
+    "noResults": "No hay opiniones en este periodo.",
+    "filter": {
+      "label": "Filtrar por",
+      "all": "Todo el periodo",
+      "last30": "Últimos 30 días",
+      "last3months": "Últimos 3 meses",
+      "last6months": "Últimos 6 meses"
+    },
+    "heading": "Miles de sonrisas satisfechas",
+    "subheading": "Opiniones reales de clientes reales de BrushIQ.",
     "items": {
       "r1": {
-        "text": "Mis dientes se sienten notablemente más limpios después de solo una semana. La batería realmente dura un mes.",
-        "author": "Roman M."
-      },
-      "r2": {
-        "text": "El estuche Pro con esterilización UV es un detalle muy agradable. Se siente premium y bien hecho.",
+        "text": "El estuche Pro con desinfección UV es un detalle fantástico. Tiene un acabado prémium y está muy bien fabricado.",
         "author": "Marco T."
       },
-      "r3": {
-        "text": "El envío fue rápido y el color que elegí se veía exactamente como en la vista previa.",
+      "r2": {
+        "text": "El envío fue rápido y el color que elegí era exactamente igual al de la vista previa.",
         "author": "Hana K."
       },
-      "r4": {
-        "text": "Compré el paquete familiar para todos en casa — excelente relación calidad-precio y a los niños les encantan los colores.",
+      "r3": {
+        "text": "Compré el pack familiar para todos en casa: excelente relación calidad-precio y a los niños les encantan los colores.",
         "author": "Katrin P."
       },
-      "r5": {
-        "text": "Cambié de un cepillo manual y sinceramente desearía haberlo hecho hace años. El estuche de viaje en modo Pro es brillante.",
+      "r4": {
+        "text": "Cambié mi cepillo manual por este y, sinceramente, ojalá lo hubiera hecho hace años. El estuche de viaje Pro es fantástico.",
         "author": "Priya S."
       },
-      "r6": {
-        "text": "Silencioso, cómodo de sujetar y la simplicidad sin aplicación es refrescante. Lo recomendaría a cualquiera.",
+      "r5": {
+        "text": "Silencioso, cómodo de sujetar y su sencillez sin aplicación es una maravilla. Se lo recomendaría a cualquiera.",
         "author": "Tom B."
       },
+      "r6": {
+        "text": "Este aparato es increíble, ¡de verdad recomiendo comprarlo! Por las mañanas no tengo mucho tiempo y me ahorra muchísimo tiempo cada día. ¡Me encanta!",
+        "author": "Luis P."
+      },
       "r7": {
-        "text": "esta cosa es increíble realmente recomiendo comprarla, no tengo mucho tiempo por las mañanas así que esto realmente me ahorra mucho tiempo por la mañana y simplemente me encanta",
-        "author": "TEN K."
+        "text": "Tiene buen aspecto y parece de alta calidad, aunque hay que tener en cuenta que las fibras son finas.",
+        "author": "Greg S."
       },
       "r8": {
-        "text": "Se ve bien y se siente de alta calidad, hay que tener en cuenta que las cerdas son finas.",
-        "author": "Avidan Z."
+        "text": "Excelente calidad y muy bien empaquetado. Viene cargado.",
+        "author": "johnnyk288"
       },
       "r9": {
-        "text": "Excelente calidad y bien empaquetado. Llega cargado.",
-        "author": "Campbell W."
-      },
-      "r10": {
-        "text": "Funciona pero no se puede cargar usando la base adjunta.",
+        "text": "Funciona, pero no se puede cargar utilizando la base incluida.",
         "author": "Ahmed A."
       },
-      "r11": {
-        "text": "Muy bueno, me encantó, vale cada centavo, llegó muy rápido.",
+      "r10": {
+        "text": "Está muy bien, me ha encantado. Vale cada céntimo y llegó rapidísimo.",
         "author": "Jorge Daniel M."
       },
-      "r12": {
-        "text": "Bien recibido en buenas condiciones.",
+      "r11": {
+        "text": "Recibido en buenas condiciones.",
         "author": "Flavio M."
       }
     }

@@ -77,54 +77,62 @@
     }
   },
   "reviews": {
-    "heading": "Amato da migliaia di sorrisi",
-    "subheading": "Feedback reali di veri clienti BrushIQ.",
+    "verifiedBadge": "Recensore verificato",
+    "helpfulPrompt": "Questa recensione è stata utile?",
+    "productHeading": "Recensioni dei clienti",
+    "ratingSummary": "{rating} su 5 · {count} recensioni",
+    "noResults": "Nessuna recensione in questo periodo.",
+    "filter": {
+      "label": "Filtra per",
+      "all": "Tutto il periodo",
+      "last30": "Ultimi 30 giorni",
+      "last3months": "Ultimi 3 mesi",
+      "last6months": "Ultimi 6 mesi"
+    },
+    "heading": "Migliaia di sorrisi soddisfatti",
+    "subheading": "Opinioni autentiche di veri clienti BrushIQ.",
     "items": {
       "r1": {
-        "text": "I miei denti si sentono sensibilmente più puliti dopo appena una settimana. La batteria dura davvero un mese.",
-        "author": "Roman M."
-      },
-      "r2": {
-        "text": "La custodia Pro con sanificazione UV è un tocco davvero piacevole. Sembra premium e ben fatta.",
+        "text": "La custodia Pro con sanificazione UV è un dettaglio davvero apprezzabile. Ha un aspetto premium ed è ben realizzata.",
         "author": "Marco T."
       },
-      "r3": {
+      "r2": {
         "text": "La spedizione è stata veloce e il colore che ho scelto era esattamente come nell'anteprima.",
         "author": "Hana K."
       },
-      "r4": {
-        "text": "Ho comprato il pacchetto famiglia per tutti a casa — ottimo rapporto qualità-prezzo e i bambini adorano i colori.",
+      "r3": {
+        "text": "Ho acquistato il pacchetto famiglia per tutti a casa: ottimo rapporto qualità-prezzo e i bambini adorano i colori.",
         "author": "Katrin P."
       },
-      "r5": {
-        "text": "Sono passato da uno spazzolino manuale e sinceramente vorrei averlo fatto anni fa. La custodia da viaggio in modalità Pro è brillante.",
+      "r4": {
+        "text": "Sono passata dallo spazzolino manuale e, sinceramente, avrei voluto farlo anni fa. La custodia da viaggio Pro è fantastica.",
         "author": "Priya S."
       },
-      "r6": {
-        "text": "Silenzioso, comodo da tenere in mano e la semplicità senza app è rinfrescante. Lo consiglierei a chiunque.",
+      "r5": {
+        "text": "Silenzioso, comodo da impugnare e la semplicità senza app è una piacevole sorpresa. Lo consiglierei a chiunque.",
         "author": "Tom B."
       },
+      "r6": {
+        "text": "Questo prodotto è fantastico, lo consiglio davvero! Al mattino ho poco tempo e mi fa risparmiare tantissimo tempo ogni giorno. Lo adoro!",
+        "author": "Luis P."
+      },
       "r7": {
-        "text": "questa cosa è fantastica consiglio davvero di comprarla, non ho molto tempo la mattina quindi questa cosa mi fa davvero risparmiare molto tempo la mattina e la adoro",
-        "author": "TEN K."
+        "text": "Ha un bell'aspetto e sembra di alta qualità, ma bisogna considerare che le fibre sono sottili.",
+        "author": "Greg S."
       },
       "r8": {
-        "text": "Ha un bell'aspetto e sembra di alta qualità, bisogna considerare che le setole sono sottili.",
-        "author": "Avidan Z."
+        "text": "Qualità eccellente e confezione curata. Arriva già carico.",
+        "author": "johnnyk288"
       },
       "r9": {
-        "text": "Qualità eccellente e ben imballato. Arriva carico.",
-        "author": "Campbell W."
-      },
-      "r10": {
-        "text": "Funziona ma non può essere caricato usando la base allegata.",
+        "text": "Funziona, ma non è possibile ricaricarlo utilizzando la base inclusa.",
         "author": "Ahmed A."
       },
-      "r11": {
-        "text": "Davvero bello, mi è piaciuto molto, vale ogni centesimo, arrivato molto veloce.",
+      "r10": {
+        "text": "Davvero ottimo, mi è piaciuto tantissimo! Vale ogni centesimo ed è arrivato molto velocemente.",
         "author": "Jorge Daniel M."
       },
-      "r12": {
+      "r11": {
         "text": "Ricevuto in buone condizioni.",
         "author": "Flavio M."
       }

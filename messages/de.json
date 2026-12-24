@@ -77,55 +77,63 @@
     }
   },
   "reviews": {
-    "heading": "Geliebt von tausenden Lächeln",
+    "verifiedBadge": "Verifizierter Rezensent",
+    "helpfulPrompt": "War diese Bewertung hilfreich?",
+    "productHeading": "Kundenbewertungen",
+    "ratingSummary": "{rating} von 5 · {count} Bewertungen",
+    "noResults": "Keine Bewertungen in diesem Zeitraum.",
+    "filter": {
+      "label": "Filtern nach",
+      "all": "Gesamter Zeitraum",
+      "last30": "Letzte 30 Tage",
+      "last3months": "Letzte 3 Monate",
+      "last6months": "Letzte 6 Monate"
+    },
+    "heading": "Tausende zufriedene Lächeln",
     "subheading": "Echtes Feedback von echten BrushIQ-Kunden.",
     "items": {
       "r1": {
-        "text": "Meine Zähne fühlen sich schon nach einer Woche spürbar sauberer an. Der Akku hält wirklich einen Monat.",
-        "author": "Roman M."
-      },
-      "r2": {
-        "text": "Das Pro-Etui mit UV-Desinfektion ist ein tolles Extra. Fühlt sich hochwertig und gut verarbeitet an.",
+        "text": "Das Pro-Etui mit UV-Desinfektion ist ein wirklich schönes Extra. Es fühlt sich hochwertig an und ist gut verarbeitet.",
         "author": "Marco T."
       },
-      "r3": {
-        "text": "Der Versand war schnell und die gewählte Farbe sah genau aus wie in der Vorschau.",
+      "r2": {
+        "text": "Der Versand war schnell und die Farbe, die ich ausgewählt habe, sah genauso aus wie in der Vorschau.",
         "author": "Hana K."
       },
-      "r4": {
-        "text": "Habe das Familienpaket für alle zu Hause gekauft — tolles Preis-Leistungs-Verhältnis und die Kinder lieben die Farben.",
+      "r3": {
+        "text": "Habe das Familienpaket für alle zu Hause gekauft – tolles Preis-Leistungs-Verhältnis und die Kinder lieben die Farben.",
         "author": "Katrin P."
       },
-      "r5": {
-        "text": "Von der Handzahnbürste umgestiegen und wünschte ehrlich, ich hätte es schon vor Jahren getan. Die Reisehülle im Pro-Modus ist genial.",
+      "r4": {
+        "text": "Ich bin von einer Handzahnbürste umgestiegen und wünschte ehrlich gesagt, ich hätte es schon vor Jahren getan. Das Reiseetui im Pro-Modus ist fantastisch.",
         "author": "Priya S."
       },
-      "r6": {
-        "text": "Leise, angenehm zu halten und die app-freie Einfachheit ist erfrischend. Würde ich jedem empfehlen.",
+      "r5": {
+        "text": "Leise, angenehm in der Hand und die Einfachheit ohne App ist erfrischend. Würde ich jedem empfehlen.",
         "author": "Tom B."
       },
+      "r6": {
+        "text": "Dieses Ding ist unglaublich, ich kann es wirklich nur empfehlen. Ich habe morgens nicht viel Zeit und es spart mir jeden Morgen so viel Zeit. Ich liebe es einfach!",
+        "author": "Luis P."
+      },
       "r7": {
-        "text": "das ding ist großartig ich kann es wirklich empfehlen es zu kaufen, ich habe morgens nicht viel zeit also spart mir dieses ding morgens wirklich viel zeit und ich liebe es einfach",
-        "author": "TEN K."
+        "text": "Sieht gut aus und fühlt sich hochwertig an. Man sollte allerdings bedenken, dass die Borsten dünn sind.",
+        "author": "Greg S."
       },
       "r8": {
-        "text": "Sieht gut aus und fühlt sich hochwertig an, man muss beachten, dass die Borsten dünn sind.",
-        "author": "Avidan Z."
+        "text": "Ausgezeichnete Qualität und gut verpackt. Wird bereits aufgeladen geliefert.",
+        "author": "johnnyk288"
       },
       "r9": {
-        "text": "Ausgezeichnete Qualität und gut verpackt. Kommt aufgeladen an.",
-        "author": "Campbell W."
-      },
-      "r10": {
-        "text": "Es funktioniert, kann aber nicht über die mitgelieferte Basis aufgeladen werden.",
+        "text": "Es funktioniert, kann aber nicht über die mitgelieferte Basisstation aufgeladen werden.",
         "author": "Ahmed A."
       },
-      "r11": {
-        "text": "Wirklich schön, ich liebe es, jeden Cent wert, kam wirklich schnell an.",
+      "r10": {
+        "text": "Wirklich toll, ich bin begeistert. Jeden Cent wert und sehr schnell angekommen.",
         "author": "Jorge Daniel M."
       },
-      "r12": {
-        "text": "Gut erhalten in gutem Zustand.",
+      "r11": {
+        "text": "In einwandfreiem Zustand erhalten.",
         "author": "Flavio M."
       }
     }

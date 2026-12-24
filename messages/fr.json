@@ -77,55 +77,63 @@
     }
   },
   "reviews": {
-    "heading": "Adoré par des milliers de sourires",
+    "verifiedBadge": "Acheteur vérifié",
+    "helpfulPrompt": "Cet avis vous a-t-il été utile ?",
+    "productHeading": "Avis clients",
+    "ratingSummary": "{rating} sur 5 · {count} avis",
+    "noResults": "Aucun avis pour cette période.",
+    "filter": {
+      "label": "Filtrer par",
+      "all": "Toute la période",
+      "last30": "30 derniers jours",
+      "last3months": "3 derniers mois",
+      "last6months": "6 derniers mois"
+    },
+    "heading": "Des milliers de sourires satisfaits",
     "subheading": "De vrais avis de vrais clients BrushIQ.",
     "items": {
       "r1": {
-        "text": "Mes dents semblent nettement plus propres après seulement une semaine. La batterie dure vraiment un mois.",
-        "author": "Roman M."
-      },
-      "r2": {
-        "text": "L'étui Pro avec désinfection UV est un détail très agréable. Il a un aspect haut de gamme et est bien fabriqué.",
+        "text": "L'étui Pro avec désinfection UV est un vrai plus. Il offre une sensation haut de gamme et est très bien fabriqué.",
         "author": "Marco T."
       },
-      "r3": {
-        "text": "La livraison a été rapide et la couleur choisie correspondait exactement à l'aperçu.",
+      "r2": {
+        "text": "La livraison a été rapide et la couleur que j'ai choisie était exactement comme sur l'aperçu.",
         "author": "Hana K."
       },
-      "r4": {
-        "text": "J'ai acheté le pack famille pour tout le monde à la maison — excellent rapport qualité-prix et les enfants adorent les couleurs.",
+      "r3": {
+        "text": "J'ai acheté le pack familial pour toute la maison : excellent rapport qualité-prix et les enfants adorent les couleurs.",
         "author": "Katrin P."
       },
-      "r5": {
-        "text": "Je suis passé d'une brosse manuelle et honnêtement j'aurais aimé le faire il y a des années. L'étui de voyage en mode Pro est brillant.",
+      "r4": {
+        "text": "Je suis passée d'une brosse manuelle à celle-ci et, honnêtement, j'aurais dû le faire il y a des années. L'étui de voyage Pro est génial.",
         "author": "Priya S."
       },
-      "r6": {
-        "text": "Silencieuse, confortable à tenir et la simplicité sans application est rafraîchissante. Je la recommanderais à tout le monde.",
+      "r5": {
+        "text": "Silencieuse, agréable à tenir en main et sa simplicité sans application est vraiment appréciable. Je la recommande à tout le monde.",
         "author": "Tom B."
       },
+      "r6": {
+        "text": "Cet appareil est incroyable, je recommande vraiment de l'acheter ! Je n'ai pas beaucoup de temps le matin et il m'en fait gagner énormément chaque jour. Je l'adore !",
+        "author": "Luis P."
+      },
       "r7": {
-        "text": "ce truc est incroyable je recommande vraiment de l'acheter, je n'ai pas beaucoup de temps le matin donc ce truc me fait vraiment gagner beaucoup de temps le matin et je l'adore",
-        "author": "TEN K."
+        "text": "Elle est jolie et semble de bonne qualité, mais il faut tenir compte du fait que les fibres sont fines.",
+        "author": "Greg S."
       },
       "r8": {
-        "text": "Bon aspect et sensation de haute qualité, il faut tenir compte du fait que les fibres sont fines.",
-        "author": "Avidan Z."
+        "text": "Excellente qualité et très bien emballée. Elle est livrée déjà chargée.",
+        "author": "johnnyk288"
       },
       "r9": {
-        "text": "Excellente qualité et bien emballé. Arrive chargé.",
-        "author": "Campbell W."
-      },
-      "r10": {
-        "text": "Ça fonctionne mais impossible de le charger en utilisant la base fournie.",
+        "text": "Elle fonctionne, mais ne peut pas être rechargée à l'aide de la base fournie.",
         "author": "Ahmed A."
       },
-      "r11": {
-        "text": "Vraiment sympa, j'ai adoré, ça vaut chaque centime, arrivé vraiment vite.",
+      "r10": {
+        "text": "Vraiment géniale, j'ai adoré ! Elle vaut chaque centime et est arrivée très rapidement.",
         "author": "Jorge Daniel M."
       },
-      "r12": {
-        "text": "Bien reçu en bon état.",
+      "r11": {
+        "text": "Bien reçu et en bon état.",
         "author": "Flavio M."
       }
     }

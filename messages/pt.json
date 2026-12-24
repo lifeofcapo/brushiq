@@ -77,55 +77,63 @@
     }
   },
   "reviews": {
-    "heading": "Amado por milhares de sorrisos",
-    "subheading": "Feedback real de clientes reais da BrushIQ.",
+    "verifiedBadge": "Comprador verificado",
+    "helpfulPrompt": "Esta avaliação foi útil?",
+    "productHeading": "Avaliações de clientes",
+    "ratingSummary": "{rating} de 5 · {count} avaliações",
+    "noResults": "Não há avaliações neste período.",
+    "filter": {
+      "label": "Filtrar por",
+      "all": "Todo o período",
+      "last30": "Últimos 30 dias",
+      "last3months": "Últimos 3 meses",
+      "last6months": "Últimos 6 meses"
+    },
+    "heading": "Milhares de sorrisos satisfeitos",
+    "subheading": "Opiniões reais de clientes reais da BrushIQ.",
     "items": {
       "r1": {
-        "text": "Meus dentes parecem visivelmente mais limpos depois de apenas uma semana. A bateria realmente dura um mês.",
-        "author": "Roman M."
-      },
-      "r2": {
-        "text": "O estojo Pro com esterilização UV é um detalhe muito agradável. Parece premium e bem feito.",
+        "text": "O estojo Pro com higienização UV é um detalhe fantástico. Tem um toque premium e é muito bem construído.",
         "author": "Marco T."
       },
-      "r3": {
-        "text": "O envio foi rápido e a cor que escolhi ficou exatamente como na prévia.",
+      "r2": {
+        "text": "O envio foi rápido e a cor que escolhi era exatamente igual à da pré-visualização.",
         "author": "Hana K."
       },
-      "r4": {
-        "text": "Comprei o pacote familiar para todos em casa — ótimo custo-benefício e as crianças adoram as cores.",
+      "r3": {
+        "text": "Comprei o pacote familiar para todos lá em casa — excelente relação qualidade-preço e as crianças adoram as cores.",
         "author": "Katrin P."
       },
-      "r5": {
-        "text": "Troquei a escova manual e, sinceramente, queria ter feito isso há anos. A bolsa de viagem do modo Pro é brilhante.",
+      "r4": {
+        "text": "Troquei a escova manual por esta e, sinceramente, gostaria de o ter feito há anos. O estojo de viagem Pro é fantástico.",
         "author": "Priya S."
       },
-      "r6": {
-        "text": "Silenciosa, confortável de segurar e a simplicidade sem aplicativo é revigorante. Recomendo a qualquer pessoa.",
+      "r5": {
+        "text": "Silenciosa, confortável de segurar e a simplicidade sem aplicação é refrescante. Recomendo a qualquer pessoa.",
         "author": "Tom B."
       },
+      "r6": {
+        "text": "Isto é incrível, recomendo mesmo a compra! Não tenho muito tempo de manhã e esta escova poupa-me imenso tempo todas as manhãs. Adoro-a!",
+        "author": "Luis P."
+      },
       "r7": {
-        "text": "essa coisa é incrível eu realmente recomendo comprar, não tenho muito tempo de manhã então essa coisa realmente me poupa muito tempo de manhã e eu simplesmente amo",
-        "author": "TEN K."
+        "text": "Tem bom aspeto e parece ser de alta qualidade, mas é preciso ter em conta que as fibras são finas.",
+        "author": "Greg S."
       },
       "r8": {
-        "text": "Parece bom e tem alta qualidade, é preciso considerar que as cerdas são finas.",
-        "author": "Avidan Z."
+        "text": "Excelente qualidade e muito bem embalada. Já vem carregada.",
+        "author": "johnnyk288"
       },
       "r9": {
-        "text": "Excelente qualidade e bem embalado. Vem carregado.",
-        "author": "Campbell W."
-      },
-      "r10": {
-        "text": "Funciona, mas não pode ser carregado usando a base acoplada.",
+        "text": "Funciona, mas não pode ser carregada através da base incluída.",
         "author": "Ahmed A."
       },
-      "r11": {
-        "text": "Muito bom, eu amei, vale cada centavo, chegou muito rápido.",
+      "r10": {
+        "text": "Muito boa, adorei! Vale cada cêntimo e chegou muito rapidamente.",
         "author": "Jorge Daniel M."
       },
-      "r12": {
-        "text": "Bem recebido em boas condições.",
+      "r11": {
+        "text": "Recebido em boas condições.",
         "author": "Flavio M."
       }
     }

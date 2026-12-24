@@ -77,55 +77,63 @@
     }
   },
   "reviews": {
-    "heading": "Uwielbiany przez tysiące uśmiechów",
+    "verifiedBadge": "Zweryfikowany recenzent",
+    "helpfulPrompt": "Czy ta opinia była pomocna?",
+    "productHeading": "Opinie klientów",
+    "ratingSummary": "{rating} z 5 · {count} opinii",
+    "noResults": "Brak opinii w tym okresie.",
+    "filter": {
+      "label": "Filtruj według",
+      "all": "Cały okres",
+      "last30": "Ostatnie 30 dni",
+      "last3months": "Ostatnie 3 miesiące",
+      "last6months": "Ostatnie 6 miesięcy"
+    },
+    "heading": "Tysiące zadowolonych uśmiechów",
     "subheading": "Prawdziwe opinie prawdziwych klientów BrushIQ.",
     "items": {
       "r1": {
-        "text": "Moje zęby są zauważalnie czystsze już po tygodniu. Bateria naprawdę wytrzymuje miesiąc.",
-        "author": "Roman M."
-      },
-      "r2": {
-        "text": "Etui Pro z dezynfekcją UV to świetny dodatek. Wygląda i sprawia wrażenie premium, dobrze wykonane.",
+        "text": "Etui Pro z funkcją dezynfekcji UV to świetny dodatek. Wygląda i sprawia wrażenie produktu premium, jest solidnie wykonane.",
         "author": "Marco T."
       },
-      "r3": {
-        "text": "Wysyłka była szybka, a wybrany kolor wyglądał dokładnie tak jak na podglądzie.",
+      "r2": {
+        "text": "Wysyłka była szybka, a wybrany przeze mnie kolor wyglądał dokładnie tak jak na podglądzie.",
         "author": "Hana K."
       },
-      "r4": {
-        "text": "Kupiłem zestaw rodzinny dla wszystkich w domu — świetna wartość i dzieci uwielbiają kolory.",
+      "r3": {
+        "text": "Kupiłem zestaw rodzinny dla wszystkich domowników — świetny stosunek jakości do ceny, a dzieci uwielbiają kolory.",
         "author": "Katrin P."
       },
-      "r5": {
-        "text": "Przesiadłem się ze szczoteczki manualnej i szczerze żałuję, że nie zrobiłem tego lata temu. Etui podróżne w trybie Pro jest genialne.",
+      "r4": {
+        "text": "Przesiadłam się ze zwykłej szczoteczki i szczerze żałuję, że nie zrobiłam tego lata temu. Etui podróżne Pro jest rewelacyjne.",
         "author": "Priya S."
       },
-      "r6": {
-        "text": "Cicha, wygodna w trzymaniu, a prostota bez aplikacji jest odświeżająca. Poleciłbym każdemu.",
+      "r5": {
+        "text": "Cicha, wygodna w trzymaniu, a prostota bez aplikacji to miła odmiana. Polecam każdemu.",
         "author": "Tom B."
       },
+      "r6": {
+        "text": "To urządzenie jest niesamowite, naprawdę polecam zakup! Rano nie mam zbyt wiele czasu, a ta szczoteczka pozwala mi zaoszczędzić mnóstwo czasu każdego dnia. Po prostu ją uwielbiam!",
+        "author": "Luis P."
+      },
       "r7": {
-        "text": "ta rzecz jest niesamowita naprawdę polecam kupić, nie mam dużo czasu rano więc ta rzecz naprawdę oszczędza mi dużo czasu rano i po prostu ją uwielbiam",
-        "author": "TEN K."
+        "text": "Dobrze wygląda i sprawia wrażenie wysokiej jakości, ale trzeba wziąć pod uwagę, że włókna są cienkie.",
+        "author": "Greg S."
       },
       "r8": {
-        "text": "Wygląda dobrze i sprawia wrażenie wysokiej jakości, trzeba wziąć pod uwagę, że włókna są cienkie.",
-        "author": "Avidan Z."
+        "text": "Doskonała jakość i staranne opakowanie. Szczoteczka jest już naładowana.",
+        "author": "johnnyk288"
       },
       "r9": {
-        "text": "Doskonała jakość i dobrze zapakowane. Przychodzi naładowane.",
-        "author": "Campbell W."
-      },
-      "r10": {
-        "text": "Działa, ale nie można go ładować za pomocą dołączonej podstawy.",
+        "text": "Działa, ale nie można jej ładować za pomocą dołączonej podstawki.",
         "author": "Ahmed A."
       },
-      "r11": {
-        "text": "Naprawdę fajne, pokochałem to, warte każdej złotówki, przyszło naprawdę szybko.",
+      "r10": {
+        "text": "Naprawdę świetna, bardzo mi się podoba! Warta każdej złotówki i dotarła bardzo szybko.",
         "author": "Jorge Daniel M."
       },
-      "r12": {
-        "text": "Odebrane w dobrym stanie.",
+      "r11": {
+        "text": "Otrzymano w dobrym stanie.",
         "author": "Flavio M."
       }
     }
