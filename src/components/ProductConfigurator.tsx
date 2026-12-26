@@ -1,5 +1,4 @@
 "use client";
-
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { useRouter } from "@/i18n/navigation";
@@ -10,9 +9,7 @@ import type { ProductSelection } from "@/types";
 import ProductGallery from "./ProductGallery";
 import Reveal from "./Reveal";
 import LaunchOfferBadge from "./LaunchOfferBadge";
-
 const SPEC_IDS = ["s1", "s2", "s3", "s4"] as const;
-
 export default function ProductConfigurator({
   locale,
   initialSelection = defaultSelection,
@@ -28,7 +25,6 @@ export default function ProductConfigurator({
   const [selection, setSelection] =
     useState<ProductSelection>(initialSelection);
   const [added, setAdded] = useState(false);
-
   function update<K extends keyof ProductSelection>(
     key: K,
     value: ProductSelection[K],
@@ -36,17 +32,14 @@ export default function ProductConfigurator({
     setSelection((prev) => ({ ...prev, [key]: value }));
     setAdded(false);
   }
-
   function handleAddToCart() {
     addItem(selection, 1);
     setAdded(true);
   }
-
   function handleStickyAddToCart() {
     addItem(selection, 1);
     router.push("/cart");
   }
-
   return (
     <section id="product" className="container-page py-10 lg:py-16">
       <div className="grid gap-10 lg:grid-cols-[1.15fr_1fr] lg:gap-16">
@@ -64,12 +57,10 @@ export default function ProductConfigurator({
               {t("title")}
             </h1>
             <p className="mt-4 text-base text-slate-600">{t("description")}</p>
-
             <div className="mt-8">
               <LaunchOfferBadge locale={locale} />
             </div>
           </Reveal>
-
           {!lockColor && (
             <Reveal delayMs={80} className="mt-8">
               <fieldset>
@@ -110,7 +101,6 @@ export default function ProductConfigurator({
               </fieldset>
             </Reveal>
           )}
-
           <Reveal
             delayMs={140}
             className="mt-10 flex flex-col gap-3 sm:flex-row"
@@ -123,7 +113,6 @@ export default function ProductConfigurator({
               {added ? t("added") : t("addToCart")}
             </button>
           </Reveal>
-
           <Reveal delayMs={180}>
             <ul className="mt-8 grid grid-cols-2 gap-3 text-sm text-slate-600">
               <li className="flex items-center gap-2">
@@ -140,7 +129,6 @@ export default function ProductConfigurator({
               </li>
             </ul>
           </Reveal>
-
           <Reveal delayMs={0} className="mt-14 border-t border-slate-100 pt-10">
             <h2 className="text-xl font-bold text-slate-900">
               {t("detailedHeading")}
@@ -150,7 +138,6 @@ export default function ProductConfigurator({
               <p>{t("detailedParagraphs.p2")}</p>
             </div>
           </Reveal>
-
           <Reveal className="mt-10 border-t border-slate-100 pt-10">
             <h2 className="text-xl font-bold text-slate-900">
               {t("specsHeading")}
@@ -171,7 +158,6 @@ export default function ProductConfigurator({
           </Reveal>
         </div>
       </div>
-
       <div
         className="fixed inset-x-0 bottom-0 z-40 border-t border-slate-100 bg-white/95 px-4 pb-[max(env(safe-area-inset-bottom),0.75rem)] pt-3 shadow-[0_-4px_16px_rgba(15,23,42,0.08)] backdrop-blur md:hidden"
         role="region"

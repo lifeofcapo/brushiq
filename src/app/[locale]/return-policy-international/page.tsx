@@ -1,9 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import LegalPageLayout from "@/components/LegalPageLayout";
-
 const SECTION_IDS = ["s1", "s2", "s3"] as const;
-
 export async function generateMetadata({
   params,
 }: {
@@ -16,7 +14,6 @@ export async function generateMetadata({
   });
   return { title: t("title"), description: t("intro") };
 }
-
 export default async function Page({
   params,
 }: {
@@ -28,7 +25,6 @@ export default async function Page({
     locale,
     namespace: "returnPolicyInternational",
   });
-
   return (
     <LegalPageLayout
       title={t("title")}

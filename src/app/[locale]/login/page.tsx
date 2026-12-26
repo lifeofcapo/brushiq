@@ -1,6 +1,5 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import LoginForm from "@/components/LoginForm";
-
 export async function generateMetadata({
   params,
 }: {
@@ -10,7 +9,6 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: "auth" });
   return { title: t("loginHeading"), robots: { index: false, follow: false } };
 }
-
 export default async function LoginPage({
   params,
 }: {

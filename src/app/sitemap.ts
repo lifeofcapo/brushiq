@@ -3,7 +3,6 @@ import { locales } from "@/i18n/routing";
 import type { Locale } from "@/i18n/routing";
 import { catalog, productPath } from "@/lib/products";
 import { accessories, accessoryPath } from "@/lib/accessories";
-
 const staticRoutes = [
   "",
   "/products",
@@ -17,10 +16,8 @@ const staticRoutes = [
   "/return-policy",
   "/return-policy-international",
 ];
-
 export default function sitemap(): MetadataRoute.Sitemap {
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://getbrushiq.com";
-
   const staticEntries: MetadataRoute.Sitemap = staticRoutes.flatMap((route) =>
     locales.map((locale) => ({
       url: `${siteUrl}/${locale}${route}`,
@@ -34,7 +31,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       },
     })),
   );
-
   const productEntries: MetadataRoute.Sitemap = catalog.flatMap((entry) =>
     locales.map((locale) => ({
       url: `${siteUrl}/${locale}${productPath(locale as Locale, entry)}`,
@@ -51,7 +47,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       },
     })),
   );
-
   const accessoryEntries: MetadataRoute.Sitemap = accessories.flatMap((entry) =>
     locales.map((locale) => ({
       url: `${siteUrl}/${locale}${accessoryPath(locale as Locale, entry)}`,
@@ -68,6 +63,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
       },
     })),
   );
-
   return [...staticEntries, ...productEntries, ...accessoryEntries];
 }

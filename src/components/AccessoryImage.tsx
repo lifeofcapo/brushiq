@@ -1,7 +1,5 @@
 "use client";
-
 import { useState } from "react";
-
 export default function AccessoryImage({
   imageKey,
   alt,
@@ -12,7 +10,6 @@ export default function AccessoryImage({
   className?: string;
 }) {
   const [broken, setBroken] = useState(false);
-
   return (
     <div
       className={`relative flex items-center justify-center overflow-hidden rounded-xl2 bg-gradient-to-br from-brand-sky/20 to-brand-blue/10 ${className}`}

@@ -16,7 +16,6 @@ export default function LegalPageLayout({
       </h1>
       <p className="mt-2 text-sm text-slate-400">{lastUpdated}</p>
       <p className="mx-auto mt-6 max-w-2xl text-slate-600">{intro}</p>
-
       <div className="mt-12 space-y-10 text-left">
         {sections.map((section, index) => (
           <section

@@ -1,14 +1,11 @@
 "use client";
-
 import { useState } from "react";
 import { useTranslations, useLocale } from "next-intl";
 import { useRouter, Link } from "@/i18n/navigation";
 import { supabase } from "@/lib/supabase";
-
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 // Basic password policy: at least 8 characters, one letter and one number.
 const PASSWORD_RE = /^(?=.*[A-Za-z])(?=.*\d).{8,}$/;
-
 // Tells the browser "please offer to save this password" explicitly, on
 // top of the native autocomplete attributes on the form fields below. Chrome
 // and Edge support the Credential Management API; browsers that don't will
@@ -30,7 +27,6 @@ async function offerToSaveCredential(email: string, password: string) {
     // and rely entirely on detecting the real form submission instead.
   }
 }
-
 function passwordStrength(password: string): 0 | 1 | 2 | 3 {
   if (!password) return 0;
   let score = 0;
@@ -39,7 +35,6 @@ function passwordStrength(password: string): 0 | 1 | 2 | 3 {
   if (password.length >= 12 && /[^A-Za-z0-9]/.test(password)) score++;
   return Math.min(score, 3) as 0 | 1 | 2 | 3;
 }
-
 export default function SignupForm() {
   const t = useTranslations("auth");
   const locale = useLocale();
@@ -54,19 +49,15 @@ export default function SignupForm() {
   const [formError, setFormError] = useState<string | null>(null);
   const [checkEmail, setCheckEmail] = useState(false);
   const [focused, setFocused] = useState<"email" | "password" | null>(null);
-
   const strength = passwordStrength(password);
-
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setFormError(null);
-
     const nextErrors: { email?: string; password?: string } = {};
     if (!EMAIL_RE.test(email.trim())) nextErrors.email = t("invalidEmail");
     if (!PASSWORD_RE.test(password)) nextErrors.password = t("invalidPassword");
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length > 0) return;
-
     setLoading(true);
     const { data, error } = await supabase.auth.signUp({
       email: email.trim(),
@@ -76,14 +67,11 @@ export default function SignupForm() {
       },
     });
     setLoading(false);
-
     if (error) {
       setFormError(error.message);
       return;
     }
-
     await offerToSaveCredential(email.trim(), password);
-
     if (data.session) {
       router.push("/account");
     } else {
@@ -92,7 +80,6 @@ export default function SignupForm() {
       setCheckEmail(true);
     }
   }
-
   if (checkEmail) {
     return (
       <div
@@ -131,7 +118,6 @@ export default function SignupForm() {
       </div>
     );
   }
-
   return (
     <div
       className="login-page-shell relative isolate flex flex-col items-stretch bg-white lg:flex-row"
@@ -155,7 +141,6 @@ export default function SignupForm() {
                 BrushIQ
               </span>
             </div>
-
             <h1 className="mt-8 text-3xl font-extrabold tracking-tight text-slate-900">
               {t("signupHeading")}
             </h1>
@@ -163,7 +148,6 @@ export default function SignupForm() {
               {t("signupSubheading")}
             </p>
           </div>
-
           <form
             onSubmit={handleSubmit}
             className="login-fade-in mt-9 space-y-5"
@@ -196,7 +180,6 @@ export default function SignupForm() {
                 {errors.email}
               </p>
             )}
-
             <div>
               <div
                 className={`login-field ${focused === "password" ? "is-focused" : ""} ${
@@ -271,7 +254,6 @@ export default function SignupForm() {
                   </button>
                 </div>
               </div>
-
               {password && (
                 <div className="mt-2 flex gap-1.5" aria-hidden>
                   {[0, 1, 2].map((i) => (
@@ -290,7 +272,6 @@ export default function SignupForm() {
                   ))}
                 </div>
               )}
-
               {errors.password ? (
                 <p className="mt-1.5 text-xs font-medium text-red-500">
                   {errors.password}
@@ -301,13 +282,11 @@ export default function SignupForm() {
                 </p>
               )}
             </div>
-
             {formError && (
               <p className="rounded-lg bg-red-50 px-3 py-2 text-sm text-red-600">
                 {formError}
               </p>
             )}
-
             <button
               type="submit"
               disabled={loading}
@@ -325,7 +304,6 @@ export default function SignupForm() {
               )}
             </button>
           </form>
-
           <p
             className="login-fade-in mt-5 text-center text-sm text-slate-500"
             style={{ animationDelay: "150ms" }}
@@ -340,16 +318,13 @@ export default function SignupForm() {
           </p>
         </div>
       </div>
-
       {/* ---------- Right: visual panel ---------- */}
       <div className="login-visual-panel relative hidden flex-1 overflow-hidden lg:block">
         <div className="login-visual-bg absolute inset-0" />
-
         {/* floating blobs */}
         <div className="login-blob login-blob-a" />
         <div className="login-blob login-blob-b" />
         <div className="login-blob login-blob-c" />
-
         {/* floating bubble particles */}
         <div className="pointer-events-none absolute inset-0">
           {Array.from({ length: 14 }).map((_, i) => (
@@ -366,7 +341,6 @@ export default function SignupForm() {
             />
           ))}
         </div>
-
         <div className="relative z-10 flex h-full flex-col items-center justify-center px-16 text-center">
           <div className="login-float">
             <div className="login-fade-in relative mx-auto flex h-56 w-56 items-center justify-center rounded-full bg-white/15 backdrop-blur-sm">
@@ -381,7 +355,6 @@ export default function SignupForm() {
               </div>
             </div>
           </div>
-
           <h2 className="login-fade-in mt-10 max-w-sm text-2xl font-extrabold leading-snug text-white">
             {t("signupVisualHeading")}
           </h2>
@@ -391,7 +364,6 @@ export default function SignupForm() {
           >
             {t("signupVisualBody")}
           </p>
-
           <div
             className="login-fade-in mt-9 flex items-center gap-6 text-white/90"
             style={{ animationDelay: "200ms" }}

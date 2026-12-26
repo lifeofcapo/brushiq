@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import CartView from "@/components/CartView";
-
 export async function generateMetadata({
   params,
 }: {
@@ -11,7 +10,6 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: "cart" });
   return { title: t("heading"), robots: { index: false, follow: true } };
 }
-
 export default async function CartPage({
   params,
 }: {

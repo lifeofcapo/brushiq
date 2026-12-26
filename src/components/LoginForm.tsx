@@ -1,12 +1,9 @@
 "use client";
-
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { useRouter, Link } from "@/i18n/navigation";
 import { supabase } from "@/lib/supabase";
-
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
 async function offerToSaveCredential(email: string, password: string) {
   try {
     if ("PasswordCredential" in window && navigator.credentials) {
@@ -23,7 +20,6 @@ async function offerToSaveCredential(email: string, password: string) {
     // Non-fatal — see SignupForm.tsx for details.
   }
 }
-
 export default function LoginForm() {
   const t = useTranslations("auth");
   const router = useRouter();
@@ -36,33 +32,27 @@ export default function LoginForm() {
   const [loading, setLoading] = useState(false);
   const [formError, setFormError] = useState<string | null>(null);
   const [focused, setFocused] = useState<"email" | "password" | null>(null);
-
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setFormError(null);
-
     const nextErrors: { email?: string; password?: string } = {};
     if (!EMAIL_RE.test(email.trim())) nextErrors.email = t("invalidEmail");
     if (!password) nextErrors.password = t("required");
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length > 0) return;
-
     setLoading(true);
     const { error } = await supabase.auth.signInWithPassword({
       email: email.trim(),
       password,
     });
     setLoading(false);
-
     if (error) {
       setFormError(t("invalidCredentials"));
       return;
     }
-
     await offerToSaveCredential(email.trim(), password);
     router.push("/account");
   }
-
   return (
     <div
       className="login-page-shell relative isolate flex flex-col items-stretch bg-white lg:flex-row"
@@ -86,7 +76,6 @@ export default function LoginForm() {
                 BrushIQ
               </span>
             </div>
-
             <h1 className="mt-8 text-3xl font-extrabold tracking-tight text-slate-900">
               {t("loginHeading")}
             </h1>
@@ -100,7 +89,6 @@ export default function LoginForm() {
               </Link>
             </p>
           </div>
-
           <form
             onSubmit={handleSubmit}
             className="login-fade-in mt-9 space-y-5"
@@ -133,7 +121,6 @@ export default function LoginForm() {
                 {errors.email}
               </p>
             )}
-
             <div
               className={`login-field ${focused === "password" ? "is-focused" : ""} ${
                 errors.password ? "is-error" : ""
@@ -210,13 +197,11 @@ export default function LoginForm() {
                 {errors.password}
               </p>
             )}
-
             {formError && (
               <p className="rounded-lg bg-red-50 px-3 py-2 text-sm text-red-600">
                 {formError}
               </p>
             )}
-
             <button
               type="submit"
               disabled={loading}
@@ -236,16 +221,13 @@ export default function LoginForm() {
           </form>
         </div>
       </div>
-
       {/* ---------- Right: visual panel ---------- */}
       <div className="login-visual-panel relative hidden flex-1 overflow-hidden lg:block">
         <div className="login-visual-bg absolute inset-0" />
-
         {/* floating blobs */}
         <div className="login-blob login-blob-a" />
         <div className="login-blob login-blob-b" />
         <div className="login-blob login-blob-c" />
-
         {/* floating bubble particles */}
         <div className="pointer-events-none absolute inset-0">
           {Array.from({ length: 14 }).map((_, i) => (
@@ -262,7 +244,6 @@ export default function LoginForm() {
             />
           ))}
         </div>
-
         <div className="relative z-10 flex h-full flex-col items-center justify-center px-16 text-center">
           <div className="login-float">
             <div className="login-fade-in relative mx-auto flex h-56 w-56 items-center justify-center rounded-full bg-white/15 backdrop-blur-sm">
@@ -277,7 +258,6 @@ export default function LoginForm() {
               </div>
             </div>
           </div>
-
           <h2 className="login-fade-in mt-10 max-w-sm text-2xl font-extrabold leading-snug text-white">
             {t("loginVisualHeading")}
           </h2>
@@ -287,7 +267,6 @@ export default function LoginForm() {
           >
             {t("loginVisualBody")}
           </p>
-
           <div
             className="login-fade-in mt-9 flex items-center gap-6 text-white/90"
             style={{ animationDelay: "200ms" }}

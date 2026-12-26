@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-
 const BENEFIT_IDS = ["b1", "b2", "b3"] as const;
-
 export async function generateMetadata({
   params,
 }: {
@@ -12,7 +10,6 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: "partnerWithUs" });
   return { title: t("title"), description: t("intro") };
 }
-
 export default async function PartnerWithUsPage({
   params,
 }: {
@@ -21,7 +18,6 @@ export default async function PartnerWithUsPage({
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "partnerWithUs" });
-
   return (
     <div className="container-page max-w-3xl py-14">
       <p className="text-sm font-semibold uppercase tracking-wide text-brand-blue">
@@ -31,7 +27,6 @@ export default async function PartnerWithUsPage({
         {t("title")}
       </h1>
       <p className="mt-4 text-lg text-slate-600">{t("intro")}</p>
-
       <div className="mt-10 grid gap-6 sm:grid-cols-3">
         {BENEFIT_IDS.map((id) => (
           <div key={id} className="card">
@@ -44,7 +39,6 @@ export default async function PartnerWithUsPage({
           </div>
         ))}
       </div>
-
       <div className="mt-10 card">
         <h2 className="text-lg font-bold text-slate-900">{t("ctaHeading")}</h2>
         <p className="mt-2 text-sm text-slate-600">{t("ctaBody")}</p>

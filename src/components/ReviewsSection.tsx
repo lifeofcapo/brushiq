@@ -1,9 +1,7 @@
 "use client";
-
 import { useTranslations } from "next-intl";
 import { useState } from "react";
 import Reveal from "./Reveal";
-
 const REVIEW_IDS = [
   "r1",
   "r2",
@@ -30,7 +28,6 @@ const RATINGS: Record<(typeof REVIEW_IDS)[number], number> = {
   r10: 5,
   r11: 5,
 };
-
 function Stars({ count }: { count: number }) {
   return (
     <div className="flex gap-0.5 text-brand-blue" aria-hidden>
@@ -48,7 +45,6 @@ function Stars({ count }: { count: number }) {
     </div>
   );
 }
-
 /**
  * Big photo on top (customer selfie / product-in-use shot). Until a real
  * file is placed at /public/images/reviews/{id}.webp this area shows a
@@ -58,7 +54,6 @@ function Stars({ count }: { count: number }) {
 function ReviewPhoto({ id, name }: { id: string; name: string }) {
   const [broken, setBroken] = useState(false);
   const initial = name.trim().charAt(0).toUpperCase() || "B";
-
   return (
     <div className="relative aspect-[4/3] w-full overflow-hidden bg-gradient-to-br from-brand-sky/25 to-brand-blue/15">
       {!broken ? (
@@ -81,11 +76,9 @@ function ReviewPhoto({ id, name }: { id: string; name: string }) {
     </div>
   );
 }
-
 function ReviewCard({ id }: { id: (typeof REVIEW_IDS)[number] }) {
   const t = useTranslations("reviews");
   const author = t(`items.${id}.author`);
-
   return (
     <div className="flex w-[280px] shrink-0 flex-col overflow-hidden rounded-xl2 border border-slate-100 bg-white shadow-sm sm:w-[320px]">
       <ReviewPhoto id={id} name={author} />
@@ -101,12 +94,10 @@ function ReviewCard({ id }: { id: (typeof REVIEW_IDS)[number] }) {
     </div>
   );
 }
-
 export default function ReviewsSection() {
   const t = useTranslations("reviews");
   // Rendered twice back-to-back so the marquee can loop seamlessly at -50%.
   const loopedIds = [...REVIEW_IDS, ...REVIEW_IDS];
-
   return (
     <section id="reviews" className="overflow-hidden bg-slate-50 py-20">
       <div className="container-page">
@@ -117,7 +108,6 @@ export default function ReviewsSection() {
           <p className="mt-2 text-slate-600">{t("subheading")}</p>
         </Reveal>
       </div>
-
       <Reveal delayMs={100}>
         <div className="marquee-wrapper relative mt-10 w-full [mask-image:linear-gradient(to_right,transparent,black_5%,black_95%,transparent)]">
           <div className="marquee-track flex w-max gap-6 px-4">

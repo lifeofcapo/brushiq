@@ -1,10 +1,8 @@
 "use client";
-
 import { useTranslations } from "next-intl";
 import { useState } from "react";
 import clsx from "clsx";
 import Reveal from "./Reveal";
-
 const FAQ_IDS = [
   "q1",
   "q2",
@@ -20,11 +18,9 @@ const FAQ_IDS = [
   "q12",
   "q13",
 ] as const;
-
 export default function FAQSection() {
   const t = useTranslations("faq");
   const [open, setOpen] = useState<string | null>("q1");
-
   return (
     <section id="faq" className="py-20">
       <div className="container-page max-w-3xl">
@@ -34,7 +30,6 @@ export default function FAQSection() {
           </h2>
           <p className="mt-2 text-slate-600">{t("subheading")}</p>
         </Reveal>
-
         <Reveal
           delayMs={100}
           className="mt-10 divide-y divide-slate-100 rounded-xl2 border border-slate-100"

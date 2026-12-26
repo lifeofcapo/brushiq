@@ -1,5 +1,4 @@
 "use client";
-
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { useRouter } from "@/i18n/navigation";
@@ -7,14 +6,12 @@ import { useCartStore } from "@/lib/cart-store";
 import type { AccessoryEntry } from "@/lib/accessories";
 import AccessoryImage from "./AccessoryImage";
 import Reveal from "./Reveal";
-
 function formatPrice(cents: number, locale: string) {
   return new Intl.NumberFormat(locale, {
     style: "currency",
     currency: "USD",
   }).format(cents / 100);
 }
-
 export default function AccessoryConfigurator({
   locale,
   entry,
@@ -26,21 +23,17 @@ export default function AccessoryConfigurator({
   const router = useRouter();
   const addAccessory = useCartStore((s) => s.addAccessory);
   const [added, setAdded] = useState(false);
-
   const name = t(`items.${entry.translationKey}.name`);
-
   function handleAddToCart() {
     addAccessory(entry.id, 1);
     setAdded(true);
   }
-
   // Used by the mobile sticky bar: add the item, then take the shopper
   // straight to the cart (checkout itself only ever starts from /cart).
   function handleStickyAddToCart() {
     addAccessory(entry.id, 1);
     router.push("/cart");
   }
-
   return (
     <section className="container-page py-10 lg:py-16">
       <div className="grid gap-10 lg:grid-cols-[1.15fr_1fr] lg:gap-16">
@@ -67,12 +60,10 @@ export default function AccessoryConfigurator({
             <p className="mt-4 text-base text-slate-600">
               {t(`items.${entry.translationKey}.description`)}
             </p>
-
             <div className="mt-8 text-3xl font-bold text-brand-blue">
               {formatPrice(entry.priceCents, locale)}
             </div>
           </Reveal>
-
           <Reveal
             delayMs={140}
             className="mt-10 flex flex-col gap-3 sm:flex-row"
@@ -87,7 +78,6 @@ export default function AccessoryConfigurator({
           </Reveal>
         </div>
       </div>
-
       {/* Mobile-only sticky Add to Cart bar — same pattern as the toothbrush
           page, hidden on desktop (md and up). */}
       <div

@@ -15,27 +15,22 @@ import {
   ALL_SUPPORTED_SHIPPING_COUNTRIES,
   CHECKOUT_SESSION_LIFETIME_MINUTES,
 } from "@/lib/consts";
-
 interface CheckoutBody {
   items: CartItem[];
   email?: string | null;
   locale: string;
 }
-
 export async function POST(req: NextRequest) {
   try {
     const body = (await req.json()) as CheckoutBody;
     const { items, email, locale } = body;
-
     if (!items || items.length === 0) {
       return NextResponse.json({ error: "empty_cart" }, { status: 400 });
     }
     if (email && !EMAIL_RE.test(email.trim())) {
       return NextResponse.json({ error: "invalid_email" }, { status: 400 });
     }
-
     const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? req.nextUrl.origin;
-
     // Recompute prices server-side from the catalog only — never trust
     // client-sent prices, whatever kind of item it is.
     let amountTotal = 0;
@@ -47,7 +42,6 @@ export async function POST(req: NextRequest) {
         const unitAmount = computeAccessoryPriceCents(item.accessoryId);
         amountTotal += unitAmount * item.quantity;
         const name = ACCESSORY_LABELS[item.accessoryId] ?? item.accessoryId;
-
         return {
           quantity: item.quantity,
           price_data: {
@@ -57,14 +51,12 @@ export async function POST(req: NextRequest) {
           },
         };
       }
-
       if (!item.selection) {
         throw new Error("missing_selection");
       }
       const unitAmount = computeUnitPriceCents(item.selection);
       amountTotal += unitAmount * item.quantity;
       const name = `BrushIQ · ${COLOR_LABELS[item.selection.color] ?? item.selection.color}`;
-
       return {
         quantity: item.quantity,
         price_data: {
@@ -74,9 +66,7 @@ export async function POST(req: NextRequest) {
         },
       };
     });
-
     const orderNumber = generateOrderNumber();
-
     const { error: insertError } = await supabaseAdmin.from("orders").insert({
       order_number: orderNumber,
       status: "pending",
@@ -93,18 +83,14 @@ export async function POST(req: NextRequest) {
         { status: 500 },
       );
     }
-
     const expiresAt =
       Math.floor(Date.now() / 1000) + CHECKOUT_SESSION_LIFETIME_MINUTES * 60;
-
     const session = await stripe.checkout.sessions.create({
       mode: "payment",
       line_items,
-
       excluded_payment_method_types: ["paypal"],
       customer_email: email || undefined,
       phone_number_collection: { enabled: true },
-
       billing_address_collection: "required",
       shipping_address_collection: {
         allowed_countries: [...ALL_SUPPORTED_SHIPPING_COUNTRIES],
@@ -135,7 +121,6 @@ export async function POST(req: NextRequest) {
       cancel_url: `${siteUrl}/${locale}/checkout/cancel`,
       metadata: { order_number: orderNumber, locale },
     });
-
     return NextResponse.json({ url: session.url, orderNumber });
   } catch (err) {
     console.error("Stripe checkout session error:", err);

@@ -1,11 +1,9 @@
 "use client";
-
 import { useEffect, useState } from "react";
 import { useTranslations, useLocale } from "next-intl";
 import { useRouter, Link } from "@/i18n/navigation";
 import { supabase } from "@/lib/supabase";
 import type { Order } from "@/types";
-
 export default function AccountView() {
   const t = useTranslations("account");
   const locale = useLocale();
@@ -13,47 +11,38 @@ export default function AccountView() {
   const [email, setEmail] = useState<string | null>(null);
   const [orders, setOrders] = useState<Order[] | null>(null);
   const [checking, setChecking] = useState(true);
-
   useEffect(() => {
     let cancelled = false;
-
     async function load() {
       const { data } = await supabase.auth.getUser();
       if (cancelled) return;
-
       if (!data.user?.email) {
         router.replace("/login");
         return;
       }
-
       setEmail(data.user.email);
       const { data: orderRows } = await supabase
         .from("orders")
         .select("*")
         .eq("email", data.user.email)
         .order("created_at", { ascending: false });
-
       if (!cancelled) {
         setOrders((orderRows as Order[]) ?? []);
         setChecking(false);
       }
     }
-
     load();
     return () => {
       cancelled = true;
     };
   }, [router]);
-
   async function handleSignOut() {
     await supabase.auth.signOut();
     router.push("/");
   }
-
   if (checking) {
     return <div className="container-page py-16" />;
   }
-
   return (
     <div className="container-page max-w-2xl py-14">
       <div className="flex items-center justify-between">
@@ -65,9 +54,7 @@ export default function AccountView() {
           {t("signOut")}
         </button>
       </div>
-
       <h2 className="mt-10 text-lg font-bold text-slate-900">{t("ordersHeading")}</h2>
-
       {!orders || orders.length === 0 ? (
         <p className="mt-3 text-sm text-slate-500">{t("noOrders")}</p>
       ) : (

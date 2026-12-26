@@ -1,5 +1,4 @@
 import type { SocialLinkName } from "@/lib/consts";
-
 const SHARED_PROPS = {
   width: 20,
   height: 20,
@@ -7,7 +6,6 @@ const SHARED_PROPS = {
   fill: "none" as const,
   "aria-hidden": true,
 };
-
 function Instagram() {
   return (
     <svg {...SHARED_PROPS}>
@@ -25,7 +23,6 @@ function Instagram() {
     </svg>
   );
 }
-
 function Threads() {
   return (
     <svg {...SHARED_PROPS}>
@@ -44,7 +41,6 @@ function Threads() {
     </svg>
   );
 }
-
 function YouTube() {
   return (
     <svg {...SHARED_PROPS}>
@@ -61,7 +57,6 @@ function YouTube() {
     </svg>
   );
 }
-
 function Pinterest() {
   return (
     <svg {...SHARED_PROPS}>
@@ -73,7 +68,6 @@ function Pinterest() {
     </svg>
   );
 }
-
 function XTwitter() {
   return (
     <svg {...SHARED_PROPS}>
@@ -84,7 +78,6 @@ function XTwitter() {
     </svg>
   );
 }
-
 function TikTok() {
   return (
     <svg {...SHARED_PROPS}>
@@ -104,7 +97,6 @@ function TikTok() {
     </svg>
   );
 }
-
 function Facebook() {
   return (
     <svg {...SHARED_PROPS}>
@@ -116,7 +108,6 @@ function Facebook() {
     </svg>
   );
 }
-
 const ICONS: Record<SocialLinkName, () => React.JSX.Element> = {
   Instagram,
   Threads,
@@ -126,7 +117,6 @@ const ICONS: Record<SocialLinkName, () => React.JSX.Element> = {
   TikTok,
   Facebook,
 };
-
 export default function SocialIcon({ name }: { name: SocialLinkName }) {
   const IconComponent = ICONS[name];
   return <IconComponent />;

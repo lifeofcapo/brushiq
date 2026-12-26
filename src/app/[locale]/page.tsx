@@ -6,7 +6,6 @@ import LifestyleBanner from "@/components/LifestyleBanner";
 import ReviewsSection from "@/components/ReviewsSection";
 import FAQSection from "@/components/FAQSection";
 import { BASE_PRICE_CENTS } from "@/lib/products";
-
 const FAQ_IDS = [
   "q1",
   "q2",
@@ -22,7 +21,6 @@ const FAQ_IDS = [
   "q12",
   "q13",
 ] as const;
-
 export async function generateMetadata({
   params,
 }: {
@@ -35,7 +33,6 @@ export async function generateMetadata({
     description: t("description"),
   };
 }
-
 export default async function HomePage({
   params,
 }: {
@@ -44,7 +41,6 @@ export default async function HomePage({
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "faq" });
-
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -57,7 +53,6 @@ export default async function HomePage({
       },
     })),
   };
-
   const productJsonLd = {
     "@context": "https://schema.org",
     "@type": "Product",
@@ -78,7 +73,6 @@ export default async function HomePage({
       reviewCount: "412",
     },
   };
-
   return (
     <>
       <script

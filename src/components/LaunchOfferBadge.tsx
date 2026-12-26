@@ -4,14 +4,12 @@ import {
   ORIGINAL_PRICE_CENTS,
   LAUNCH_OFFER_SAVINGS_CENTS,
 } from "@/lib/products";
-
 function formatPrice(cents: number, locale: string) {
   return new Intl.NumberFormat(locale, {
     style: "currency",
     currency: "USD",
   }).format(cents / 100);
 }
-
 export default function LaunchOfferBadge({
   locale,
   size = "default",
@@ -21,7 +19,6 @@ export default function LaunchOfferBadge({
 }) {
   const t = useTranslations("product");
   const compact = size === "compact";
-
   return (
     <div>
       <span

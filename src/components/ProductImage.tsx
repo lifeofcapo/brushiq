@@ -1,9 +1,7 @@
 "use client";
-
 import { useState } from "react";
 import { colorOptions } from "@/lib/products";
 import type { ColorOptionId } from "@/types";
-
 export default function ProductImage({
   imageKey,
   color,
@@ -17,7 +15,6 @@ export default function ProductImage({
 }) {
   const [broken, setBroken] = useState(false);
   const hex = colorOptions.find((c) => c.id === color)?.hex ?? "#2250CE";
-
   return (
     <div
       className={`relative flex items-center justify-center overflow-hidden rounded-xl2 bg-gradient-to-br from-brand-sky/20 to-brand-blue/10 ${className}`}

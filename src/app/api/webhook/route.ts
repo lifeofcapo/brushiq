@@ -3,29 +3,23 @@ import { stripe } from "@/lib/stripe";
 import { supabaseAdmin } from "@/lib/supabase-admin";
 import { ORDER_NOTE_FIELD_KEY } from "@/lib/order";
 import Stripe from "stripe";
-
 export async function POST(req: NextRequest) {
   const signature = req.headers.get("stripe-signature");
   const webhookSecret = process.env.STRIPE_WEBHOOK_SECRET;
-
   if (!signature || !webhookSecret) {
     return NextResponse.json({ error: "missing_signature" }, { status: 400 });
   }
-
   const payload = await req.text();
   let event: Stripe.Event;
-
   try {
     event = stripe.webhooks.constructEvent(payload, signature, webhookSecret);
   } catch (err) {
     console.error("Webhook signature verification failed:", err);
     return NextResponse.json({ error: "invalid_signature" }, { status: 400 });
   }
-
   if (event.type === "checkout.session.completed") {
     const session = event.data.object as Stripe.Checkout.Session;
     const orderNumber = session.metadata?.order_number;
-
     if (!orderNumber) {
       console.error(
         "Checkout session completed with no order_number metadata:",
@@ -33,22 +27,18 @@ export async function POST(req: NextRequest) {
       );
       return NextResponse.json({ received: true });
     }
-
     const customerDetails = session.customer_details;
     const shippingDetails =
       session.collected_information?.shipping_details ??
       (customerDetails?.address
         ? { name: customerDetails.name, address: customerDetails.address }
         : null);
-
     const billingDetails = customerDetails?.address
       ? { name: customerDetails.name, address: customerDetails.address }
       : null;
-
     const orderNote =
       session.custom_fields?.find((f) => f.key === ORDER_NOTE_FIELD_KEY)?.text
         ?.value ?? null;
-
     const { error } = await supabaseAdmin
       .from("orders")
       .update({
@@ -83,16 +73,13 @@ export async function POST(req: NextRequest) {
         updated_at: new Date().toISOString(),
       })
       .eq("order_number", orderNumber);
-
     if (error) {
       console.error("Supabase order update error:", error);
     }
   }
-
   if (event.type === "checkout.session.expired") {
     const session = event.data.object as Stripe.Checkout.Session;
     const orderNumber = session.metadata?.order_number;
-
     if (!orderNumber) {
       console.error(
         "Checkout session expired with no order_number metadata:",
@@ -100,7 +87,6 @@ export async function POST(req: NextRequest) {
       );
       return NextResponse.json({ received: true });
     }
-
     const { error } = await supabaseAdmin
       .from("orders")
       .update({
@@ -110,11 +96,9 @@ export async function POST(req: NextRequest) {
       })
       .eq("order_number", orderNumber)
       .eq("status", "pending");
-
     if (error) {
       console.error("Supabase order cancellation error:", error);
     }
   }
-
   return NextResponse.json({ received: true });
 }

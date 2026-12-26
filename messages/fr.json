@@ -161,6 +161,38 @@
       "q5": {
         "question": "Quelle est votre politique de retour ?",
         "answer": "Vous pouvez retourner votre BrushIQ dans les 30 jours suivant la livraison pour un remboursement intégral si vous n'êtes pas satisfait."
+      },
+      "q6": {
+        "question": "Quel type de poils choisir ?",
+        "answer": "Les poils souples sont un choix confortable et doux pour la plupart des gens et sont recommandés si vous avez les dents ou les gencives sensibles. Les poils médium offrent un nettoyage légèrement plus ferme et conviennent aux personnes qui préfèrent une sensation plus approfondie, à condition de ne pas brosser trop fort."
+      },
+      "q7": {
+        "question": "Puis-je utiliser BrushIQ avec un dentifrice classique ?",
+        "answer": "Oui. BrushIQ fonctionne avec le dentifrice de votre choix, y compris notre propre formule à l'hydroxyapatite. Aucune cartouche spéciale ni pâte propriétaire n'est nécessaire."
+      },
+      "q8": {
+        "question": "Comment remplacer la tête de brosse ?",
+        "answer": "Nous recommandons de remplacer la tête de brosse tous les 3 mois, ou plus tôt si les poils semblent effilochés. Retirez simplement l'ancienne tête du manche et pressez fermement une nouvelle tête en place."
+      },
+      "q9": {
+        "question": "Livrez-vous à l'international ?",
+        "answer": "Oui, nous offrons la livraison gratuite dans le monde entier sur chaque commande. Les délais de livraison internationaux et les conditions de retour sont détaillés dans notre Politique de retour – Commandes internationales."
+      },
+      "q10": {
+        "question": "Comment suivre ma commande ?",
+        "answer": "Une fois votre commande expédiée, vous recevrez un e-mail de confirmation avec votre numéro de commande. Vous pouvez suivre votre commande à tout moment depuis le lien de la page de confirmation ou depuis la section Compte si vous en avez créé un."
+      },
+      "q11": {
+        "question": "Que comprend le mode Pro ?",
+        "answer": "Le mode Pro comprend un étui de voyage avec désinfection UV intégrée, qui nettoie votre tête de brosse entre les utilisations et est idéal pour les voyageurs fréquents."
+      },
+      "q12": {
+        "question": "BrushIQ est-elle couverte par une garantie ?",
+        "answer": "Oui, chaque BrushIQ est livrée avec une garantie de 2 ans contre les défauts de fabrication. Consultez notre Politique de retour pour tous les détails sur la couverture et la procédure de demande de remplacement."
+      },
+      "q13": {
+        "question": "Puis-je acheter BrushIQ pour toute la famille ?",
+        "answer": "Oui, notre pack Famille comprend 3 brosses à un prix réduit, pour que chaque membre du foyer ait sa propre couleur et ses propres réglages."
       }
     }
   },
@@ -173,7 +205,21 @@
     "contactHeading": "Contact",
     "rightsReserved": "Tous droits réservés.",
     "about": "À propos",
-    "followHeading": "Suivez-nous"
+    "followHeading": "Suivez-nous",
+    "legalHeading": "Mentions légales",
+    "communityHeading": "Communauté",
+    "partnerWithUs": "Devenir partenaire",
+    "legal": {
+      "termsOfUse": "Conditions d'utilisation",
+      "termsOfSaleInternational": "Conditions de vente – Commandes internationales",
+      "copyright": "Droits d'auteur",
+      "privacyPolicy": "Politique de confidentialité",
+      "cookiePolicy": "Politique de cookies",
+      "cookiePreferences": "Préférences de cookies",
+      "consumerHealthDataPrivacy": "Politique de confidentialité des données de santé des consommateurs",
+      "returnPolicy": "Politique de retour",
+      "returnPolicyInternational": "Politique de retour – Commandes internationales"
+    }
   },
   "cart": {
     "heading": "Votre panier",
@@ -251,76 +297,276 @@
   "privacy": {
     "title": "Politique de confidentialité",
     "lastUpdated": "Dernière mise à jour : décembre 2026",
-    "intro": "Cette politique de confidentialité explique comment BrushIQ (« nous ») collecte, utilise et protège vos données personnelles lorsque vous visitez brushiq.store, créez un compte ou passez une commande.",
+    "intro": "La présente Politique de confidentialité décrit comment BrushIQ (« nous », « notre ») collecte, utilise, partage et protège les informations lorsque vous visitez getbrushiq.com, utilisez l'application BrushIQ ou interagissez autrement avec nous. En utilisant notre site ou notre application, vous acceptez cette politique ; si vous n'êtes pas d'accord, veuillez ne pas les utiliser. Nous pouvons mettre à jour cette politique de temps à autre, et votre utilisation continue après une mise à jour vaut acceptation des modifications.",
     "sections": {
       "s1": {
-        "heading": "Informations que nous collectons",
-        "body": "Si vous créez un compte, nous collectons l'adresse e-mail et le mot de passe que vous fournissez. Lorsque vous passez une commande, votre nom, votre adresse de livraison, votre numéro de téléphone et votre adresse e-mail sont recueillis en toute sécurité par Stripe lors du paiement et partagés avec nous afin d'honorer votre commande. Nous collectons également des données techniques comme le type de navigateur et l'adresse IP."
+        "heading": "Introduction et champ d'application de la politique",
+        "body": "Cette politique s'applique aux informations que nous collectons sur getbrushiq.com, via l'application BrushIQ, dans les e-mails et autres messages électroniques échangés entre vous et nous, ainsi que via toute intégration Partenaire Santé décrite dans la section Données de santé ci-dessous. Elle ne couvre pas les informations que nous collectons hors ligne ou via tout autre site ou application qui n'est pas le nôtre, même s'il renvoie à notre site ou en provient. Notre site et notre application ne s'adressent pas aux enfants de moins de 16 ans, et nous ne collectons pas sciemment d'informations personnelles auprès de personnes de moins de cet âge ; si nous apprenons que nous avons collecté les informations d'un enfant sans consentement parental vérifié, nous les supprimerons. Toute fonctionnalité BrushIQ impliquant la collecte d'échantillons biologiques ou des informations de santé générées par IA n'est disponible que pour les utilisateurs âgés de 18 ans ou plus, indépendamment du consentement parental, et en activant une telle fonctionnalité, vous déclarez remplir cette condition d'âge."
       },
       "s2": {
-        "heading": "Cookies et stockage local",
-        "body": "Nous utilisons des cookies et le stockage local du navigateur pour mémoriser le contenu de votre panier, votre préférence linguistique et vous maintenir connecté si vous avez un compte. La création d'un compte est facultative — vous pouvez également commander en tant qu'invité."
+        "heading": "Informations que nous collectons",
+        "body": "Nous collectons les informations que vous nous fournissez directement, telles que votre nom et votre adresse e-mail lorsque vous créez un compte ou contactez le service client, vos réponses à des enquêtes, ainsi que tout avis ou message que vous choisissez de publier. Nous collectons également automatiquement des informations lorsque vous naviguez sur notre site ou utilisez notre application, notamment des informations sur l'appareil et le navigateur, l'adresse IP, les pages visitées et des données similaires d'utilisation et de diagnostic, au moyen de cookies et de technologies comparables (voir notre Politique de cookies pour plus de détails). Si vous utilisez l'application BrushIQ avec un appareil BrushIQ, nous pouvons également collecter des données de sessions de brossage, telles que la durée et la fréquence et, lorsque vous choisissez d'utiliser des fonctions de balayage ou de suivi de santé, des images de scan buccal et des informations de santé déclarées que vous saisissez dans l'application. Nous collectons également certaines informations auprès de tiers, notamment de nos partenaires commerciaux et, pour les utilisateurs inscrits à un programme Partenaire Santé BrushIQ, du Partenaire Santé lui-même, comme décrit ci-dessous."
       },
       "s3": {
-        "heading": "Traitement des paiements et des commandes",
-        "body": "Votre nom, votre adresse de livraison, votre numéro de téléphone et vos données de paiement sont recueillis et traités directement par Stripe, Inc. sur sa propre page de paiement sécurisée — nous ne voyons ni ne stockons jamais les données complètes de votre carte. Stripe nous partage les informations de livraison et de contact de la commande afin que nous puissions l'honorer et la suivre ; ces informations sont gérées conformément à la politique de confidentialité de Stripe."
+        "heading": "Traitement des paiements",
+        "body": "Toutes les données de paiement et de carte sont collectées et traitées directement par Stripe, Inc. sur sa propre page de paiement sécurisée. BrushIQ ne collecte, n'accède, ne transmet ni ne stocke à aucun moment votre numéro de carte, votre date d'expiration, votre CVC ou toute autre donnée de carte de paiement — Stripe gère tout cela entièrement sur ses propres systèmes. La seule information liée à la commande que Stripe nous communique est votre adresse e-mail, que nous utilisons pour confirmer votre commande, assurer le service client et envoyer des communications liées à la commande. L'utilisation par Stripe de vos informations est régie par la politique de confidentialité de Stripe."
       },
       "s4": {
-        "heading": "Utilisation de vos informations",
-        "body": "Nous utilisons vos informations pour traiter et expédier votre commande, vous permettre de vous connecter et de consulter votre historique de commandes, répondre aux demandes du service client et améliorer notre site et nos produits."
+        "heading": "Données de santé, informations IA et programmes Partenaires Santé",
+        "body": "Pour les produits ou fonctionnalités BrushIQ impliquant des tests d'échantillons biologiques réalisés par des tiers, vous pouvez être invité à envoyer un échantillon à l'aide d'un kit fourni par un Partenaire Santé. Vous collectez et envoyez votre échantillon directement au laboratoire du Partenaire Santé ; BrushIQ ne reçoit jamais votre échantillon biologique brut. Après analyse, le Partenaire Santé renvoie à BrushIQ des résultats, tels que des indicateurs de microbiome ou de bien-être, que nous combinons avec les données de votre appareil et de votre application BrushIQ — telles que les données de sessions de brossage, les images de scan buccal et les informations de santé déclarées — et traitons cet ensemble de données combinées via notre modèle d'IA pour générer des informations personnalisées sur la santé bucco-dentaire et le bien-être. En vous inscrivant à un programme Partenaire Santé, vous consentez expressément à ce traitement. Que vous soyez inscrit ou non à un programme Partenaire Santé, en utilisant notre application vous consentez également à ce que BrushIQ utilise des données dé-identifiées et agrégées issues de votre utilisation de la Plateforme pour entraîner et améliorer nos modèles d'IA ; nous n'utiliserons jamais de données vous identifiant individuellement pour l'entraînement de l'IA sans votre consentement distinct et exprès, et vous pouvez vous opposer à cette utilisation à tout moment comme décrit dans la section Vos droits. Lorsque tout ou partie de ces données constituent des Informations de santé protégées au sens de HIPAA, nous les traitons conformément à la loi applicable et à tout accord de partenaire commercial (Business Associate Agreement) en vigueur avec le Partenaire Santé concerné ; BrushIQ n'est pas elle-même une entité couverte par HIPAA. Toutes les informations que nous fournissons le sont à titre informatif et de bien-être uniquement, ne constituent jamais un diagnostic médical ni une recommandation de traitement, et vous devez consulter un professionnel de santé qualifié pour toute préoccupation de santé."
       },
       "s5": {
-        "heading": "Partage de vos informations",
-        "body": "Nous ne partageons vos informations qu'avec des prestataires qui nous aident à exploiter la boutique, tels que Stripe pour le traitement des paiements et les transporteurs, strictement pour honorer votre commande."
+        "heading": "Comment nous utilisons et partageons vos informations",
+        "body": "Nous utilisons vos informations pour exploiter et améliorer notre site et notre application, honorer vos commandes, répondre aux demandes d'assistance, vous envoyer des notifications liées au service et, lorsque vous y avez consenti, vous envoyer des communications marketing. Nous pouvons partager des informations agrégées ou dé-identifiées sans restriction. Nous partageons des informations personnelles avec des prestataires qui soutiennent notre activité, tels que des outils d'hébergement, d'analyse, de rapport d'incidents et de support client, dans le cadre de contrats limitant leur utilisation aux services qu'ils nous fournissent ; avec des Partenaires Santé uniquement pour coordonner l'envoi des kits et recevoir vos résultats, comme décrit ci-dessus ; dans le cadre d'une fusion, d'une vente ou d'une opération commerciale similaire ; et lorsque la loi, une procédure judiciaire l'exige ou pour protéger les droits, la propriété ou la sécurité de BrushIQ, de nos clients ou d'autres personnes. Nous ne vendons pas vos informations personnelles et ne divulguons pas les résultats des Partenaires Santé ni votre profil de santé combiné à des tiers à des fins publicitaires ou marketing."
       },
       "s6": {
         "heading": "Vos droits",
-        "body": "Selon votre lieu de résidence, vous pouvez disposer d'un droit d'accès, de rectification ou de suppression de vos données personnelles, y compris de votre compte. Contactez-nous à support@brushiq.store pour exercer ces droits."
+        "body": "Selon votre lieu de résidence, vous pouvez disposer du droit d'accéder à vos informations personnelles, de les corriger, de les supprimer ou d'en recevoir une copie portable, y compris les données de santé décrites ci-dessus, ainsi que de retirer tout consentement que vous avez donné, y compris le consentement à l'entraînement des modèles d'IA ou à l'utilisation des données des Partenaires Santé. Pour exercer l'un de ces droits, contactez-nous à contact@getbrushiq.com ; nous répondrons aux demandes vérifiées dans un délai de 30 jours, et le retrait du consentement n'affectera pas les données déjà utilisées dans des cycles antérieurs de traitement ou d'entraînement. Les demandes de suppression liées à un échantillon biologique ou à des données détenues directement par un Partenaire Santé doivent également être adressées à ce Partenaire Santé, car nous ne contrôlons pas les données conservées dans ses systèmes. Les résidents de Californie peuvent également disposer de droits au titre de la loi californienne « Shine the Light » concernant les divulgations à des tiers à des fins de marketing direct, que vous pouvez exercer de la même manière en nous contactant à l'adresse ci-dessus ; les résidents de Washington et d'autres États dotés de lois sur les données de santé des consommateurs devraient également consulter notre Politique de confidentialité des données de santé des consommateurs pour des droits supplémentaires propres à ces données."
       },
       "s7": {
-        "heading": "Nous contacter",
-        "body": "Pour toute question concernant cette politique de confidentialité, veuillez nous écrire à support@brushiq.store."
+        "heading": "Sécurité des données, conservation et modifications de cette politique",
+        "body": "Nous utilisons des mesures techniques et organisationnelles raisonnables conçues pour protéger vos informations contre la perte, l'utilisation abusive et l'accès non autorisé, notamment en chiffrant les données en transit. Aucune méthode de transmission sur Internet n'est totalement sûre et nous ne pouvons garantir une sécurité absolue. Nous conservons les informations personnelles aussi longtemps que nécessaire pour fournir nos services ou comme l'exige la loi ; les données de santé reçues des Partenaires Santé sont conservées tant que votre compte est actif et jusqu'à trois ans après sa résiliation, et sont supprimées ou anonymisées dans un délai de 60 jours suivant une demande de suppression vérifiée, sauf si la loi impose leur conservation ou si les données ont déjà été intégrées de manière irréversible à des ensembles de données d'entraînement anonymisés. Nous pouvons mettre à jour cette politique de temps à autre ; la date de « dernière mise à jour » en haut reflète la révision la plus récente, et nous publierons les modifications importantes sur cette page. Si vous avez des questions concernant cette politique ou nos pratiques de confidentialité, contactez-nous à contact@getbrushiq.com."
       }
     }
   },
   "terms": {
     "title": "Conditions d'utilisation",
-    "lastUpdated": "Dernière mise à jour : décembre 2026",
-    "intro": "Ces conditions d'utilisation régissent votre accès à brushiq.store et votre utilisation du site. En utilisant notre site, vous acceptez ces conditions.",
+    "lastUpdated": "Dernière mise à jour : 30 mars 2026",
+    "intro": "Les présentes Conditions d'utilisation régissent votre accès à getbrushiq.com et à l'application mobile BrushIQ, ainsi que leur utilisation, y compris tout contenu, fonctionnalité et service proposés par leur intermédiaire. Veuillez noter que les litiges relatifs aux présentes Conditions d'utilisation sont soumis à un arbitrage contraignant et à une renonciation aux droits d'action collective.",
     "sections": {
       "s1": {
-        "heading": "Acceptation des conditions",
-        "body": "En accédant à brushiq.store ou en l'utilisant, vous acceptez d'être lié par ces conditions d'utilisation et par notre politique de confidentialité."
+        "heading": "Acceptation des Conditions d'utilisation",
+        "body": "En utilisant getbrushiq.com et l'application BrushIQ (ensemble, la « Plateforme »), vous acceptez d'être lié par les présentes Conditions d'utilisation et par notre Politique de confidentialité. Si vous n'acceptez pas ces Conditions d'utilisation ou notre Politique de confidentialité, vous ne devez pas accéder à la Plateforme ni l'utiliser. La Plateforme est destinée aux utilisateurs âgés de 18 ans ou plus, et en l'utilisant vous déclarez remplir cette condition et être en mesure de conclure un contrat contraignant avec nous. Nous pouvons réviser ces Conditions d'utilisation à tout moment à notre entière discrétion, et toutes les modifications prennent effet dès leur publication ; votre utilisation continue de la Plateforme après la publication d'une modification vaut acceptation des conditions mises à jour."
       },
       "s2": {
-        "heading": "Utilisation du site",
-        "body": "Vous vous engagez à utiliser notre site uniquement à des fins légales et à ne pas tenter de perturber ou de compromettre sa sécurité ou son fonctionnement."
+        "heading": "Accès à la Plateforme et sécurité du compte",
+        "body": "Nous pouvons retirer, modifier ou restreindre l'accès à tout ou partie de la Plateforme à tout moment, sans préavis et à notre entière discrétion, et nous ne serons pas responsables si la Plateforme est indisponible pour quelque raison que ce soit ou pendant quelque période que ce soit. Il vous appartient de prendre les dispositions nécessaires pour accéder à la Plateforme et de veiller à ce que toute personne qui y accède via votre connexion ou votre appareil connaisse et respecte les présentes Conditions d'utilisation."
       },
       "s3": {
-        "heading": "Commandes et paiement",
-        "body": "Toutes les commandes sont soumises à acceptation et à disponibilité. Les prix sont indiqués en dollars américains et les paiements sont traités en toute sécurité via Stripe."
+        "heading": "Droits de propriété intellectuelle",
+        "body": "La Plateforme et l'ensemble de son contenu, de ses fonctionnalités et de ses fonctions — y compris tous les textes, logiciels, images, vidéos et audios, ainsi que leur conception, leur sélection et leur agencement — appartiennent à BrushIQ, à ses concédants de licence ou à d'autres fournisseurs de ces éléments, et sont protégés par les lois sur le droit d'auteur, les marques, les secrets commerciaux et autres lois relatives à la propriété intellectuelle. Les présentes Conditions d'utilisation vous autorisent à utiliser la Plateforme uniquement pour votre usage personnel et non commercial ; vous ne devez pas reproduire, distribuer, modifier, créer des œuvres dérivées, afficher ou exécuter publiquement, republier, télécharger, stocker ou transmettre tout élément de la Plateforme sans notre autorisation."
       },
       "s4": {
-        "heading": "Livraison et retours",
-        "body": "Les délais de livraison estimés sont indiqués lors du paiement. Vous pouvez retourner votre commande dans les 30 jours suivant la livraison pour un remboursement intégral, sous réserve que le produit soit dans son état d'origine."
+        "heading": "Utilisations interdites et contributions des utilisateurs",
+        "body": "Vous ne pouvez utiliser la Plateforme qu'à des fins licites et conformément aux présentes Conditions d'utilisation. Vous acceptez de ne pas enfreindre la loi ou la réglementation applicable, d'envoyer de la publicité non sollicitée, des courriers indésirables ou du spam, de vous faire passer pour BrushIQ ou toute autre personne ou entité, ni de vous livrer à toute conduite qui restreint ou entrave l'utilisation de la Plateforme par quiconque ou qui pourrait nuire à BrushIQ ou exposer notre société ou nos utilisateurs à une responsabilité. Lorsque la Plateforme vous permet de publier ou de soumettre du contenu, tel que des avis, des messages ou des informations de profil, ce contenu doit respecter nos normes de contenu et vous restez responsable de tout ce que vous soumettez."
       },
       "s5": {
-        "heading": "Propriété intellectuelle",
-        "body": "Tout le contenu de ce site, y compris le nom BrushIQ, le logo et les designs de produits, est la propriété de BrushIQ et ne peut être utilisé sans autorisation."
+        "heading": "Données de santé, informations IA et partenaires tiers",
+        "body": "Dans le cadre de certains programmes BrushIQ, vous pouvez être invité à soumettre des échantillons biologiques, qui sont envoyés directement à des laboratoires ou fournisseurs de données de santé tiers (« Partenaires Santé ») aux fins de traitement. Chaque Partenaire Santé traite votre échantillon selon ses propres conditions de service et politique de confidentialité, que vous devez accepter séparément avant de participer, et nous fournirons un lien vers ces conditions au moment de l'inscription. Les données de résultats qui en résultent sont transmises à BrushIQ, où elles sont combinées avec les données collectées via votre utilisation de l'appareil et de l'application BrushIQ — telles que le comportement de brossage, les données de scan buccal et les réponses aux enquêtes — et traitées par notre modèle d'IA propriétaire pour générer des informations personnalisées sur la santé bucco-dentaire et systémique. En utilisant la Plateforme et en vous inscrivant à un programme Partenaire Santé, vous consentez expressément à ce traitement et à ce que vos données dé-identifiées et agrégées soient utilisées pour entraîner et améliorer les modèles d'IA de BrushIQ ; nous n'utiliserons pas de données vous identifiant individuellement pour l'entraînement de l'IA sans votre consentement distinct et exprès. Toutes les informations fournies via la Plateforme le sont à titre informatif et de bien-être uniquement, ne constituent pas des diagnostics médicaux ni des recommandations de traitement, et vous devez toujours consulter un professionnel de santé qualifié pour toute préoccupation de santé."
       },
       "s6": {
-        "heading": "Limitation de responsabilité",
-        "body": "BrushIQ ne pourra être tenu responsable des dommages indirects, accessoires ou consécutifs résultant de l'utilisation de notre site ou de nos produits, dans la mesure permise par la loi."
+        "heading": "Vos droits sur les données, HIPAA et conservation",
+        "body": "Lorsque BrushIQ reçoit des Informations de santé protégées au sens de HIPAA, nous les traitons conformément à la loi applicable et à tout accord de partenaire commercial (Business Associate Agreement) conclu avec la partie concernée transmettant ces données ; BrushIQ n'est pas elle-même une entité couverte par HIPAA. Vous pouvez demander l'accès, la correction, la suppression ou une exportation portable de vos données de santé, et vous pouvez retirer votre consentement au traitement des données de santé ou à l'entraînement de l'IA à tout moment, en nous contactant à contact@getbrushiq.com ; nous répondrons aux demandes vérifiées dans un délai de 30 jours, et le retrait du consentement n'affectera pas les données déjà utilisées lors d'entraînements antérieurs. Les données de santé sont conservées tant que votre compte reste actif et jusqu'à trois ans après sa résiliation, sauf si la loi exige une conservation plus longue ; à la suite de la résiliation ou d'une demande de suppression vérifiée, nous supprimerons ou anonymiserons définitivement vos données de santé dans un délai de 60 jours, sauf si la loi exige leur conservation ou si les données ont déjà été irréversiblement intégrées à des ensembles de données d'entraînement anonymisés et agrégés. Nous ne contrôlons pas les pratiques de conservation d'un Partenaire Santé ; veuillez donc consulter la politique de confidentialité de chaque Partenaire Santé pour plus de détails sur la manière dont il conserve votre échantillon et vos résultats."
       },
       "s7": {
-        "heading": "Droit applicable",
-        "body": "Ces conditions d'utilisation sont régies par les lois de protection des consommateurs applicables dans votre juridiction de résidence, sans préjudice de vos droits légaux."
+        "heading": "Exclusions de garantie, responsabilité et indemnisation",
+        "body": "La Plateforme est fournie « en l'état » et « selon disponibilité », sans garantie d'aucune sorte, et BrushIQ ne déclare ni ne garantit que la Plateforme, son contenu ou toute information générée par notre modèle d'IA ou reçue des Partenaires Santé sera exacte, fiable, exempte d'erreurs ou ininterrompue. Dans toute la mesure permise par la loi, BrushIQ, ses sociétés affiliées et leurs employés, agents et concédants de licence ne seront pas responsables des dommages de toute nature résultant de votre utilisation ou de votre impossibilité d'utiliser la Plateforme. Vous acceptez de défendre, d'indemniser et de tenir indemnes BrushIQ et ses sociétés affiliées, dirigeants, employés et agents contre toute réclamation, perte, dommage ou dépense, y compris des honoraires d'avocat raisonnables, résultant de votre violation des présentes Conditions d'utilisation ou de votre utilisation de la Plateforme."
       },
       "s8": {
-        "heading": "Modifications des présentes conditions",
-        "body": "Nous pouvons mettre à jour ces conditions d'utilisation de temps à autre. La poursuite de l'utilisation du site après ces modifications vaut acceptation des conditions mises à jour."
+        "heading": "Droit applicable, litiges et contact",
+        "body": "Les présentes Conditions d'utilisation sont régies par les lois internes de l'État de Californie, sans égard aux principes de conflit de lois. Tout litige découlant des présentes Conditions d'utilisation ou de la Plateforme ou s'y rapportant sera résolu par arbitrage contraignant conformément aux règles de l'American Arbitration Association, et vous renoncez à tout droit à un procès avec jury ou à participer à une action collective ou à un arbitrage collectif. Si vous avez des questions concernant ces Conditions d'utilisation ou nos pratiques de confidentialité, ou si vous souhaitez exercer l'un de vos droits sur les données, veuillez nous contacter à contact@getbrushiq.com ou via getbrushiq.com."
       }
     }
+  },
+  "returnPolicy": {
+    "title": "Politique de retour",
+    "lastUpdated": "Dernière mise à jour : décembre 2026",
+    "intro": "La présente Politique de retour explique le fonctionnement des retours, remboursements et remplacements pour les commandes passées sur getbrushiq.com. Elle s'applique aux commandes expédiées aux États-Unis ; si votre commande a été expédiée à l'international, consultez plutôt notre Politique de retour – Commandes internationales.",
+    "sections": {
+      "s1": {
+        "heading": "Annulations et articles non remboursables",
+        "body": "Si votre commande n'a pas encore été emballée ou expédiée, vous pouvez demander un remboursement intégral à tout moment en écrivant à contact@getbrushiq.com avec votre numéro de commande et votre demande d'annulation ; nous la traiterons rapidement sur votre moyen de paiement d'origine. Une fois qu'une commande a été emballée et expédiée, elle n'est plus éligible à l'annulation, sauf si elle nous est retournée non ouverte et non utilisée selon les conditions ci-dessous. Veuillez noter que les produits comportant des kits de collecte d'échantillons biologiques ou des composants similaires de tests de santé ne sont pas remboursables une fois le kit expédié, en raison de la nature du produit et des réglementations sanitaires et de sécurité applicables, et ne peuvent être ni retournés ni échangés."
+      },
+      "s2": {
+        "heading": "Retours, procédure de retour et remboursements",
+        "body": "Vous pouvez demander un retour pour les produits reçus dans les 30 jours suivant la livraison. Nous proposons des remboursements intégraux pour les produits défectueux ; les retours pour d'autres motifs sont examinés au cas par cas, à notre discrétion. Pour initier un retour, écrivez à contact@getbrushiq.com avec votre numéro de commande, les détails de l'achat et le motif du retour ; notre équipe confirmera l'approbation et vous enverra les instructions de retour. Les retours approuvés doivent être envoyés à BrushIQ, 10300 Jefferson Blvd, Culver City, CA 90221 ; nous recommandons d'utiliser un service d'expédition avec suivi et assurance, et les clients sont responsables des frais de retour sauf si le retour est dû à un défaut. Une fois votre retour reçu et inspecté, nous vous enverrons un e-mail avec le statut de votre remboursement ; les remboursements approuvés sont traités sur votre moyen de paiement d'origine dans un délai de 7 à 10 jours ouvrés, et des frais de remise en stock pouvant aller jusqu'à 10 % peuvent s'appliquer si l'article retourné ne répond pas à nos exigences, par exemple en cas d'absence de l'emballage d'origine ou des accessoires."
+      },
+      "s3": {
+        "heading": "Remplacements et garantie",
+        "body": "Les remplacements pour défauts de fabrication sont généralement disponibles pendant 1 an à compter de la livraison pour le manche et la base BrushIQ, et jusqu'à 1 mois pour les têtes de brosse et autres accessoires inclus ; c'est BrushIQ qui détermine si un problème relève d'un défaut de fabrication. Pour initier une demande de remplacement, écrivez à contact@getbrushiq.com avec votre numéro de commande et une description du problème, ainsi que des photos ou vidéos du défaut si possible ; si la demande est approuvée, nous vous enverrons un remplacement sans frais supplémentaires et, dans certains cas, nous pourrons vous demander de retourner d'abord l'article défectueux. Cette politique ne couvre pas les dommages résultant d'une utilisation inappropriée, d'accidents ou de réparations non autorisées, l'usure normale ni les problèmes causés par l'utilisation d'accessoires autres que BrushIQ. Tous les articles retournés doivent être dans leur état d'origine, non utilisés, avec tous les emballages et accessoires d'origine ; certains articles peuvent être marqués comme vente définitive et ne pas être éligibles au retour ou au remplacement, et nous nous réservons le droit de refuser tout retour ou remplacement ne respectant pas ces conditions."
+      }
+    }
+  },
+  "returnPolicyInternational": {
+    "title": "Politique de retour – Commandes internationales",
+    "lastUpdated": "Dernière mise à jour : décembre 2026",
+    "intro": "Cette politique couvre les retours, remboursements et remplacements pour les commandes expédiées en dehors des États-Unis. Les délais d'expédition, les transporteurs et la logistique des retours peuvent varier selon le pays, de sorte que les conditions ci-dessous peuvent différer de notre Politique de retour standard.",
+    "sections": {
+      "s1": {
+        "heading": "Remboursements",
+        "body": "Les commandes livrées peuvent être remboursées dans les 30 jours si l'article nous est retourné dans son état d'origine ; les frais de retour pour les commandes internationales sont à la charge du client sauf si l'article est défectueux. Les commandes qui n'ont pas encore été expédiées peuvent être annulées et remboursées à tout moment. Si votre commande est déjà en transit, nous ne pouvons traiter un remboursement qu'une fois qu'elle nous a été retournée."
+      },
+      "s2": {
+        "heading": "Remplacements d'articles défectueux",
+        "body": "Si votre BrushIQ arrive avec un défaut de fabrication ou de fonctionnement, nous prendrons en charge les frais d'expédition de votre premier remplacement. Pour les remplacements ultérieurs non liés à un défaut de fabrication, les frais de retour et de réexpédition sont à la charge du client."
+      },
+      "s3": {
+        "heading": "Colis perdus ou volés",
+        "body": "Une fois qu'un transporteur a marqué un colis comme livré, nous ne sommes plus en mesure de garantir son état ou sa localisation. Si un colis est perdu ou volé après la livraison, veuillez déposer une réclamation directement auprès du transporteur ; nous vous aiderons volontiers dans la mesure du possible, mais un remboursement ou un remplacement peut ne pas être possible sauf si l'article nous est retourné."
+      },
+      "s4": {
+        "heading": "Adresses incorrectes ou modifiées",
+        "body": "Nous expédions à l'adresse indiquée lors du paiement. Nous ne pouvons être tenus responsables des retards ou des livraisons manquées causés par une adresse incorrecte ou une modification effectuée après l'expédition de la commande. Si un colis nous est retourné en raison d'un problème d'adresse, sa réexpédition nécessitera que le client prenne en charge les frais d'expédition supplémentaires."
+      },
+      "s5": {
+        "heading": "Besoin d'aide ?",
+        "body": "Écrivez à contact@getbrushiq.com avec votre numéro de commande et nous vous aiderons à déterminer les prochaines étapes, où que vous passiez commande."
+      }
+    }
+  },
+  "cookiePolicy": {
+    "title": "Politique de cookies",
+    "lastUpdated": "Dernière mise à jour : décembre 2026",
+    "intro": "Cette Politique de cookies explique comment BrushIQ utilise les cookies et technologies de suivi similaires sur getbrushiq.com, ainsi que les choix dont vous disposez à leur sujet.",
+    "sections": {
+      "s1": {
+        "heading": "Ce que sont les cookies et comment nous les utilisons",
+        "body": "Les cookies sont de petits fichiers de données, y compris des pixels, balises et scripts, stockés sur votre appareil lorsque vous visitez getbrushiq.com. Nous utilisons des cookies nécessaires au fonctionnement de notre site, notamment pour la sécurité, la gestion du réseau et l'accessibilité ; ceux-ci ne peuvent être désactivés, car le site ne fonctionnera pas correctement sans eux. Nous utilisons également des cookies analytiques pour comprendre comment les visiteurs utilisent notre site, par exemple quelles pages sont consultées et combien de temps les personnes y passent, afin d'améliorer les performances et la convivialité, ainsi que des cookies qui prennent en charge des fonctionnalités telles que les outils de support client et la mémorisation des préférences de votre compte. Lorsque cela est autorisé, nous et nos partenaires marketing utilisons également des cookies pour diffuser des publicités plus pertinentes, mesurer les performances des campagnes et comprendre l'engagement avec notre marketing, ce qui peut suivre l'activité sur différents sites web."
+      },
+      "s2": {
+        "heading": "Technologies tierces et données d'interaction",
+        "body": "Certains cookies et technologies similaires sur notre site sont fournis par des tiers, notamment des fournisseurs d'analyse, des partenaires publicitaires et des plateformes de support client, qui peuvent collecter des informations directement auprès de votre navigateur et les traiter selon leurs propres politiques de confidentialité. Nous utilisons également des outils qui nous aident à comprendre comment les visiteurs interagissent avec notre site, tels que les pages vues et les schémas de navigation, afin d'améliorer nos services ; nous ne collectons pas intentionnellement d'informations personnelles sensibles que vous saisissez dans un formulaire, sauf si vous choisissez de nous les soumettre."
+      },
+      "s3": {
+        "heading": "Vos choix et contact",
+        "body": "Lorsque la loi l'exige, nous vous demanderons votre consentement avant de placer des cookies non essentiels sur votre appareil. Vous pouvez également gérer ou désactiver les cookies à tout moment dans les paramètres de votre navigateur, bien que cela puisse affecter le fonctionnement de certaines parties du site. Nous pouvons mettre à jour cette Politique de cookies de temps à autre pour refléter des changements dans nos pratiques ou pour des raisons légales, et nous publierons la version révisée ici avec une date d'entrée en vigueur mise à jour. Si vous avez des questions concernant cette Politique de cookies, contactez-nous à contact@getbrushiq.com."
+      }
+    }
+  },
+  "cookiePreferences": {
+    "title": "Préférences de cookies",
+    "lastUpdated": "Dernière mise à jour : décembre 2026",
+    "intro": "Voici comment gérer les cookies et technologies similaires que nous utilisons sur getbrushiq.com. Pour plus de détails sur ce que fait chaque catégorie, consultez notre Politique de cookies.",
+    "sections": {
+      "s1": {
+        "heading": "Cookies essentiels",
+        "body": "Ces cookies sont nécessaires au fonctionnement du site, par exemple pour conserver les articles dans votre panier et vous maintenir connecté. Parce qu'ils sont indispensables aux fonctionnalités essentielles, ils ne peuvent pas être désactivés."
+      },
+      "s2": {
+        "heading": "Cookies de performance et d'analyse",
+        "body": "Ceux-ci nous aident à comprendre comment les visiteurs utilisent notre site, afin d'améliorer les temps de chargement, corriger les problèmes et optimiser l'expérience d'achat. Vous pouvez les désactiver à tout moment dans les paramètres de votre navigateur."
+      },
+      "s3": {
+        "heading": "Cookies marketing",
+        "body": "Ils servent à mesurer les performances de notre marketing et, lorsque cela est autorisé, à vous montrer des publicités plus pertinentes. Vous pouvez les désactiver sans affecter votre capacité à naviguer et à acheter sur notre site."
+      },
+      "s4": {
+        "heading": "Gestion de vos préférences",
+        "body": "La plupart des navigateurs vous permettent de bloquer ou de supprimer les cookies dans leur menu de paramètres. Comme cela varie selon le navigateur, consultez la section d'aide de votre navigateur pour obtenir les instructions spécifiques à celui que vous utilisez."
+      }
+    }
+  },
+  "consumerHealthDataPrivacy": {
+    "title": "Politique de confidentialité des données de santé des consommateurs",
+    "lastUpdated": "Dernière mise à jour : décembre 2026",
+    "intro": "Cette politique décrit comment BrushIQ traite les données de santé des consommateurs au titre des lois étatiques applicables, y compris la My Health My Data Act (MHMDA) de Washington. Elle complète notre Politique de confidentialité générale et, en cas de conflit, prévaut sur celle-ci en ce qui concerne les données de santé des consommateurs, c'est-à-dire les informations personnelles liées ou raisonnablement liables à vous qui identifient votre état de santé physique ou mental passé, présent ou futur.",
+    "sections": {
+      "s1": {
+        "heading": "Ce que nous collectons, d'où cela provient et pourquoi",
+        "body": "Dans le cadre des produits BrushIQ et de l'application BrushIQ, nous pouvons collecter des données sur l'état de santé bucco-dentaire et les performances de brossage, telles que le temps de brossage, les schémas de mouvement et les données de session ; des données biométriques telles que des images buccales générées par les fonctions de scan ; des données comportementales liées à la santé telles que la fréquence de brossage et les tendances de conformité ; les informations de santé que vous fournissez volontairement lors de l'intégration ou dans l'application, telles que les symptômes ou objectifs déclarés ; et les données que nous dérivons ou inférons de ce qui précède et qui pourraient raisonnablement être utilisées pour identifier votre état de santé. Nous collectons ces données directement auprès de vous lors de l'intégration, des questionnaires et des saisies volontaires, automatiquement depuis votre appareil BrushIQ pendant l'utilisation, et en les dérivant ou en les inférant à partir de vos schémas d'utilisation. Nous utilisons ces données pour fournir nos fonctions de suivi de la santé bucco-dentaire, générer des évaluations et recommandations personnalisées, améliorer nos produits et algorithmes, assurer le support client et respecter nos obligations légales, ou pour toute autre finalité que nous décrivons au moment de la collecte ou pour laquelle vous avez donné votre consentement."
+      },
+      "s2": {
+        "heading": "Partage, consentement et géorepérage",
+        "body": "Nous partageons les données de santé des consommateurs avec des prestataires et sous-traitants — tels que des outils d'hébergement cloud, d'analyse et de support client — qui sont contractuellement limités à les utiliser pour notre compte ; nous pouvons également les divulguer lorsque la loi ou une procédure judiciaire l'exige, pour protéger la sécurité, ou dans le cadre d'une fusion ou d'une cession d'actifs, sous réserve d'obligations de confidentialité. Nous ne partageons pas les données de santé des consommateurs à des fins de publicité ciblée ou comportementale inter-contextes sans votre autorisation valable. Nous appliquons un modèle de consentement à trois niveaux : nous obtenons votre consentement opt-in avant de collecter des données de santé des consommateurs, sauf lorsque la collecte est strictement nécessaire pour fournir le produit que vous avez demandé ; nous obtenons un consentement distinct et séparé avant de les partager avec tout tiers n'agissant pas comme notre sous-traitant, sauf lorsque le partage est nécessaire pour fournir le service demandé ou intervient dans le cadre d'une opération commerciale autorisée ; et nous ne vendons pas de données de santé des consommateurs, et ne le ferons jamais sans une autorisation écrite valable et signée de votre part respectant toutes les exigences légales applicables — nous ne vendons actuellement pas de données de santé des consommateurs. Nous ne pratiquons pas non plus de géorepérage autour des établissements de santé pour identifier ou suivre les personnes cherchant des soins, ne collectons pas de données de santé des consommateurs de cette manière et n'envoyons pas de messages ciblés liés à la santé fondés sur un tel suivi."
+      },
+      "s3": {
+        "heading": "Vos droits, conservation, sécurité et contact",
+        "body": "Si vos données de santé des consommateurs ont été collectées dans l'État de Washington, ou si vous êtes résident de l'État de Washington, vous avez le droit d'accéder à une copie des données de santé des consommateurs que nous détenons à votre sujet et à une liste des tiers auxquels nous les avons partagées ou vendues, de demander leur suppression, y compris en ordonnant à nos sous-traitants de les supprimer, de retirer votre consentement à notre collecte ou à notre partage à tout moment, et de faire appel si nous refusons de donner suite à votre demande — nous répondrons aux appels dans un délai de 30 jours. Pour exercer l'un de ces droits, contactez-nous à contact@getbrushiq.com avec votre nom complet, l'adresse e-mail associée à votre compte et une description de votre demande ; nous répondrons aux demandes vérifiées dans un délai de 45 jours, que nous pouvons prolonger une fois de 45 jours supplémentaires avec notification. Nous conservons les données de santé des consommateurs uniquement aussi longtemps que nécessaire aux finalités décrites ici ou comme l'exige la loi, après quoi nous les supprimons ou les dé-identifions de manière sécurisée, et nous utilisons des mesures de protection telles que le chiffrement en transit et au repos, des contrôles d'accès et des évaluations de sécurité régulières pour les protéger ; si un incident de sécurité affecte vos données de santé des consommateurs, nous vous en informerons comme l'exige la loi. Nous pouvons mettre à jour cette politique de temps à autre, et nous vous informerons des modifications importantes par e-mail ou par un avis dans l'application avant leur entrée en vigueur ; cette politique s'applique uniquement aux données de santé des consommateurs au sens de la MHMDA, et notre Politique de confidentialité générale couvre nos autres pratiques en matière de données."
+      }
+    }
+  },
+  "termsOfSaleInternational": {
+    "title": "Conditions de vente – Commandes internationales",
+    "lastUpdated": "Dernière mise à jour : décembre 2026",
+    "intro": "Ces Conditions de vente s'appliquent en complément de nos Conditions d'utilisation générales pour les commandes expédiées en dehors des États-Unis. En passant une commande internationale, vous acceptez les conditions ci-dessous.",
+    "sections": {
+      "s1": {
+        "heading": "Prix et devise",
+        "body": "Tous les prix sur getbrushiq.com sont indiqués et facturés en dollars américains. Votre banque ou votre fournisseur de carte peut appliquer ses propres frais de conversion de devise et de transaction à l'étranger, qui échappent à notre contrôle."
+      },
+      "s2": {
+        "heading": "Douanes, droits et taxes",
+        "body": "Les commandes internationales peuvent être soumises à des droits d'importation, des frais de douane ou des taxes locales prélevés par votre pays. Ces frais, le cas échéant, sont à la charge du client et sont perçus par le transporteur ou l'autorité douanière, et non par BrushIQ."
+      },
+      "s3": {
+        "heading": "Délais de livraison",
+        "body": "Les délais de livraison internationaux varient selon la destination et peuvent être plus longs que pour les commandes nationales, en particulier si un colis est retenu pour dédouanement. Nous fournirons une fenêtre de livraison estimée lors du paiement et sur votre page de suivi de commande."
+      },
+      "s4": {
+        "heading": "Retours et remboursements",
+        "body": "Les commandes internationales sont couvertes par notre Politique de retour – Commandes internationales plutôt que par notre politique de retour standard. Veuillez consulter cette politique pour plus de détails sur les retours, remboursements et remplacements."
+      },
+      "s5": {
+        "heading": "Destinations restreintes",
+        "body": "Nous nous réservons le droit de refuser ou d'annuler des commandes vers des destinations où nous ne pouvons pas expédier de manière fiable ou où la réglementation locale empêche la vente de nos produits."
+      }
+    }
+  },
+  "copyright": {
+    "title": "Droits d'auteur",
+    "lastUpdated": "Dernière mise à jour : décembre 2026",
+    "intro": "BrushIQ prend au sérieux les allégations de violation du droit d'auteur et répondra aux notifications d'allégations de violation conformes à la loi applicable.",
+    "sections": {
+      "s1": {
+        "heading": "Signalement de réclamations pour violation du droit d'auteur",
+        "body": "Si vous estimez qu'un contenu accessible sur ou depuis getbrushiq.com enfreint vos droits d'auteur, vous pouvez en demander la suppression en adressant une notification écrite à notre agent chargé du droit d'auteur. Conformément au Digital Millennium Copyright Act (17 U.S.C. § 512) (« DMCA »), votre notification doit comprendre substantiellement les éléments suivants : votre signature physique ou électronique ; l'identification de l'œuvre protégée par le droit d'auteur que vous estimez avoir été enfreinte (ou, si votre réclamation concerne plusieurs œuvres, une liste représentative de celles-ci) ; l'identification du contenu que vous estimez porter atteinte, décrit avec suffisamment de précision pour que nous puissions le localiser ; des informations adéquates pour vous contacter, notamment votre nom, votre adresse postale, votre numéro de téléphone et, le cas échéant, votre adresse e-mail ; une déclaration indiquant que vous croyez de bonne foi que l'utilisation n'est pas autorisée par le titulaire des droits d'auteur, son agent ou la loi ; une déclaration attestant de l'exactitude des informations contenues dans votre notification ; et une déclaration, sous peine de parjure, attestant que vous êtes autorisé à agir au nom du titulaire des droits d'auteur. Si votre notification ne respecte pas toutes les exigences de la section 512(c)(3) du DMCA, elle pourrait ne pas être valable. Veuillez noter que si vous déclarez sciemment et de manière substantiellement fausse qu'un contenu du site porte atteinte aux droits d'auteur, vous pourriez être responsable de dommages-intérêts, y compris les frais et honoraires d'avocat, au titre de la section 512(f) du DMCA."
+      },
+      "s2": {
+        "heading": "Agent désigné pour le droit d'auteur",
+        "body": "Notre agent désigné pour recevoir les notifications DMCA est BrushIQ, 10300 Jefferson Blvd, Culver City, CA 90221, joignable à contact@getbrushiq.com."
+      },
+      "s3": {
+        "heading": "Contrevenants récidivistes",
+        "body": "Notre politique consiste, dans les circonstances appropriées, à désactiver et/ou résilier les comptes des utilisateurs qui sont des contrevenants récidivistes."
+      }
+    }
+  },
+  "hero": {
+    "eyebrow": "Le brossage rencontre l'intelligence",
+    "headingLine1": "Une brosse à dents plus intelligente.",
+    "headingLine2": "Pensée pour les vrais matins.",
+    "headingAlternatives": [
+      "Des soins soniques, en toute simplicité.",
+      "Un sourire plus propre, chaque jour.",
+      "Un sourire mérite des soins.",
+      "Un meilleur brossage commence ici."
+    ],
+    "subheading": "La santé bucco-dentaire est liée à votre santé générale — BrushIQ rend l'habitude quotidienne plus facile à tenir, dans quatre couleurs qui vous plairont vraiment.",
+    "features": {
+      "affirm": "3 paiements faciles avec Klarna",
+      "moneyBack": "Garantie satisfait ou remboursé",
+      "hsa": "Éligible HSA / FSA"
+    },
+    "ratingValue": "4,8 étoiles",
+    "trustedBy": "Adorée par des milliers de sourires",
+    "badges": {
+      "shipping": "Livraison gratuite dans le monde entier",
+      "warranty": "Garantie 2 ans",
+      "returns": "Retours sous 30 jours"
+    },
+    "imageAlt": "Brosse à dents intelligente BrushIQ"
+  },
+  "partnerWithUs": {
+    "eyebrow": "Communauté",
+    "title": "Devenir partenaire",
+    "intro": "Vous gérez un cabinet dentaire, une marque de bien-être ou une audience sensible à la santé bucco-dentaire ? Parlons d'une collaboration.",
+    "benefits": {
+      "b1": {
+        "heading": "Programme d'affiliation et de créateurs",
+        "body": "Gagnez des commissions en partageant BrushIQ avec votre audience, avec des liens de suivi et des paiements transparents."
+      },
+      "b2": {
+        "heading": "Vente en gros et au détail",
+        "body": "Proposez BrushIQ dans votre cabinet ou votre boutique avec des tarifs de gros pensés pour les partenaires revendeurs."
+      },
+      "b3": {
+        "heading": "Co-marketing",
+        "body": "Regroupez, faites la promotion croisée ou collaborez sur des contenus avec une marque à laquelle vos clients font déjà confiance."
+      }
+    },
+    "ctaHeading": "Parlons-en",
+    "ctaBody": "Parlez-nous un peu de votre activité et de ce que vous envisagez — nous lisons chaque message.",
+    "ctaButton": "Écrire à contact@getbrushiq.com"
   },
   "products": {
     "seoTitle": "Découvrez BrushIQ — Toutes les éditions",
@@ -385,10 +631,23 @@
       "pending": "Commande passée",
       "paid": "Paiement confirmé"
     },
+    "estimatedDelivery": {
+      "heading": "Livraison estimée",
+      "disclaimer": "Délai de livraison estimé — le délai réel peut varier."
+    },
     "itemsHeading": "Articles",
     "total": "Total",
     "shippingHeading": "Livraison à",
     "noteHeading": "Note de commande"
+  },
+  "newsletter": {
+    "heading": "Recevez des articles, des conseils et des offres de BrushIQ",
+    "placeholder": "Saisissez votre e-mail ou téléphone",
+    "submit": "S'inscrire",
+    "smsDisclaimer": "Cochez cette case pour accepter de recevoir des SMS de BrushIQ. Des tarifs standard et frais de données peuvent s'appliquer. Répondez STOP pour vous désinscrire. En vous inscrivant, vous acceptez également de recevoir des e-mails de BrushIQ.",
+    "confirmationTitle": "Vous êtes sur la liste !",
+    "confirmationBody": "Merci — nous avons vos coordonnées et vous aurez bientôt de nos nouvelles.",
+    "confirmationClose": "Fermer"
   },
   "auth": {
     "signupHeading": "Créez votre compte",
@@ -409,7 +668,14 @@
     "signUp": "S'inscrire",
     "invalidCredentials": "E-mail ou mot de passe incorrect.",
     "checkEmailHeading": "Consultez votre boîte mail",
-    "checkEmailBody": "Nous vous avons envoyé un lien de confirmation par e-mail. Cliquez dessus pour activer votre compte."
+    "checkEmailBody": "Nous vous avons envoyé un lien de confirmation par e-mail. Cliquez dessus pour activer votre compte.",
+    "loginVisualHeading": "La prochaine habitude préférée de votre sourire",
+    "loginVisualBody": "Connectez-vous pour suivre vos commandes, gérer votre compte et reprendre là où vous en étiez.",
+    "loginVisualStatRating": "Note moyenne",
+    "loginVisualStatBattery": "Autonomie de la batterie",
+    "loginVisualStatCustomers": "Clients satisfaits",
+    "signupVisualHeading": "Rejoignez des milliers de sourires satisfaits",
+    "signupVisualBody": "Créez un compte pour suivre vos commandes, enregistrer vos préférences et payer plus vite la prochaine fois."
   },
   "account": {
     "heading": "Mon compte",

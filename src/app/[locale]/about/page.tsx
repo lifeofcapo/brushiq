@@ -3,9 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { locales } from "@/i18n/routing";
 import { socialLinks } from "@/lib/consts";
-
 const VALUE_IDS = ["science", "simplicity", "sustainability"] as const;
-
 export async function generateMetadata({
   params,
 }: {
@@ -14,12 +12,10 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "about" });
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://getbrushiq.com";
-
   const languages: Record<string, string> = {};
   locales.forEach((l) => {
     languages[l] = `${siteUrl}/${l}/about`;
   });
-
   return {
     title: t("seoTitle"),
     description: t("seoDescription"),
@@ -35,7 +31,6 @@ export async function generateMetadata({
     },
   };
 }
-
 export default async function AboutPage({
   params,
 }: {
@@ -45,7 +40,6 @@ export default async function AboutPage({
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "about" });
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://getbrushiq.com";
-
   const organizationJsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -54,14 +48,12 @@ export default async function AboutPage({
     description: t("seoDescription"),
     sameAs: socialLinks.map((s) => s.href),
   };
-
   return (
     <div className="container-page max-w-3xl py-14">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
       />
-
       <p className="text-sm font-semibold uppercase tracking-wide text-brand-blue">
         {t("eyebrow")}
       </p>
@@ -69,7 +61,6 @@ export default async function AboutPage({
         {t("heading")}
       </h1>
       <p className="mt-6 text-lg text-slate-600">{t("intro")}</p>
-
       <div className="mt-10 space-y-8">
         <section>
           <h2 className="text-lg font-bold text-slate-900">
@@ -77,14 +68,12 @@ export default async function AboutPage({
           </h2>
           <p className="mt-2 text-slate-600">{t("story.body")}</p>
         </section>
-
         <section>
           <h2 className="text-lg font-bold text-slate-900">
             {t("mission.heading")}
           </h2>
           <p className="mt-2 text-slate-600">{t("mission.body")}</p>
         </section>
-
         <section>
           <h2 className="text-lg font-bold text-slate-900">
             {t("values.heading")}
@@ -103,7 +92,6 @@ export default async function AboutPage({
           </div>
         </section>
       </div>
-
       <div className="mt-12 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
         <Link href="/products" className="btn-primary">
           {t("shopCta")}

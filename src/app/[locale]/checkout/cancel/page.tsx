@@ -1,8 +1,6 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-
 export const metadata = { robots: { index: false, follow: false } };
-
 export default async function CheckoutCancelPage({
   params,
 }: {
@@ -11,7 +9,6 @@ export default async function CheckoutCancelPage({
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "checkoutCancel" });
-
   return (
     <div className="container-page flex flex-col items-center gap-4 py-24 text-center">
       <h1 className="text-2xl font-bold text-slate-900">{t("heading")}</h1>

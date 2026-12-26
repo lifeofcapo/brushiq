@@ -1,9 +1,7 @@
 "use client";
-
 import { useEffect, useState } from "react";
 import { colorOptions, galleryKeysForColor } from "@/lib/products";
 import type { ColorOptionId } from "@/types";
-
 function GalleryImage({
   imageKey,
   color,
@@ -17,9 +15,7 @@ function GalleryImage({
 }) {
   const [broken, setBroken] = useState(false);
   const hex = colorOptions.find((c) => c.id === color)?.hex ?? "#2250CE";
-
   useEffect(() => setBroken(false), [imageKey]);
-
   return (
     <div
       className={`relative flex aspect-square shrink-0 items-center justify-center overflow-hidden bg-gradient-to-br from-brand-sky/20 to-brand-blue/10 ${className}`}
@@ -45,7 +41,6 @@ function GalleryImage({
     </div>
   );
 }
-
 export default function ProductGallery({
   color,
   alt,
@@ -56,11 +51,8 @@ export default function ProductGallery({
   className?: string;
 }) {
   const [keys, setKeys] = useState(() => galleryKeysForColor(color));
-
   useEffect(() => setKeys(galleryKeysForColor(color)), [color]);
-
   const [main, ...thumbs] = keys;
-
   function selectThumb(clickedKey: string) {
     setKeys((prev) => {
       const next = [...prev];
@@ -70,7 +62,6 @@ export default function ProductGallery({
       return next;
     });
   }
-
   return (
     <div className={`flex flex-col gap-3 ${className}`}>
       <GalleryImage

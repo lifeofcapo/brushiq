@@ -3,7 +3,6 @@ import { Link } from "@/i18n/navigation";
 import { socialLinks } from "@/lib/consts";
 import SocialIcon from "./SocialIcon";
 import NewsletterSignup from "./NewsletterSignup";
-
 const LEGAL_LINKS = [
   { href: "/terms-of-use", key: "termsOfUse" },
   { href: "/terms-of-sale-international", key: "termsOfSaleInternational" },
@@ -18,15 +17,12 @@ const LEGAL_LINKS = [
   { href: "/return-policy", key: "returnPolicy" },
   { href: "/return-policy-international", key: "returnPolicyInternational" },
 ] as const;
-
 export default function Footer() {
   const t = useTranslations("footer");
   const year = new Date().getFullYear();
-
   return (
     <footer className="border-t border-slate-100 bg-slate-50">
       <NewsletterSignup />
-
       <div className="container-page grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-5">
         <div>
           <div className="flex items-center gap-2 font-extrabold text-brand-blue">
@@ -38,7 +34,6 @@ export default function Footer() {
           </div>
           <p className="mt-3 max-w-xs text-sm text-slate-500">{t("tagline")}</p>
         </div>
-
         <div>
           <h3 className="text-sm font-semibold text-slate-900">
             {t("companyHeading")}
@@ -56,7 +51,6 @@ export default function Footer() {
             </li>
           </ul>
         </div>
-
         <div>
           <h3 className="text-sm font-semibold text-slate-900">
             {t("legalHeading")}
@@ -71,7 +65,6 @@ export default function Footer() {
             ))}
           </ul>
         </div>
-
         <div>
           <h3 className="text-sm font-semibold text-slate-900">
             {t("communityHeading")}
@@ -84,7 +77,6 @@ export default function Footer() {
             </li>
           </ul>
         </div>
-
         <div>
           <h3 className="text-sm font-semibold text-slate-900">
             {t("contactHeading")}
@@ -97,7 +89,6 @@ export default function Footer() {
               contact@getbrushiq.com
             </a>
           </p>
-
           <h3 className="mt-6 text-sm font-semibold text-slate-900">
             {t("followHeading")}
           </h3>

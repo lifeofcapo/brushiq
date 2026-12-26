@@ -9,17 +9,14 @@ import Footer from "@/components/Footer";
 import AnchorScrollHandler from "@/components/AnchorScrollHandler";
 import { Analytics } from "@vercel/analytics/next";
 import "../globals.css";
-
 const hanken = Hanken_Grotesk({
   subsets: ["latin"],
   variable: "--font-hanken",
   display: "swap",
 });
-
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
 }
-
 export async function generateMetadata({
   params,
 }: {
@@ -28,13 +25,11 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "seo" });
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://getbrushiq.com";
-
   const languages: Record<string, string> = {};
   locales.forEach((l) => {
     languages[l] = `${siteUrl}/${l}`;
   });
   languages["x-default"] = `${siteUrl}/en`;
-
   return {
     metadataBase: new URL(siteUrl),
     title: {
@@ -74,7 +69,6 @@ export async function generateMetadata({
     manifest: "/site.webmanifest",
   };
 }
-
 export default async function LocaleLayout({
   children,
   params,
@@ -87,7 +81,6 @@ export default async function LocaleLayout({
     notFound();
   }
   setRequestLocale(locale);
-
   return (
     <html lang={locale} className={hanken.variable}>
       <body className="min-h-screen bg-white font-sans text-slate-900 antialiased">

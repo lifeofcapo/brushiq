@@ -1,11 +1,8 @@
 export type ColorOptionId = "white" | "pink" | "sky" | "green";
-
 export interface ProductSelection {
   color: ColorOptionId;
 }
-
 export type CartItemKind = "brush" | "accessory";
-
 export interface CartItem {
   id: string;
   kind: CartItemKind;
@@ -16,7 +13,6 @@ export interface CartItem {
   quantity: number;
   unitPriceCents: number;
 }
-
 export interface Order {
   order_number: string;
   status: "pending" | "paid" | "cancelled";
@@ -33,7 +29,6 @@ export interface Order {
     postal_code?: string | null;
     country?: string | null;
   } | null;
-
   billing: {
     name?: string | null;
     line1?: string | null;

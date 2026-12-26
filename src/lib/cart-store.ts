@@ -1,11 +1,9 @@
 "use client";
-
 import { create } from "zustand";
 import { persist, createJSONStorage } from "zustand/middleware";
 import { CartItem, ProductSelection } from "@/types";
 import { computeUnitPriceCents, selectionToId } from "@/lib/products";
 import { computeAccessoryPriceCents } from "@/lib/accessories";
-
 interface CartState {
   items: CartItem[];
   /** Add (or increment) the configurable BrushIQ toothbrush. */
@@ -18,7 +16,6 @@ interface CartState {
   totalCents: () => number;
   totalQuantity: () => number;
 }
-
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 function migrateLegacyItem(item: any): CartItem {
   // Pre-"compliments" carts stored { id: color, selection: { color }, ... }
@@ -32,7 +29,6 @@ function migrateLegacyItem(item: any): CartItem {
     unitPriceCents: item.unitPriceCents,
   };
 }
-
 export const useCartStore = create<CartState>()(
   persist(
     (set, get) => ({

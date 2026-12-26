@@ -4,52 +4,41 @@ import { supabase } from "@/lib/supabase";
 import type { CartItem, Order } from "@/types";
 import { colorOptions } from "@/lib/products";
 import { accessories } from "@/lib/accessories";
-
 export const metadata = { robots: { index: false, follow: false } };
-
 const STATUS_STEPS = ["pending", "paid"] as const;
-
 export default async function TrackOrderPage({
   params,
 }: {
   params: Promise<{ locale: string; token: string }>;
 }) {
   const { locale, token } = await params;
-
   // Order numbers always look like BQ-XXXXXXXX. Anything else definitely
   // isn't an order, so bail out to the normal 404 page without querying.
   if (!/^BQ-[A-Z0-9]{6,12}$/i.test(token)) {
     notFound();
   }
-
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "track" });
   const tp = await getTranslations({ locale, namespace: "product" });
   const ta = await getTranslations({ locale, namespace: "accessories" });
-
   const { data: order, error } = await supabase
     .from("orders")
     .select("*")
     .eq("order_number", token.toUpperCase())
     .maybeSingle<Order>();
-
   if (error) {
     console.error("Order lookup failed:", error);
     throw new Error("Unable to retrieve order");
   }
-
   if (!order) {
     notFound();
   }
-
   // Estimated delivery is always shown as 10 days from today.
   const estimatedDelivery = new Date();
   estimatedDelivery.setDate(estimatedDelivery.getDate() + 10);
-
   const items: CartItem[] = Array.isArray(order.items) ? order.items : [];
   const currentStepIndex =
     order.status === "paid" ? 1 : order.status === "cancelled" ? -1 : 0;
-
   return (
     <div className="container-page max-w-2xl py-14">
       <p className="text-sm font-semibold uppercase tracking-wide text-brand-blue">
@@ -58,7 +47,6 @@ export default async function TrackOrderPage({
       <h1 className="mt-2 text-2xl font-extrabold text-slate-900 sm:text-3xl">
         {t("heading")} <span className="font-mono">{order.order_number}</span>
       </h1>
-
       {order.status === "cancelled" ? (
         <p className="mt-4 rounded-lg bg-red-50 px-4 py-3 text-sm text-red-600">
           {t("cancelled")}
@@ -98,7 +86,6 @@ export default async function TrackOrderPage({
           ))}
         </div>
       )}
-
       {order.status !== "cancelled" && (
         <div className="card mt-8 bg-brand-sky/10">
           <h2 className="text-lg font-bold text-slate-900">
@@ -116,7 +103,6 @@ export default async function TrackOrderPage({
           </p>
         </div>
       )}
-
       <div className="card mt-8">
         <h2 className="text-lg font-bold text-slate-900">
           {t("itemsHeading")}
@@ -136,7 +122,6 @@ export default async function TrackOrderPage({
               : accessory
                 ? ta(`items.${accessory.translationKey}.name`)
                 : item.accessoryId;
-
             return (
               <li key={index} className="flex items-center gap-3">
                 <span
@@ -164,7 +149,6 @@ export default async function TrackOrderPage({
           </span>
         </div>
       </div>
-
       {(order.shipping || order.email || order.phone) && (
         <div className="card mt-6">
           <h2 className="text-lg font-bold text-slate-900">
@@ -189,7 +173,6 @@ export default async function TrackOrderPage({
           </dl>
         </div>
       )}
-
       {order.order_note && (
         <div className="card mt-6">
           <h2 className="text-lg font-bold text-slate-900">

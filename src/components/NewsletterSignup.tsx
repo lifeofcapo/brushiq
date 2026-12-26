@@ -1,14 +1,11 @@
 "use client";
-
 import { useState, type FormEvent } from "react";
 import { useTranslations } from "next-intl";
-
 export default function NewsletterSignup() {
   const t = useTranslations("newsletter");
   const [value, setValue] = useState("");
   const [smsOptIn, setSmsOptIn] = useState(false);
   const [showConfirmation, setShowConfirmation] = useState(false);
-
   function handleSubmit(e: FormEvent) {
     e.preventDefault();
     if (!value.trim()) return;
@@ -16,12 +13,10 @@ export default function NewsletterSignup() {
     setValue("");
     setSmsOptIn(false);
   }
-
   return (
     <div className="bg-slate-900 py-12 text-center text-white">
       <div className="container-page flex flex-col items-center">
         <h2 className="text-xl font-bold sm:text-2xl">{t("heading")}</h2>
-
         <form
           onSubmit={handleSubmit}
           className="mt-5 flex w-full max-w-xl flex-col justify-center gap-3 sm:flex-row"
@@ -36,7 +31,6 @@ export default function NewsletterSignup() {
             aria-label={t("placeholder")}
             className="w-full rounded-full border border-white/20 bg-white px-5 py-3 text-center text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-blue sm:flex-1"
           />
-
           <button
             type="submit"
             className="shrink-0 rounded-full bg-brand-blue px-6 py-3 text-sm font-bold text-white transition hover:bg-brand-blue/90"
@@ -44,7 +38,6 @@ export default function NewsletterSignup() {
             {t("submit")}
           </button>
         </form>
-
         <label className="mt-3 flex max-w-xl items-start justify-center gap-2 text-left text-xs text-slate-400">
           <input
             type="checkbox"
@@ -55,7 +48,6 @@ export default function NewsletterSignup() {
           <span>{t("smsDisclaimer")}</span>
         </label>
       </div>
-
       {showConfirmation && (
         <div
           role="dialog"

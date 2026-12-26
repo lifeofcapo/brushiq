@@ -1,7 +1,6 @@
 import { ColorOptionId, ProductSelection } from "@/types";
 import type { Locale } from "@/i18n/routing";
 import { locales } from "@/i18n/routing";
-
 // Launch offer: the toothbrush's real, charged price (every color costs
 // the same) ...
 export const BASE_PRICE_CENTS = 4995;
@@ -10,25 +9,20 @@ export const BASE_PRICE_CENTS = 4995;
 export const ORIGINAL_PRICE_CENTS = 7136;
 export const LAUNCH_OFFER_SAVINGS_CENTS =
   ORIGINAL_PRICE_CENTS - BASE_PRICE_CENTS;
-
 export const colorOptions: { id: ColorOptionId; hex: string }[] = [
   { id: "white", hex: "#F5F7FB" },
   { id: "pink", hex: "#F4A6C1" },
   { id: "sky", hex: "#8ABDFF" },
   { id: "green", hex: "#3E757A" },
 ];
-
 // Every color costs the same — the only choice left is color.
 export function computeUnitPriceCents(selection: ProductSelection): number {
   return BASE_PRICE_CENTS;
 }
-
 export function selectionToId(selection: ProductSelection): string {
   return selection.color;
 }
-
 export const defaultSelection: ProductSelection = { color: "white" };
-
 /**
  * "Collection" catalog, similar to Shopify's product listing pages — one
  * entry per color, each with its own SEO-friendly, per-locale URL slug.
@@ -46,7 +40,6 @@ export interface CatalogEntry {
   /** The URL slug for each locale, e.g. slugs.es === "blanco-perla" */
   slugs: Record<Locale, string>;
 }
-
 export const catalog: CatalogEntry[] = [
   {
     baseSlug: "signature-pink",
@@ -105,7 +98,6 @@ export const catalog: CatalogEntry[] = [
     },
   },
 ];
-
 /** Find a catalog entry by its localized URL slug, for a given locale. */
 export function getCatalogEntryBySlug(
   locale: Locale,
@@ -113,7 +105,6 @@ export function getCatalogEntryBySlug(
 ): CatalogEntry | undefined {
   return catalog.find((entry) => entry.slugs[locale] === slug);
 }
-
 /** Find a catalog entry by its canonical (English) baseSlug — used for
  *  translation lookups (products.items.{baseSlug}.*) regardless of locale. */
 export function getCatalogEntryByBaseSlug(
@@ -121,16 +112,13 @@ export function getCatalogEntryByBaseSlug(
 ): CatalogEntry | undefined {
   return catalog.find((entry) => entry.baseSlug === baseSlug);
 }
-
 /** The localized URL path for a product, e.g. "/products/blanco-perla" for es. */
 export function productPath(locale: Locale, entry: CatalogEntry): string {
   return `/products/${entry.slugs[locale]}`;
 }
-
 export function imageKeyForColor(color: ColorOptionId): string {
   return `brushiq-${color}`;
 }
-
 /**
  * Each color has one main photo and up to four secondary photos, used by
  * ProductGallery. File naming convention under /public/images/products/:
@@ -141,5 +129,4 @@ export function galleryKeysForColor(color: ColorOptionId): string[] {
   const base = imageKeyForColor(color);
   return [`${base}-1`, `${base}-2`, `${base}-3`, `${base}-4`, `${base}-5`];
 }
-
 export { locales };

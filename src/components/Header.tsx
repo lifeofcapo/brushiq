@@ -1,20 +1,16 @@
 "use client";
-
 import { useTranslations, useLocale } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { useCartStore } from "@/lib/cart-store";
 import { useEffect, useState } from "react";
 import LanguageSwitcher from "./LanguageSwitcher";
-
 export default function Header() {
   const t = useTranslations("nav");
   const locale = useLocale();
   const totalQuantity = useCartStore((s) => s.totalQuantity());
   const [mounted, setMounted] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
-
   useEffect(() => setMounted(true), []);
-
   // Close the menu whenever the viewport grows back to desktop width.
   useEffect(() => {
     function onResize() {
@@ -23,7 +19,6 @@ export default function Header() {
     window.addEventListener("resize", onResize);
     return () => window.removeEventListener("resize", onResize);
   }, []);
-
   // Lock page scroll while the mobile menu is open.
   useEffect(() => {
     document.body.style.overflow = menuOpen ? "hidden" : "";
@@ -31,7 +26,6 @@ export default function Header() {
       document.body.style.overflow = "";
     };
   }, [menuOpen]);
-
   return (
     <header className="sticky top-0 z-50 border-b border-slate-100 bg-white/90 backdrop-blur">
       <div className="container-page flex h-16 items-center justify-between gap-4">
@@ -42,7 +36,6 @@ export default function Header() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/brushiq-logo.svg" alt="BrushIQ" className="h-8 w-auto" />
         </Link>
-
         <nav className="hidden items-center gap-8 text-base font-medium text-slate-700 md:flex">
           <Link href="/products" className="nav-link hover:text-brand-blue">
             {t("products")}
@@ -60,7 +53,6 @@ export default function Header() {
             {t("faq")}
           </a>
         </nav>
-
         <div className="flex items-center gap-3">
           <LanguageSwitcher />
           <Link
@@ -116,7 +108,6 @@ export default function Header() {
               </span>
             )}
           </Link>
-
           <button
             type="button"
             onClick={() => setMenuOpen((v) => !v)}
@@ -153,7 +144,6 @@ export default function Header() {
           </button>
         </div>
       </div>
-
       {/* Mobile menu panel */}
       {menuOpen && (
         <nav className="border-t border-slate-100 bg-white md:hidden">

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import CheckoutForm from "@/components/CheckoutForm";
-
 export async function generateMetadata({
   params,
 }: {
@@ -11,7 +10,6 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: "checkout" });
   return { title: t("heading"), robots: { index: false, follow: false } };
 }
-
 export default async function CheckoutPage({
   params,
 }: {

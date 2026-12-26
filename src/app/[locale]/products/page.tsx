@@ -7,7 +7,6 @@ import ProductImage from "@/components/ProductImage";
 import AccessoryImage from "@/components/AccessoryImage";
 import LaunchOfferBadge from "@/components/LaunchOfferBadge";
 import Reveal from "@/components/Reveal";
-
 export async function generateMetadata({
   params,
 }: {
@@ -16,7 +15,6 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "products" });
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://getbrushiq.com";
-
   return {
     title: t("seoTitle"),
     description: t("seoDescription"),
@@ -29,7 +27,6 @@ export async function generateMetadata({
     },
   };
 }
-
 export default async function ProductsPage({
   params,
 }: {
@@ -40,9 +37,7 @@ export default async function ProductsPage({
   const t = await getTranslations({ locale, namespace: "products" });
   const ta = await getTranslations({ locale, namespace: "accessories" });
   const typedLocale = locale as Locale;
-
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://getbrushiq.com";
-
   const itemListJsonLd = {
     "@context": "https://schema.org",
     "@type": "ItemList",
@@ -61,14 +56,12 @@ export default async function ProductsPage({
       })),
     ],
   };
-
   return (
     <div className="container-page py-14">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListJsonLd) }}
       />
-
       <Reveal className="text-center">
         <h1 className="text-3xl font-extrabold text-slate-900 sm:text-4xl">
           {t("heading")}
@@ -77,7 +70,6 @@ export default async function ProductsPage({
           {t("subheading")}
         </p>
       </Reveal>
-
       <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
         {catalog.map((entry, index) => {
           return (
@@ -111,7 +103,6 @@ export default async function ProductsPage({
           );
         })}
       </div>
-
       <Reveal className="mt-20">
         <h2 className="text-2xl font-extrabold text-slate-900">
           {ta("sectionHeading")}
@@ -120,7 +111,6 @@ export default async function ProductsPage({
           {ta("sectionSubheading")}
         </p>
       </Reveal>
-
       <div className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
         {accessories.map((entry, index) => (
           <Reveal key={entry.id} delayMs={index * 60}>

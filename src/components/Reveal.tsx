@@ -1,7 +1,5 @@
 "use client";
-
 import { useEffect, useRef, useState } from "react";
-
 export default function Reveal({
   children,
   delayMs = 0,
@@ -15,11 +13,9 @@ export default function Reveal({
 }) {
   const ref = useRef<HTMLElement | null>(null);
   const [visible, setVisible] = useState(false);
-
   useEffect(() => {
     const node = ref.current;
     if (!node) return;
-
     // If the element is already on screen on mount (e.g. above the fold),
     // reveal it right away instead of waiting for a scroll event.
     const rect = node.getBoundingClientRect();
@@ -27,7 +23,6 @@ export default function Reveal({
       const timer = setTimeout(() => setVisible(true), delayMs);
       return () => clearTimeout(timer);
     }
-
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
@@ -40,7 +35,6 @@ export default function Reveal({
     observer.observe(node);
     return () => observer.disconnect();
   }, [delayMs]);
-
   return (
     // @ts-expect-error -- dynamic tag with a shared ref/className contract
     <Tag ref={ref} className={`reveal ${visible ? "is-visible" : ""} ${className}`}>

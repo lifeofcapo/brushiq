@@ -19,25 +19,20 @@ export const socialLinks = [
     href: "https://www.facebook.com/share/1FW53D4SVH/?mibextid=wwXIfr",
   },
 ] as const;
-
 export type SocialLinkName = (typeof socialLinks)[number]["name"];
-
 export const COLOR_LABELS: Record<string, string> = {
   white: "Pearl White",
   pink: "Blossom Pink",
   sky: "Sky Blue",
   green: "Deep Teal",
 };
-
 export const ACCESSORY_LABELS: Record<string, string> = {
   "tongue-care-set": "Tongue Care Set",
   "hydroxyapatite-toothpaste": "Hydroxyapatite Toothpaste",
   "cool-peppermint-mouthwash": "Mouthwash · Cool Peppermint",
   "pure-mint-mouth-spray": "Mint Mouth Spray · Pure Mint",
 };
-
 export const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
 export const ALL_SUPPORTED_SHIPPING_COUNTRIES = [
   "AD",
   "AE",
@@ -274,5 +269,4 @@ export const ALL_SUPPORTED_SHIPPING_COUNTRIES = [
   "ZM",
   "ZW",
 ] as const;
-
 export const CHECKOUT_SESSION_LIFETIME_MINUTES = 60;
