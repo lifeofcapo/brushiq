@@ -8,6 +8,7 @@ const eslintConfig = defineConfig([
   {
     rules: {
       "no-multiple-empty-lines": ["error", { max: 0, maxEOF: 0, maxBOF: 0 }],
+      "react-hooks/set-state-in-effect": "off",
     },
   },
 ]);

@@ -8,7 +8,6 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import AnchorScrollHandler from "@/components/AnchorScrollHandler";
 import { Analytics } from "@vercel/analytics/next";
-import "../globals.css";
 const hanken = Hanken_Grotesk({
   subsets: ["latin"],
   variable: "--font-hanken",
