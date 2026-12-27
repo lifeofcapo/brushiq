@@ -88,6 +88,7 @@ export async function POST(req: NextRequest) {
     const session = await stripe.checkout.sessions.create({
       mode: "payment",
       line_items,
+      managed_payments: { enabled: false },
       excluded_payment_method_types: ["paypal"],
       customer_email: email || undefined,
       phone_number_collection: { enabled: true },
