@@ -126,6 +126,7 @@ export default async function ProductDetailPage({
           locale={locale}
           initialSelection={{ color: brushEntry.color }}
           lockColor
+          showReviews
         />
       </>
     );

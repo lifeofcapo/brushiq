@@ -16,10 +16,15 @@ export default function ProductConfigurator({
   locale,
   initialSelection = defaultSelection,
   lockColor = false,
+  showReviews = false,
 }: {
   locale: string;
   initialSelection?: ProductSelection;
   lockColor?: boolean;
+  /** Customer reviews only make sense on a single product's own page, not
+   *  on the homepage configurator — so this defaults to off and the product
+   *  detail page turns it on explicitly. */
+  showReviews?: boolean;
 }) {
   const t = useTranslations("product");
   const router = useRouter();
@@ -58,60 +63,62 @@ export default function ProductConfigurator({
             <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
               {t("title")}
             </h1>
-            <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1.5">
-              <div className="flex items-center gap-1.5">
-                <span
-                  className="flex items-center gap-0.5 text-amber-400"
-                  aria-hidden
-                >
-                  {Array.from({ length: 5 }).map((_, i) => (
-                    <svg
-                      key={i}
-                      width="16"
-                      height="16"
-                      viewBox="0 0 20 20"
-                      fill="currentColor"
-                    >
-                      <path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1 1 5.8L10 14.9l-5.21 2.74 1-5.8-4.21-4.1 5.82-.85L10 1.5z" />
-                    </svg>
-                  ))}
-                </span>
-                <span className="text-sm font-bold text-slate-900">
-                  {t("ratingBadgeValue")}
-                  <span className="font-medium text-slate-400">
-                    {t("ratingBadgeOutOf")}
+            {showReviews && (
+              <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1.5">
+                <div className="flex items-center gap-1.5">
+                  <span
+                    className="flex items-center gap-0.5 text-amber-400"
+                    aria-hidden
+                  >
+                    {Array.from({ length: 5 }).map((_, i) => (
+                      <svg
+                        key={i}
+                        width="16"
+                        height="16"
+                        viewBox="0 0 20 20"
+                        fill="currentColor"
+                      >
+                        <path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1 1 5.8L10 14.9l-5.21 2.74 1-5.8-4.21-4.1 5.82-.85L10 1.5z" />
+                      </svg>
+                    ))}
                   </span>
+                  <span className="text-sm font-bold text-slate-900">
+                    {t("ratingBadgeValue")}
+                    <span className="font-medium text-slate-400">
+                      {t("ratingBadgeOutOf")}
+                    </span>
+                  </span>
+                </div>
+                <span className="text-slate-300" aria-hidden>
+                  |
+                </span>
+                <span className="inline-flex items-center gap-1.5 text-sm text-slate-500">
+                  <svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden
+                    className="text-brand-blue"
+                  >
+                    <path
+                      d="M12 2 3.5 5.5v6c0 5 3.6 8.5 8.5 10.5 4.9-2 8.5-5.5 8.5-10.5v-6L12 2Z"
+                      stroke="currentColor"
+                      strokeWidth="1.6"
+                      strokeLinejoin="round"
+                    />
+                    <path
+                      d="m8.5 12 2.4 2.4L16 9"
+                      stroke="currentColor"
+                      strokeWidth="1.6"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
+                  </svg>
+                  {t("trustedBy")}
                 </span>
               </div>
-              <span className="text-slate-300" aria-hidden>
-                |
-              </span>
-              <span className="inline-flex items-center gap-1.5 text-sm text-slate-500">
-                <svg
-                  width="14"
-                  height="14"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  aria-hidden
-                  className="text-brand-blue"
-                >
-                  <path
-                    d="M12 2 3.5 5.5v6c0 5 3.6 8.5 8.5 10.5 4.9-2 8.5-5.5 8.5-10.5v-6L12 2Z"
-                    stroke="currentColor"
-                    strokeWidth="1.6"
-                    strokeLinejoin="round"
-                  />
-                  <path
-                    d="m8.5 12 2.4 2.4L16 9"
-                    stroke="currentColor"
-                    strokeWidth="1.6"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  />
-                </svg>
-                {t("trustedBy")}
-              </span>
-            </div>
+            )}
             <p className="mt-4 text-base text-slate-600">{t("description")}</p>
             <div className="mt-8">
               <LaunchOfferBadge locale={locale} />
@@ -220,7 +227,7 @@ export default function ProductConfigurator({
           </Reveal>
         </div>
       </div>
-      <ReviewsList />
+      {showReviews && <ReviewsList />}
       <div
         className="fixed inset-x-0 bottom-0 z-40 border-t border-slate-100 bg-white/95 px-4 pb-[max(env(safe-area-inset-bottom),0.75rem)] pt-3 shadow-[0_-4px_16px_rgba(15,23,42,0.08)] backdrop-blur md:hidden"
         role="region"
