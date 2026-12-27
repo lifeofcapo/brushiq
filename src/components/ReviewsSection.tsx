@@ -45,12 +45,6 @@ function Stars({ count }: { count: number }) {
     </div>
   );
 }
-/**
- * Big photo on top (customer selfie / product-in-use shot). Until a real
- * file is placed at /public/images/reviews/{id}.webp this area shows a
- * colored placeholder with the reviewer's initial instead of collapsing to
- * nothing, so the card layout always reserves the space for it.
- */
 function ReviewPhoto({ id, name }: { id: string; name: string }) {
   const [broken, setBroken] = useState(false);
   const initial = name.trim().charAt(0).toUpperCase() || "B";
@@ -65,8 +59,6 @@ function ReviewPhoto({ id, name }: { id: string; name: string }) {
           onError={() => setBroken(true)}
         />
       ) : (
-        // Swap in a real photo at /public/images/reviews/{id}.webp — this
-        // placeholder disappears automatically once that file exists.
         <div className="flex h-full w-full items-center justify-center">
           <span className="flex h-16 w-16 items-center justify-center rounded-full bg-white/70 text-2xl font-bold text-brand-blue">
             {initial}
@@ -84,9 +76,7 @@ function ReviewCard({ id }: { id: (typeof REVIEW_IDS)[number] }) {
       <ReviewPhoto id={id} name={author} />
       <div className="flex flex-1 flex-col gap-2 p-5">
         <Stars count={RATINGS[id]} />
-        <p className="text-sm text-slate-600">
-          &ldquo;{t(`items.${id}.text`)}&rdquo;
-        </p>
+        <p className="text-sm text-slate-600">{t(`items.${id}.text`)}</p>
         <p className="mt-auto pt-2 text-sm font-semibold text-slate-900">
           {author}
         </p>
