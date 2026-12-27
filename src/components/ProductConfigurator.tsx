@@ -8,7 +8,6 @@ import { useCartStore } from "@/lib/cart-store";
 import type { ProductSelection } from "@/types";
 import ProductGallery from "./ProductGallery";
 import Reveal from "./Reveal";
-import LaunchOfferBadge from "./LaunchOfferBadge";
 import PaymentIcons from "./PaymentIcons";
 import ReviewsList from "./ReviewsList";
 const SPEC_IDS = ["s1", "s2", "s3", "s4"] as const;
@@ -120,9 +119,6 @@ export default function ProductConfigurator({
               </div>
             )}
             <p className="mt-4 text-base text-slate-600">{t("description")}</p>
-            <div className="mt-8">
-              <LaunchOfferBadge locale={locale} />
-            </div>
           </Reveal>
           {!lockColor && (
             <Reveal delayMs={80} className="mt-8">
@@ -177,18 +173,120 @@ export default function ProductConfigurator({
             </button>
           </Reveal>
           <Reveal delayMs={180}>
-            <ul className="mt-8 grid grid-cols-2 gap-3 text-sm text-slate-600">
-              <li className="flex items-center gap-2">
-                ✓ {t("perks.shipping")}
+            <ul className="mt-8 grid grid-cols-2 gap-3 text-sm">
+              <li className="flex items-center gap-2.5 rounded-full border border-slate-200 bg-white px-4 py-3">
+                <svg
+                  className="h-5 w-5 flex-shrink-0 text-slate-900"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden
+                >
+                  <path
+                    d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z"
+                    stroke="currentColor"
+                    strokeWidth="1.6"
+                  />
+                  <path
+                    d="m8.5 12.5 2.3 2.3L16 9.5"
+                    stroke="currentColor"
+                    strokeWidth="1.6"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+                <span className="font-medium text-slate-700">
+                  {t("perks.warranty")}
+                </span>
               </li>
-              <li className="flex items-center gap-2">
-                ✓ {t("perks.warranty")}
+              <li className="flex items-center gap-2.5 rounded-full border border-slate-200 bg-white px-4 py-3">
+                <svg
+                  className="h-5 w-5 flex-shrink-0 text-slate-900"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden
+                >
+                  <path
+                    d="M4 13v-1a8 8 0 0 1 16 0v1"
+                    stroke="currentColor"
+                    strokeWidth="1.6"
+                    strokeLinecap="round"
+                  />
+                  <rect
+                    x="3"
+                    y="13"
+                    width="4"
+                    height="6"
+                    rx="1.5"
+                    stroke="currentColor"
+                    strokeWidth="1.6"
+                  />
+                  <rect
+                    x="17"
+                    y="13"
+                    width="4"
+                    height="6"
+                    rx="1.5"
+                    stroke="currentColor"
+                    strokeWidth="1.6"
+                  />
+                  <path
+                    d="M20 19v1a2 2 0 0 1-2 2h-3"
+                    stroke="currentColor"
+                    strokeWidth="1.6"
+                    strokeLinecap="round"
+                  />
+                </svg>
+                <span className="font-medium text-slate-700">
+                  {t("perks.battery")}
+                </span>
               </li>
-              <li className="flex items-center gap-2">
-                ✓ {t("perks.returns")}
+              <li className="flex items-center gap-2.5 rounded-full border border-slate-200 bg-white px-4 py-3">
+                <svg
+                  className="h-5 w-5 flex-shrink-0 text-slate-900"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden
+                >
+                  <path
+                    d="M3 7h11v8H3z"
+                    stroke="currentColor"
+                    strokeWidth="1.6"
+                    strokeLinejoin="round"
+                  />
+                  <path
+                    d="M14 10h4l3 3v2h-7z"
+                    stroke="currentColor"
+                    strokeWidth="1.6"
+                    strokeLinejoin="round"
+                  />
+                  <circle
+                    cx="7"
+                    cy="18"
+                    r="1.6"
+                    stroke="currentColor"
+                    strokeWidth="1.4"
+                  />
+                  <circle
+                    cx="17.5"
+                    cy="18"
+                    r="1.6"
+                    stroke="currentColor"
+                    strokeWidth="1.4"
+                  />
+                </svg>
+                <span className="font-medium text-slate-700">
+                  {t("perks.shipping")}
+                </span>
               </li>
-              <li className="flex items-center gap-2">
-                ✓ {t("perks.battery")}
+              <li className="flex items-center gap-2.5 rounded-full border border-slate-200 bg-white px-4 py-3">
+                <img
+                  src="https://feno.co/cdn/shop/t/132/assets/icon-money-back.png?v=52340026424874816571788888662"
+                  alt=""
+                  className="h-5 w-5 flex-shrink-0 object-contain"
+                />
+                <span className="font-medium text-slate-700">
+                  {t("perks.returns")}
+                </span>
               </li>
             </ul>
           </Reveal>
@@ -234,9 +332,6 @@ export default function ProductConfigurator({
         aria-label={t("addToCart")}
       >
         <div className="flex items-center gap-3">
-          <div className="shrink-0">
-            <LaunchOfferBadge locale={locale} size="compact" />
-          </div>
           <button
             type="button"
             onClick={handleStickyAddToCart}

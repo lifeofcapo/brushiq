@@ -5,7 +5,6 @@ import { accessories, accessoryPath } from "@/lib/accessories";
 import type { Locale } from "@/i18n/routing";
 import ProductImage from "@/components/ProductImage";
 import AccessoryImage from "@/components/AccessoryImage";
-import LaunchOfferBadge from "@/components/LaunchOfferBadge";
 import Reveal from "@/components/Reveal";
 export async function generateMetadata({
   params,
@@ -91,9 +90,6 @@ export default async function ProductsPage({
                   <p className="mt-1 text-sm text-slate-500">
                     {t(`items.${entry.baseSlug}.tagline`)}
                   </p>
-                  <div className="mt-4">
-                    <LaunchOfferBadge locale={locale} size="compact" />
-                  </div>
                   <span className="nav-link mt-4 inline-block text-sm font-semibold text-brand-blue">
                     {t("viewDetails")} →
                   </span>

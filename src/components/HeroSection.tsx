@@ -31,8 +31,8 @@ export default async function HeroSection() {
             <div className="mt-5 flex flex-col gap-2">
               <div className="flex items-center gap-3">
                 <img
-                  src="https://feno.co/cdn/shop/t/132/assets/Affirm_Logo.svg?v=5353759715024229901788888659"
-                  alt="Affirm"
+                  src="/images/payments/Klarna-badge.svg"
+                  alt="Klarna"
                   className="h-7 w-10 object-contain"
                 />
                 <p className="text-base font-medium text-slate-600">
