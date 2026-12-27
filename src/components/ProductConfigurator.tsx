@@ -3,13 +3,23 @@ import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { useRouter } from "@/i18n/navigation";
 import clsx from "clsx";
-import { colorOptions, defaultSelection } from "@/lib/products";
+import {
+  colorOptions,
+  defaultSelection,
+  computeUnitPriceCents,
+} from "@/lib/products";
 import { useCartStore } from "@/lib/cart-store";
 import type { ProductSelection } from "@/types";
 import ProductGallery from "./ProductGallery";
 import Reveal from "./Reveal";
 import PaymentIcons from "./PaymentIcons";
 import ReviewsList from "./ReviewsList";
+function formatPrice(cents: number, locale: string) {
+  return new Intl.NumberFormat(locale, {
+    style: "currency",
+    currency: "USD",
+  }).format(cents / 100);
+}
 const SPEC_IDS = ["s1", "s2", "s3", "s4"] as const;
 export default function ProductConfigurator({
   locale,
@@ -20,9 +30,6 @@ export default function ProductConfigurator({
   locale: string;
   initialSelection?: ProductSelection;
   lockColor?: boolean;
-  /** Customer reviews only make sense on a single product's own page, not
-   *  on the homepage configurator — so this defaults to off and the product
-   *  detail page turns it on explicitly. */
   showReviews?: boolean;
 }) {
   const t = useTranslations("product");
@@ -62,6 +69,9 @@ export default function ProductConfigurator({
             <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
               {t("title")}
             </h1>
+            <p className="mt-3 text-2xl font-bold text-brand-blue">
+              {formatPrice(computeUnitPriceCents(selection), locale)}
+            </p>
             {showReviews && (
               <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1.5">
                 <div className="flex items-center gap-1.5">

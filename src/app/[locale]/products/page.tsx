@@ -1,6 +1,11 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { catalog, galleryKeysForColor, productPath } from "@/lib/products";
+import {
+  catalog,
+  galleryKeysForColor,
+  productPath,
+  computeUnitPriceCents,
+} from "@/lib/products";
 import { accessories, accessoryPath } from "@/lib/accessories";
 import type { Locale } from "@/i18n/routing";
 import ProductImage from "@/components/ProductImage";
@@ -37,6 +42,10 @@ export default async function ProductsPage({
   const ta = await getTranslations({ locale, namespace: "accessories" });
   const typedLocale = locale as Locale;
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://getbrushiq.com";
+  const priceFormatter = new Intl.NumberFormat(locale, {
+    style: "currency",
+    currency: "USD",
+  });
   const itemListJsonLd = {
     "@context": "https://schema.org",
     "@type": "ItemList",
@@ -71,6 +80,7 @@ export default async function ProductsPage({
       </Reveal>
       <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
         {catalog.map((entry, index) => {
+          const priceCents = computeUnitPriceCents({ color: entry.color });
           return (
             <Reveal key={entry.baseSlug} delayMs={index * 60}>
               <a
@@ -89,6 +99,9 @@ export default async function ProductsPage({
                   </h2>
                   <p className="mt-1 text-sm text-slate-500">
                     {t(`items.${entry.baseSlug}.tagline`)}
+                  </p>
+                  <p className="mt-3 font-bold text-brand-blue">
+                    {priceFormatter.format(priceCents / 100)}
                   </p>
                   <span className="nav-link mt-4 inline-block text-sm font-semibold text-brand-blue">
                     {t("viewDetails")} →
