@@ -43,9 +43,9 @@
     "added": "Adicionado ✓",
     "perks": {
       "shipping": "Envio grátis para todo o mundo",
-      "warranty": "2 anos de garantia",
-      "returns": "Devolução em 30 dias",
-      "battery": "30 dias de bateria"
+      "warranty": "Pagamento seguro",
+      "returns": "Garantia de devolução do dinheiro de 30 dias",
+      "battery": "Apoio ao cliente dedicado"
     },
     "detailedHeading": "Porque é que as pessoas mudam para a BrushIQ",
     "detailedParagraphs": {
@@ -74,7 +74,11 @@
     "launchOffer": {
       "badge": "Oferta de lançamento",
       "youSave": "Poupa {amount}"
-    }
+    },
+    "ratingBadgeValue": "4,9",
+    "ratingBadgeOutOf": "/5",
+    "trustedBy": "Com a confiança de mais de 1.000 clientes",
+    "payWithHeading": "Pague em segurança com"
   },
   "reviews": {
     "verifiedBadge": "Comprador verificado",
@@ -750,5 +754,134 @@
     },
     "shopCta": "Compre BrushIQ",
     "contactCta": "Contacte-nos"
+  },
+  "productReviews": {
+    "heading": "O que dizem os clientes",
+    "subheading": "Opiniões reais de clientes reais da BrushIQ.",
+    "verifiedBadge": "Comprador verificado",
+    "helpfulPrompt": "Esta avaliação foi útil?",
+    "ratingSummary": "{rating} de 5 · {count} avaliações",
+    "basedOn": "Com base em {count} avaliações",
+    "wouldRecommend": "recomendaria estes produtos",
+    "sortLabel": "Ordenar por",
+    "sortMostRecent": "Mais recentes",
+    "sortOldest": "Mais antigas",
+    "items": {
+      "r1": {
+        "text": "Um aparelho muito porreiro! Chegou numa embalagem bonita, está tudo a funcionar e, à primeira vista, limpa bem os dentes.",
+        "author": "Savely D.",
+        "rating": 5
+      },
+      "r2": {
+        "text": "Está bem, é fácil de usar, mas os meus dentes não estão mais brancos e não chega à parte de trás dos dentes.",
+        "author": "Scott B.",
+        "rating": 4
+      },
+      "r3": {
+        "text": "O produto chegou rapidamente e a qualidade superou as minhas expectativas. Perfeito!",
+        "author": "Andrew B.",
+        "rating": 5
+      },
+      "r4": {
+        "text": "Muito muito bom, uau.",
+        "author": "Maxime D.",
+        "rating": 5
+      },
+      "r5": {
+        "text": "É uma escova de novo design, carrega por USB. Tenho de a experimentar mais um pouco para ver quão eficaz é realmente.",
+        "author": "Koby D.",
+        "rating": 5
+      },
+      "r6": {
+        "text": "Não sei se limpa os dentes tão bem quanto poderia — a cabeça não sai para uma limpeza mais profunda.",
+        "author": "Pedro S.",
+        "rating": 4
+      },
+      "r7": {
+        "text": "Uma mudança radical na minha rotina.",
+        "author": "Yuta H.",
+        "rating": 5
+      },
+      "r8": {
+        "text": "O pacote foi uma grande poupança. A BrushIQ limpa muito bem os meus dentes — sinto-me como se tivesse acabado de ir ao dentista. Ao início tive dificuldade em chegar aos dentes de trás, mas estou a melhorar. É uma forma diferente de escovar, mas gosto e mal posso esperar para ver os efeitos a longo prazo.",
+        "author": "Rafael F.",
+        "rating": 5
+      },
+      "r9": {
+        "text": "Recebemo-las ontem à tarde pelo correio e já as usámos 4 vezes. São as melhores! O meu noivo tem um reflexo de náusea terrível e tem dificuldade com uma escova normal. Até ele gosta! Já as recomendei a três pessoas!",
+        "author": "Anna C.",
+        "rating": 5
+      },
+      "r10": {
+        "text": "Muito fácil de usar.",
+        "author": "Addyson R.",
+        "rating": 5
+      },
+      "r11": {
+        "text": "O meu filho tem autismo e a terapeuta ocupacional recomendou isto. Sempre teve dificuldade em lavar os dentes devido a dificuldades de motricidade fina com uma escova normal. Isto é muito mais fácil porque ele não tem de a manipular da mesma forma. Consegue usá-la sozinho e parece mais eficaz.",
+        "author": "Patrick K.",
+        "rating": 5
+      },
+      "r12": {
+        "text": "Adoro o quão limpos ficam as minhas gengivas e dentes, e como todo o processo é simples.",
+        "author": "Steve R.",
+        "rating": 5
+      },
+      "r13": {
+        "text": "20 segundos e está pronto! Adoro a facilidade e rapidez com que limpo os dentes, especialmente de manhã, quando estou sempre atrasado.",
+        "author": "Chaim K.",
+        "rating": 5
+      },
+      "r14": {
+        "text": "Vi isto num anúncio e comprei com alguma hesitação, mas errei em duvidar. É incrível, adoro usá-la — os meus dentes ficam tão limpos depois.",
+        "author": "Mav",
+        "rating": 5
+      },
+      "r15": {
+        "text": "Comprei para a minha mulher, que tem demência. Foi bem recebido por ela e tornou a escovagem muito mais fácil. Recomendaria este produto e voltaria a comprá-lo.",
+        "author": "Omar F.",
+        "rating": 5
+      },
+      "r16": {
+        "text": "Está a fazer o trabalho, haha — faz-me sangrar um pouco as gengivas, mas é uma limpeza mesmo boa.",
+        "author": "Ron P.",
+        "rating": 4
+      },
+      "r17": {
+        "text": "Incrível. A minha boca sente-se tão limpa.",
+        "author": "Reynaldo G.",
+        "rating": 5
+      },
+      "r18": {
+        "text": "A minha filha e eu adoramos absolutamente. É rápido e eficaz e a minha filha agora quer mesmo lavar os dentes — até já pediu para lavar quando não precisava. Eu também adoro a minha escova e incentiva-me a lavar os dentes duas vezes por dia, o que nem sempre fazia antes. Os nossos dentes sentem-se mais limpos e é uma rotina que adoro partilhar com ela. Recomendaria definitivamente!",
+        "author": "Kaye C.",
+        "rating": 5
+      },
+      "r19": {
+        "text": "Adoro a sensação de limpeza profunda e a rapidez com que funciona. Definitivamente satisfeita com a minha compra!",
+        "author": "Brittney H.",
+        "rating": 5
+      },
+      "r20": {
+        "text": "Não acredito como isto é bom — está literalmente a poupar-me tempo e dinheiro. Os meus dentes estão partidos, obturados, com coroas e alguns falsos, por isso normalmente dói-me quando escovo de forma normal. Isto mudou tudo.",
+        "author": "Aslin M.",
+        "rating": 5
+      },
+      "r21": {
+        "text": "Ótima qualidade e gosto muito — chega a zonas a que uma escova normal não chega, e depois os dentes têm uma textura diferente, mais lisa.",
+        "author": "Kimberly D.",
+        "rating": 5
+      },
+      "r22": {
+        "text": "Tenho usado a BrushIQ e até agora tenho gostado muito da experiência. A tecnologia de limpeza sónica deixa os meus dentes com uma sensação de frescura e é fácil de integrar na minha rotina diária. Aprecio o design cuidado e a eficiência com que limpa, mantendo-se suave para os dentes e gengivas. No geral, uma excelente adição à minha rotina de cuidados orais.",
+        "author": "Randall H.",
+        "rating": 5
+      },
+      "r23": {
+        "text": "O aparelho tem um ótimo aspeto e funciona muito bem após algumas utilizações. O meu único problema é que o cabo de carregamento USB faltava na caixa, por isso ainda não o consegui recarregar.",
+        "author": "Jordan W.",
+        "rating": 5
+      }
+    }
   }
 }

@@ -43,9 +43,9 @@
     "added": "Añadido ✓",
     "perks": {
       "shipping": "Envío gratuito a todo el mundo",
-      "warranty": "2 años de garantía",
-      "returns": "Devoluciones en 30 días",
-      "battery": "30 días de batería"
+      "warranty": "Pago seguro",
+      "returns": "Garantía de devolución del dinero de 30 días",
+      "battery": "Atención al cliente dedicada"
     },
     "detailedHeading": "Por qué la gente cambia a BrushIQ",
     "detailedParagraphs": {
@@ -74,7 +74,11 @@
     "launchOffer": {
       "badge": "Oferta de lanzamiento",
       "youSave": "Ahorras {amount}"
-    }
+    },
+    "ratingBadgeValue": "4,9",
+    "ratingBadgeOutOf": "/5",
+    "trustedBy": "Con la confianza de más de 1.000 clientes",
+    "payWithHeading": "Paga de forma segura con"
   },
   "reviews": {
     "verifiedBadge": "Comprador verificado",
@@ -750,5 +754,134 @@
     },
     "shopCta": "Compra BrushIQ",
     "contactCta": "Contáctanos"
+  },
+  "productReviews": {
+    "heading": "Lo que dicen los clientes",
+    "subheading": "Opiniones reales de clientes reales de BrushIQ.",
+    "verifiedBadge": "Comprador verificado",
+    "helpfulPrompt": "¿Te ha resultado útil?",
+    "ratingSummary": "{rating} de 5 · {count} opiniones",
+    "basedOn": "Basado en {count} opiniones",
+    "wouldRecommend": "recomendaría estos productos",
+    "sortLabel": "Ordenar por",
+    "sortMostRecent": "Más recientes",
+    "sortOldest": "Más antiguas",
+    "items": {
+      "r1": {
+        "text": "¡Un dispositivo muy chulo! Llegó en un embalaje precioso, todo funciona y, a primera vista, limpia bien los dientes.",
+        "author": "Savely D.",
+        "rating": 5
+      },
+      "r2": {
+        "text": "Está bien, es fácil de usar, pero mis dientes no están más blancos y no llega a la parte de atrás de los dientes.",
+        "author": "Scott B.",
+        "rating": 4
+      },
+      "r3": {
+        "text": "El producto llegó puntual y la calidad superó mis expectativas. ¡Perfecto!",
+        "author": "Andrew B.",
+        "rating": 5
+      },
+      "r4": {
+        "text": "Muy muy bueno, ¡guau!",
+        "author": "Maxime D.",
+        "rating": 5
+      },
+      "r5": {
+        "text": "Es un cepillo de nuevo diseño, se carga por USB. Necesito probarlo un poco más para ver lo eficaz que es realmente.",
+        "author": "Koby D.",
+        "rating": 5
+      },
+      "r6": {
+        "text": "No sé si limpia los dientes tan bien como podría: el cabezal no se desmonta para una limpieza más profunda.",
+        "author": "Pedro S.",
+        "rating": 4
+      },
+      "r7": {
+        "text": "Un cambio radical en mi rutina.",
+        "author": "Yuta H.",
+        "rating": 5
+      },
+      "r8": {
+        "text": "El pack fue un gran ahorro. BrushIQ limpia muy bien mis dientes: siento como si acabara de ir al dentista. Al principio me costaba llegar a los dientes de atrás, pero voy mejorando. Es una forma diferente de cepillarse, pero me gusta y tengo ganas de ver los efectos a largo plazo.",
+        "author": "Rafael F.",
+        "rating": 5
+      },
+      "r9": {
+        "text": "Nos llegaron ayer por la tarde y ya los hemos usado 4 veces. ¡Son los mejores! Mi prometido tiene un reflejo de náusea terrible y le cuesta con un cepillo normal. ¡Incluso a él le encantan! ¡Ya se los he recomendado a tres personas!",
+        "author": "Anna C.",
+        "rating": 5
+      },
+      "r10": {
+        "text": "Muy fácil de usar.",
+        "author": "Addyson R.",
+        "rating": 5
+      },
+      "r11": {
+        "text": "Mi hijo tiene autismo y su terapeuta ocupacional nos recomendó esto. Siempre le ha costado cepillarse los dientes por dificultades de motricidad fina con un cepillo normal. Esto es mucho más fácil porque no tiene que manipularlo de la misma manera. Puede usarlo él mismo y parece más eficaz.",
+        "author": "Patrick K.",
+        "rating": 5
+      },
+      "r12": {
+        "text": "Me encanta lo limpios que deja mis encías y dientes, y lo fácil que es todo el proceso.",
+        "author": "Steve R.",
+        "rating": 5
+      },
+      "r13": {
+        "text": "¡20 segundos para estar listo! Me encanta lo fácil y rápido que es limpiarme los dientes, sobre todo por la mañana, cuando siempre voy con prisa.",
+        "author": "Chaim K.",
+        "rating": 5
+      },
+      "r14": {
+        "text": "Vi el anuncio y lo compré con algo de recelo, pero me equivoqué al dudar. Es increíble, me encanta usarlo: mis dientes se sienten muy limpios después.",
+        "author": "Mav",
+        "rating": 5
+      },
+      "r15": {
+        "text": "Lo compré para mi mujer, que tiene demencia. Lo ha recibido muy bien y le ha facilitado mucho el cepillado. Recomendaría este producto y lo volvería a comprar.",
+        "author": "Omar F.",
+        "rating": 5
+      },
+      "r16": {
+        "text": "Está haciendo su trabajo, jaja: me hace sangrar un poco las encías, pero es una limpieza realmente buena.",
+        "author": "Ron P.",
+        "rating": 4
+      },
+      "r17": {
+        "text": "Increíble. Mi boca se siente muy limpia.",
+        "author": "Reynaldo G.",
+        "rating": 5
+      },
+      "r18": {
+        "text": "A mi hija y a mí nos encanta. Es rápido y eficaz, y mi hija ahora quiere cepillarse los dientes: incluso ha pedido cepillarse cuando no hacía falta. A mí también me encanta mi cepillo y me anima a cepillarme dos veces al día, algo que antes no siempre hacía. Nuestros dientes se sienten más limpios y es una rutina que me encanta compartir con ella. ¡Sin duda lo recomendaría muchísimo!",
+        "author": "Kaye C.",
+        "rating": 5
+      },
+      "r19": {
+        "text": "Me encanta la sensación de limpieza profunda y lo rápido que funciona. ¡Sin duda estoy contenta con mi compra!",
+        "author": "Brittney H.",
+        "rating": 5
+      },
+      "r20": {
+        "text": "No me puedo creer lo bueno que es: literalmente me ahorra tiempo y dinero. Tengo los dientes rotos, empastados, con coronas y algunos postizos, así que normalmente me duele al cepillarme. Esto ha sido un antes y un después.",
+        "author": "Aslin M.",
+        "rating": 5
+      },
+      "r21": {
+        "text": "Gran calidad y me gusta mucho: llega a zonas a las que un cepillo normal no llega, y después los dientes tienen una textura diferente, más suave.",
+        "author": "Kimberly D.",
+        "rating": 5
+      },
+      "r22": {
+        "text": "He estado usando el BrushIQ y hasta ahora la experiencia me ha gustado mucho. La tecnología de limpieza sónica deja mis dientes con sensación de frescor y es fácil integrarla en mi rutina diaria. Aprecio el diseño cuidado y lo eficaz que limpia sin dejar de ser suave con mis dientes y encías. En general, una gran incorporación a mi rutina de cuidado bucal.",
+        "author": "Randall H.",
+        "rating": 5
+      },
+      "r23": {
+        "text": "La unidad se ve muy bien y funciona muy bien tras unos usos. Mi único problema es que faltaba el cable de carga USB en la caja, así que aún no he podido recargarla.",
+        "author": "Jordan W.",
+        "rating": 5
+      }
+    }
   }
 }

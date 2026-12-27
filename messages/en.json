@@ -42,10 +42,10 @@
     "addToCart": "Add to cart",
     "added": "Added ✓",
     "perks": {
-      "shipping": "Free worldwide shipping",
-      "warranty": "2-year warranty",
-      "returns": "30-day returns",
-      "battery": "30-day battery life"
+      "shipping": "Free Shipping Worldwide",
+      "warranty": "Secure Checkout",
+      "returns": "30-Day Money-Back Guarantee",
+      "battery": "Dedicated Customer Care"
     },
     "detailedHeading": "Why people switch to BrushIQ",
     "detailedParagraphs": {
@@ -74,7 +74,11 @@
     "launchOffer": {
       "badge": "Launch offer",
       "youSave": "You save {amount}"
-    }
+    },
+    "ratingBadgeValue": "4.9",
+    "ratingBadgeOutOf": "/5",
+    "trustedBy": "Trusted by 1,000+ Customers",
+    "payWithHeading": "Pay safely with"
   },
   "reviews": {
     "verifiedBadge": "Verified Reviewer",
@@ -750,5 +754,134 @@
     },
     "shopCta": "Shop BrushIQ",
     "contactCta": "Contact us"
+  },
+  "productReviews": {
+    "heading": "What customers are saying",
+    "subheading": "Real reviews from real BrushIQ customers.",
+    "verifiedBadge": "Verified Reviewer",
+    "helpfulPrompt": "Was this helpful?",
+    "ratingSummary": "{rating} out of 5 · {count} reviews",
+    "basedOn": "Based on {count} reviews",
+    "wouldRecommend": "would recommend these products",
+    "sortLabel": "Sort by",
+    "sortMostRecent": "Most recent",
+    "sortOldest": "Oldest",
+    "items": {
+      "r1": {
+        "text": "A very cool device! It came in beautiful packaging, everything works, and on first impression, it cleans teeth well.",
+        "author": "Savely D.",
+        "rating": 5
+      },
+      "r2": {
+        "text": "It's okay, easy to use, but my teeth aren't any whiter and it doesn't get the back part of your teeth.",
+        "author": "Scott B.",
+        "rating": 4
+      },
+      "r3": {
+        "text": "The product arrived promptly and the quality exceeded my expectations. Perfect!",
+        "author": "Andrew B.",
+        "rating": 5
+      },
+      "r4": {
+        "text": "Very very good, wow.",
+        "author": "Maxime D.",
+        "rating": 5
+      },
+      "r5": {
+        "text": "It's a newly designed brush, it charges over USB. I need to try it a bit more to see how effective it really is.",
+        "author": "Koby D.",
+        "rating": 5
+      },
+      "r6": {
+        "text": "I don't know if it cleans your teeth as well as it could — the head doesn't come off for a deeper clean.",
+        "author": "Pedro S.",
+        "rating": 4
+      },
+      "r7": {
+        "text": "Wild change in my routine.",
+        "author": "Yuta H.",
+        "rating": 5
+      },
+      "r8": {
+        "text": "Package was a great savings. The BrushIQ cleans my teeth very well — they feel like I just went to the dentist. I initially struggled getting the back teeth but I'm getting better at it. It's a different way of brushing, but I enjoy it and can't wait to see the long term effects.",
+        "author": "Rafael F.",
+        "rating": 5
+      },
+      "r9": {
+        "text": "We just got these in the mail yesterday afternoon and already used them 4 times. These are the best! My fiancé has an awful gag reflex and struggles with a regular toothbrush. Even he loves these! I've already recommended them to three people!",
+        "author": "Anna C.",
+        "rating": 5
+      },
+      "r10": {
+        "text": "Very easy to use.",
+        "author": "Addyson R.",
+        "rating": 5
+      },
+      "r11": {
+        "text": "My son has autism and his occupational therapist recommended this. He's always had trouble brushing his teeth because of fine motor skill difficulties with a regular toothbrush. This is so much easier because he doesn't have to manipulate it the same way. He can use it himself and it seems more effective.",
+        "author": "Patrick K.",
+        "rating": 5
+      },
+      "r12": {
+        "text": "I love how clean it makes my gums and teeth feel, and how easy the whole process is.",
+        "author": "Steve R.",
+        "rating": 5
+      },
+      "r13": {
+        "text": "20 seconds to get ready! I love how easy and fast it is to clean my teeth, especially in the morning when I'm always running late.",
+        "author": "Chaim K.",
+        "rating": 5
+      },
+      "r14": {
+        "text": "I saw this advertised and bought it with a bit of trepidation, but I was wrong to doubt it. This is amazing, I love using it — my teeth feel so clean afterward.",
+        "author": "Mav",
+        "rating": 5
+      },
+      "r15": {
+        "text": "Bought this for my wife who has dementia. It's been well received by her and made brushing much easier. I'd recommend this product and would purchase again.",
+        "author": "Omar F.",
+        "rating": 5
+      },
+      "r16": {
+        "text": "Putting in work, haha — it's making my gums bleed a bit, but it's a really good clean.",
+        "author": "Ron P.",
+        "rating": 4
+      },
+      "r17": {
+        "text": "Amazing. My mouth feels so clean.",
+        "author": "Reynaldo G.",
+        "rating": 5
+      },
+      "r18": {
+        "text": "My daughter and I absolutely love it. It's quick and efficient and my daughter actually wants to brush her teeth now — she's even asked to brush when she didn't have to. I love my toothbrush too, and it encourages me to brush twice a day, which I didn't always do before. Our teeth feel cleaner and it's a routine I love sharing with her. Definitely would highly recommend!",
+        "author": "Kaye C.",
+        "rating": 5
+      },
+      "r19": {
+        "text": "I love the deep clean feeling and how fast it works. Definitely happy with my purchase!",
+        "author": "Brittney H.",
+        "rating": 5
+      },
+      "r20": {
+        "text": "I can't believe how good this is — it's literally saving me time and money. My teeth are broken, filled, capped and have some fake ones, so it usually hurts when I brush normally. This was a game changer.",
+        "author": "Aslin M.",
+        "rating": 5
+      },
+      "r21": {
+        "text": "Great quality, and I really like it — it reaches the areas a regular brush can't, and your teeth feel a different, smoother texture afterward.",
+        "author": "Kimberly D.",
+        "rating": 5
+      },
+      "r22": {
+        "text": "I've been using the BrushIQ and have really enjoyed the experience so far. The sonic cleaning technology leaves my teeth feeling fresh, and it's easy to fit into my daily routine. I appreciate the thoughtful design and how efficiently it cleans while still being gentle on my teeth and gums. Overall, a great addition to my oral care routine.",
+        "author": "Randall H.",
+        "rating": 5
+      },
+      "r23": {
+        "text": "The unit looks great and works great after a few uses. My only issue is that the USB charging cable was missing from the box, so I haven't been able to recharge it yet.",
+        "author": "Jordan W.",
+        "rating": 5
+      }
+    }
   }
 }

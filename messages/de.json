@@ -43,9 +43,9 @@
     "added": "Hinzugefügt ✓",
     "perks": {
       "shipping": "Kostenloser weltweiter Versand",
-      "warranty": "2 Jahre Garantie",
-      "returns": "30 Tage Rückgaberecht",
-      "battery": "30 Tage Akkulaufzeit"
+      "warranty": "Sichere Bezahlung",
+      "returns": "30 Tage Geld-zurück-Garantie",
+      "battery": "Persönlicher Kundenservice"
     },
     "detailedHeading": "Warum Menschen zu BrushIQ wechseln",
     "detailedParagraphs": {
@@ -74,7 +74,11 @@
     "launchOffer": {
       "badge": "Startangebot",
       "youSave": "Du sparst {amount}"
-    }
+    },
+    "ratingBadgeValue": "4,9",
+    "ratingBadgeOutOf": "/5",
+    "trustedBy": "Über 1.000 Kunden vertrauen uns",
+    "payWithHeading": "Sicher bezahlen mit"
   },
   "reviews": {
     "verifiedBadge": "Verifizierter Rezensent",
@@ -750,5 +754,134 @@
     },
     "shopCta": "BrushIQ kaufen",
     "contactCta": "Kontaktiere uns"
+  },
+  "productReviews": {
+    "heading": "Das sagen unsere Kunden",
+    "subheading": "Echte Bewertungen von echten BrushIQ-Kunden.",
+    "verifiedBadge": "Verifizierter Rezensent",
+    "helpfulPrompt": "War diese Bewertung hilfreich?",
+    "ratingSummary": "{rating} von 5 · {count} Bewertungen",
+    "basedOn": "Basierend auf {count} Bewertungen",
+    "wouldRecommend": "würden diese Produkte empfehlen",
+    "sortLabel": "Sortieren nach",
+    "sortMostRecent": "Neueste",
+    "sortOldest": "Älteste",
+    "items": {
+      "r1": {
+        "text": "Ein sehr cooles Gerät! Es kam in einer wunderschönen Verpackung, alles funktioniert und auf den ersten Blick reinigt es die Zähne gut.",
+        "author": "Savely D.",
+        "rating": 5
+      },
+      "r2": {
+        "text": "Es ist in Ordnung, einfach zu bedienen, aber meine Zähne sind nicht weißer und es erreicht den hinteren Teil der Zähne nicht.",
+        "author": "Scott B.",
+        "rating": 4
+      },
+      "r3": {
+        "text": "Das Produkt kam pünktlich und die Qualität hat meine Erwartungen übertroffen. Perfekt!",
+        "author": "Andrew B.",
+        "rating": 5
+      },
+      "r4": {
+        "text": "Sehr sehr gut, wow.",
+        "author": "Maxime D.",
+        "rating": 5
+      },
+      "r5": {
+        "text": "Es ist eine neu gestaltete Bürste, sie lädt über USB. Ich muss sie noch etwas mehr testen, um zu sehen, wie effektiv sie wirklich ist.",
+        "author": "Koby D.",
+        "rating": 5
+      },
+      "r6": {
+        "text": "Ich weiß nicht, ob sie die Zähne so gut reinigt wie möglich — der Kopf lässt sich nicht abnehmen für eine gründlichere Reinigung.",
+        "author": "Pedro S.",
+        "rating": 4
+      },
+      "r7": {
+        "text": "Eine krasse Veränderung in meiner Routine.",
+        "author": "Yuta H.",
+        "rating": 5
+      },
+      "r8": {
+        "text": "Das Paket war eine große Ersparnis. Die BrushIQ reinigt meine Zähne sehr gut — sie fühlen sich an, als wäre ich gerade beim Zahnarzt gewesen. Anfangs hatte ich Schwierigkeiten, die hinteren Zähne zu erreichen, aber ich werde besser. Es ist eine andere Art des Putzens, aber es macht mir Spaß und ich kann die langfristigen Effekte kaum erwarten.",
+        "author": "Rafael F.",
+        "rating": 5
+      },
+      "r9": {
+        "text": "Wir haben sie gestern Nachmittag per Post bekommen und bereits 4 Mal benutzt. Das sind die besten! Mein Verlobter hat einen schrecklichen Würgereiz und tut sich mit einer normalen Zahnbürste schwer. Sogar er liebt sie! Ich habe sie schon drei Leuten empfohlen!",
+        "author": "Anna C.",
+        "rating": 5
+      },
+      "r10": {
+        "text": "Sehr einfach zu bedienen.",
+        "author": "Addyson R.",
+        "rating": 5
+      },
+      "r11": {
+        "text": "Mein Sohn hat Autismus und seine Ergotherapeutin hat uns das empfohlen. Er hatte immer Probleme beim Zähneputzen wegen Schwierigkeiten mit der Feinmotorik bei einer normalen Zahnbürste. Das ist so viel einfacher, weil er sie nicht auf dieselbe Weise handhaben muss. Er kann sie selbst benutzen und sie scheint effektiver zu sein.",
+        "author": "Patrick K.",
+        "rating": 5
+      },
+      "r12": {
+        "text": "Ich liebe, wie sauber sich mein Zahnfleisch und meine Zähne anfühlen und wie einfach der ganze Prozess ist.",
+        "author": "Steve R.",
+        "rating": 5
+      },
+      "r13": {
+        "text": "20 Sekunden, um fertig zu sein! Ich liebe, wie einfach und schnell ich meine Zähne reinigen kann, besonders morgens, wenn ich immer in Eile bin.",
+        "author": "Chaim K.",
+        "rating": 5
+      },
+      "r14": {
+        "text": "Ich habe das in einer Anzeige gesehen und mit etwas Zögern gekauft, aber ich habe fälschlicherweise gezweifelt. Das ist fantastisch, ich benutze es gern — meine Zähne fühlen sich danach so sauber an.",
+        "author": "Mav",
+        "rating": 5
+      },
+      "r15": {
+        "text": "Für meine Frau gekauft, die Demenz hat. Sie hat es gut angenommen und das Zähneputzen viel einfacher gemacht. Ich würde dieses Produkt empfehlen und wieder kaufen.",
+        "author": "Omar F.",
+        "rating": 5
+      },
+      "r16": {
+        "text": "Es arbeitet, haha — mein Zahnfleisch blutet ein bisschen, aber es ist eine wirklich gute Reinigung.",
+        "author": "Ron P.",
+        "rating": 4
+      },
+      "r17": {
+        "text": "Fantastisch. Mein Mund fühlt sich so sauber an.",
+        "author": "Reynaldo G.",
+        "rating": 5
+      },
+      "r18": {
+        "text": "Meine Tochter und ich lieben es absolut. Es ist schnell und effizient und meine Tochter will jetzt tatsächlich ihre Zähne putzen — sie hat sogar darum gebeten, als sie nicht musste. Ich liebe meine Zahnbürste auch, und sie motiviert mich, zweimal am Tag zu putzen, was ich vorher nicht immer getan habe. Unsere Zähne fühlen sich sauberer an und es ist eine Routine, die ich gern mit ihr teile. Würde ich definitiv wärmstens empfehlen!",
+        "author": "Kaye C.",
+        "rating": 5
+      },
+      "r19": {
+        "text": "Ich liebe das Gefühl der Tiefenreinigung und wie schnell es wirkt. Definitiv zufrieden mit meinem Kauf!",
+        "author": "Brittney H.",
+        "rating": 5
+      },
+      "r20": {
+        "text": "Ich kann nicht glauben, wie gut das ist — es spart mir buchstäblich Zeit und Geld. Meine Zähne sind kaputt, gefüllt, überkront und haben einige falsche, also tut es normalerweise weh, wenn ich normal putze. Das war ein Wendepunkt.",
+        "author": "Aslin M.",
+        "rating": 5
+      },
+      "r21": {
+        "text": "Tolle Qualität und ich mag es sehr — es erreicht Bereiche, die eine normale Bürste nicht erreicht, und danach fühlen sich die Zähne anders an, glatter.",
+        "author": "Kimberly D.",
+        "rating": 5
+      },
+      "r22": {
+        "text": "Ich benutze die BrushIQ und habe die Erfahrung bisher sehr genossen. Die sonische Reinigungstechnologie hinterlässt bei meinen Zähnen ein Frischegefühl und lässt sich leicht in meine tägliche Routine integrieren. Ich schätze das durchdachte Design und wie effizient sie reinigt und dabei trotzdem sanft zu Zähnen und Zahnfleisch ist. Insgesamt eine großartige Ergänzung meiner Mundpflegeroutine.",
+        "author": "Randall H.",
+        "rating": 5
+      },
+      "r23": {
+        "text": "Das Gerät sieht toll aus und funktioniert nach ein paar Anwendungen großartig. Mein einziges Problem ist, dass das USB-Ladekabel nicht in der Schachtel war, sodass ich es noch nicht aufladen konnte.",
+        "author": "Jordan W.",
+        "rating": 5
+      }
+    }
   }
 }

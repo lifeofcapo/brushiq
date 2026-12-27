@@ -43,9 +43,9 @@
     "added": "Aggiunto ✓",
     "perks": {
       "shipping": "Spedizione gratuita in tutto il mondo",
-      "warranty": "2 anni di garanzia",
-      "returns": "Reso entro 30 giorni",
-      "battery": "30 giorni di autonomia"
+      "warranty": "Pagamento sicuro",
+      "returns": "Garanzia di rimborso di 30 giorni",
+      "battery": "Assistenza clienti dedicata"
     },
     "detailedHeading": "Perché si passa a BrushIQ",
     "detailedParagraphs": {
@@ -74,7 +74,11 @@
     "launchOffer": {
       "badge": "Offerta di lancio",
       "youSave": "Risparmi {amount}"
-    }
+    },
+    "ratingBadgeValue": "4,9",
+    "ratingBadgeOutOf": "/5",
+    "trustedBy": "Scelto da oltre 1.000 clienti",
+    "payWithHeading": "Paga in sicurezza con"
   },
   "reviews": {
     "verifiedBadge": "Recensore verificato",
@@ -750,5 +754,134 @@
     },
     "shopCta": "Acquista BrushIQ",
     "contactCta": "Contattaci"
+  },
+  "productReviews": {
+    "heading": "Cosa dicono i clienti",
+    "subheading": "Recensioni autentiche di veri clienti BrushIQ.",
+    "verifiedBadge": "Recensore verificato",
+    "helpfulPrompt": "Questa recensione è stata utile?",
+    "ratingSummary": "{rating} su 5 · {count} recensioni",
+    "basedOn": "Basato su {count} recensioni",
+    "wouldRecommend": "consiglierebbe questi prodotti",
+    "sortLabel": "Ordina per",
+    "sortMostRecent": "Più recenti",
+    "sortOldest": "Più vecchie",
+    "items": {
+      "r1": {
+        "text": "Un dispositivo davvero fantastico! È arrivato in una confezione bellissima, tutto funziona e a prima vista pulisce bene i denti.",
+        "author": "Savely D.",
+        "rating": 5
+      },
+      "r2": {
+        "text": "È discreto, facile da usare, ma i miei denti non sono più bianchi e non arriva alla parte posteriore dei denti.",
+        "author": "Scott B.",
+        "rating": 4
+      },
+      "r3": {
+        "text": "Il prodotto è arrivato puntuale e la qualità ha superato le mie aspettative. Perfetto!",
+        "author": "Andrew B.",
+        "rating": 5
+      },
+      "r4": {
+        "text": "Molto molto buono, wow.",
+        "author": "Maxime D.",
+        "rating": 5
+      },
+      "r5": {
+        "text": "È uno spazzolino di nuovo design, si ricarica via USB. Devo provarlo un po' di più per vedere quanto sia davvero efficace.",
+        "author": "Koby D.",
+        "rating": 5
+      },
+      "r6": {
+        "text": "Non so se pulisca i denti quanto potrebbe — la testina non si stacca per una pulizia più profonda.",
+        "author": "Pedro S.",
+        "rating": 4
+      },
+      "r7": {
+        "text": "Un cambiamento pazzesco nella mia routine.",
+        "author": "Yuta H.",
+        "rating": 5
+      },
+      "r8": {
+        "text": "Il pacchetto è stato un grande risparmio. BrushIQ pulisce molto bene i miei denti — sembra di essere appena stato dal dentista. All'inizio facevo fatica a raggiungere i denti posteriori, ma sto migliorando. È un modo diverso di lavare i denti, ma mi piace e non vedo l'ora di vedere gli effetti a lungo termine.",
+        "author": "Rafael F.",
+        "rating": 5
+      },
+      "r9": {
+        "text": "Ci sono arrivati ieri pomeriggio per posta e li abbiamo già usati 4 volte. Sono i migliori! Il mio fidanzato ha un riflesso faringeo terribile e fa fatica con uno spazzolino normale. Persino a lui piacciono! Li ho già consigliati a tre persone!",
+        "author": "Anna C.",
+        "rating": 5
+      },
+      "r10": {
+        "text": "Molto facile da usare.",
+        "author": "Addyson R.",
+        "rating": 5
+      },
+      "r11": {
+        "text": "Mio figlio è autistico e la sua terapista occupazionale ci ha consigliato questo. Ha sempre avuto difficoltà a lavarsi i denti a causa di difficoltà di motricità fine con uno spazzolino normale. Questo è molto più facile perché non deve manovrarlo allo stesso modo. Può usarlo da solo e sembra più efficace.",
+        "author": "Patrick K.",
+        "rating": 5
+      },
+      "r12": {
+        "text": "Adoro come lascia puliti gengive e denti, e quanto sia semplice l'intero processo.",
+        "author": "Steve R.",
+        "rating": 5
+      },
+      "r13": {
+        "text": "20 secondi per essere pronto! Adoro quanto sia facile e veloce pulirmi i denti, soprattutto al mattino quando sono sempre di fretta.",
+        "author": "Chaim K.",
+        "rating": 5
+      },
+      "r14": {
+        "text": "L'ho visto in una pubblicità e l'ho comprato con un po' di titubanza, ma ho sbagliato a dubitare. È fantastico, adoro usarlo — dopo i miei denti si sentono così puliti.",
+        "author": "Mav",
+        "rating": 5
+      },
+      "r15": {
+        "text": "Comprato per mia moglie, che ha la demenza. L'ha accolto bene e ha reso il lavaggio dei denti molto più facile. Consiglierei questo prodotto e lo ricomprerei.",
+        "author": "Omar F.",
+        "rating": 5
+      },
+      "r16": {
+        "text": "Sta facendo il suo lavoro, haha — mi fa sanguinare un po' le gengive, ma è una pulizia davvero buona.",
+        "author": "Ron P.",
+        "rating": 4
+      },
+      "r17": {
+        "text": "Fantastico. La mia bocca si sente così pulita.",
+        "author": "Reynaldo G.",
+        "rating": 5
+      },
+      "r18": {
+        "text": "Io e mia figlia lo adoriamo assolutamente. È veloce ed efficiente e mia figlia ora vuole davvero lavarsi i denti — ha persino chiesto di lavarli quando non doveva. Anch'io adoro il mio spazzolino e mi incoraggia a lavarmi i denti due volte al giorno, cosa che prima non facevo sempre. I nostri denti si sentono più puliti ed è una routine che adoro condividere con lei. Lo consiglierei decisamente!",
+        "author": "Kaye C.",
+        "rating": 5
+      },
+      "r19": {
+        "text": "Adoro la sensazione di pulizia profonda e quanto sia veloce. Decisamente soddisfatta del mio acquisto!",
+        "author": "Brittney H.",
+        "rating": 5
+      },
+      "r20": {
+        "text": "Non riesco a credere a quanto sia buono — mi fa letteralmente risparmiare tempo e denaro. I miei denti sono rotti, otturati, con capsule e alcuni finti, quindi di solito mi fa male quando mi lavo i denti normalmente. Questo ha cambiato tutto.",
+        "author": "Aslin M.",
+        "rating": 5
+      },
+      "r21": {
+        "text": "Ottima qualità e mi piace molto — raggiunge zone che uno spazzolino normale non raggiunge, e dopo i denti hanno una consistenza diversa, più liscia.",
+        "author": "Kimberly D.",
+        "rating": 5
+      },
+      "r22": {
+        "text": "Ho usato BrushIQ e finora l'esperienza è stata molto piacevole. La tecnologia di pulizia sonica lascia i miei denti con una sensazione di freschezza ed è facile integrarla nella mia routine quotidiana. Apprezzo il design curato e quanto pulisca in modo efficiente rimanendo comunque delicato su denti e gengive. Nel complesso, un'ottima aggiunta alla mia routine di cura orale.",
+        "author": "Randall H.",
+        "rating": 5
+      },
+      "r23": {
+        "text": "L'unità ha un bell'aspetto e funziona molto bene dopo qualche utilizzo. L'unico problema è che il cavo di ricarica USB mancava dalla scatola, quindi non ho ancora potuto ricaricarla.",
+        "author": "Jordan W.",
+        "rating": 5
+      }
+    }
   }
 }

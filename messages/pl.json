@@ -43,9 +43,9 @@
     "added": "Dodano ✓",
     "perks": {
       "shipping": "Darmowa wysyłka na całym świecie",
-      "warranty": "2 lata gwarancji",
-      "returns": "30 dni na zwrot",
-      "battery": "30 dni pracy na baterii"
+      "warranty": "Bezpieczna płatność",
+      "returns": "30-dniowa gwarancja zwrotu pieniędzy",
+      "battery": "Dedykowana obsługa klienta"
     },
     "detailedHeading": "Dlaczego ludzie przechodzą na BrushIQ",
     "detailedParagraphs": {
@@ -74,7 +74,11 @@
     "launchOffer": {
       "badge": "Oferta premierowa",
       "youSave": "Oszczędzasz {amount}"
-    }
+    },
+    "ratingBadgeValue": "4,9",
+    "ratingBadgeOutOf": "/5",
+    "trustedBy": "Zaufało nam ponad 1 000 klientów",
+    "payWithHeading": "Płać bezpiecznie z"
   },
   "reviews": {
     "verifiedBadge": "Zweryfikowany recenzent",
@@ -750,5 +754,134 @@
     },
     "shopCta": "Kup BrushIQ",
     "contactCta": "Skontaktuj się z nami"
+  },
+  "productReviews": {
+    "heading": "Co mówią klienci",
+    "subheading": "Prawdziwe opinie prawdziwych klientów BrushIQ.",
+    "verifiedBadge": "Zweryfikowany recenzent",
+    "helpfulPrompt": "Czy ta opinia była pomocna?",
+    "ratingSummary": "{rating} z 5 · {count} opinii",
+    "basedOn": "Na podstawie {count} opinii",
+    "wouldRecommend": "poleciłoby te produkty",
+    "sortLabel": "Sortuj według",
+    "sortMostRecent": "Najnowsze",
+    "sortOldest": "Najstarsze",
+    "items": {
+      "r1": {
+        "text": "Bardzo fajne urządzenie! Przyszło w pięknym opakowaniu, wszystko działa, a na pierwszy rzut oka dobrze czyści zęby.",
+        "author": "Savely D.",
+        "rating": 5
+      },
+      "r2": {
+        "text": "Jest w porządku, łatwe w użyciu, ale moje zęby nie są bielsze i nie dociera do tylnej części zębów.",
+        "author": "Scott B.",
+        "rating": 4
+      },
+      "r3": {
+        "text": "Produkt dotarł szybko, a jakość przerosła moje oczekiwania. Idealnie!",
+        "author": "Andrew B.",
+        "rating": 5
+      },
+      "r4": {
+        "text": "Bardzo bardzo dobre, wow.",
+        "author": "Maxime D.",
+        "rating": 5
+      },
+      "r5": {
+        "text": "To szczoteczka w nowym designie, ładuje się przez USB. Muszę jej jeszcze trochę poużywać, żeby zobaczyć, jak skuteczna jest naprawdę.",
+        "author": "Koby D.",
+        "rating": 5
+      },
+      "r6": {
+        "text": "Nie wiem, czy czyści zęby tak dobrze, jak mogłaby — głowica nie zdejmuje się do dokładniejszego czyszczenia.",
+        "author": "Pedro S.",
+        "rating": 4
+      },
+      "r7": {
+        "text": "Dzika zmiana w mojej rutynie.",
+        "author": "Yuta H.",
+        "rating": 5
+      },
+      "r8": {
+        "text": "Zestaw to była duża oszczędność. BrushIQ bardzo dobrze czyści moje zęby — czuję się, jakbym właśnie wrócił od dentysty. Na początku miałem trudności z dotarciem do tylnych zębów, ale idzie mi coraz lepiej. To inny sposób szczotkowania, ale sprawia mi przyjemność i nie mogę się doczekać, żeby zobaczyć efekty długoterminowe.",
+        "author": "Rafael F.",
+        "rating": 5
+      },
+      "r9": {
+        "text": "Dostaliśmy je wczoraj po południu pocztą i już użyliśmy ich 4 razy. To najlepsze! Mój narzeczony ma okropny odruch wymiotny i ma problem ze zwykłą szczoteczką. Nawet jemu się podobają! Poleciłam je już trzem osobom!",
+        "author": "Anna C.",
+        "rating": 5
+      },
+      "r10": {
+        "text": "Bardzo łatwe w użyciu.",
+        "author": "Addyson R.",
+        "rating": 5
+      },
+      "r11": {
+        "text": "Mój syn ma autyzm i jego terapeuta zajęciowy polecił to urządzenie. Zawsze miał problemy ze szczotkowaniem zębów z powodu trudności z motoryką małą przy zwykłej szczoteczce. To jest o wiele łatwiejsze, bo nie musi jej manipulować w ten sam sposób. Może używać jej sam i wydaje się skuteczniejsza.",
+        "author": "Patrick K.",
+        "rating": 5
+      },
+      "r12": {
+        "text": "Uwielbiam to, jak czyste są moje dziąsła i zęby oraz jak łatwy jest cały proces.",
+        "author": "Steve R.",
+        "rating": 5
+      },
+      "r13": {
+        "text": "20 sekund i gotowe! Uwielbiam to, jak łatwo i szybko mogę oczyścić zęby, zwłaszcza rano, kiedy zawsze się spóźniam.",
+        "author": "Chaim K.",
+        "rating": 5
+      },
+      "r14": {
+        "text": "Zobaczyłem reklamę i kupiłem z pewną obawą, ale niesłusznie wątpiłem. To jest niesamowite, uwielbiam jej używać — po szczotkowaniu moje zęby są takie czyste.",
+        "author": "Mav",
+        "rating": 5
+      },
+      "r15": {
+        "text": "Kupione dla mojej żony, która ma demencję. Dobrze to przyjęła i znacznie ułatwiło jej szczotkowanie zębów. Poleciłbym ten produkt i kupiłbym ponownie.",
+        "author": "Omar F.",
+        "rating": 5
+      },
+      "r16": {
+        "text": "Działa, haha — trochę krwawią mi dziąsła, ale to naprawdę dobre czyszczenie.",
+        "author": "Ron P.",
+        "rating": 4
+      },
+      "r17": {
+        "text": "Niesamowite. Moje usta są takie czyste.",
+        "author": "Reynaldo G.",
+        "rating": 5
+      },
+      "r18": {
+        "text": "Moja córka i ja absolutnie to uwielbiamy. Jest szybkie i skuteczne, a moja córka naprawdę chce teraz szczotkować zęby — poprosiła nawet, żeby umyć zęby, kiedy nie musiała. Ja też uwielbiam swoją szczoteczkę i motywuje mnie do szczotkowania dwa razy dziennie, czego wcześniej nie zawsze robiłam. Nasze zęby są czystsze, a to rutyna, którą uwielbiam dzielić z nią. Zdecydowanie polecam!",
+        "author": "Kaye C.",
+        "rating": 5
+      },
+      "r19": {
+        "text": "Uwielbiam uczucie głębokiego czyszczenia i to, jak szybko działa. Zdecydowanie zadowolona z zakupu!",
+        "author": "Brittney H.",
+        "rating": 5
+      },
+      "r20": {
+        "text": "Nie mogę uwierzyć, jakie to dobre — dosłownie oszczędza mi czas i pieniądze. Moje zęby są połamane, plombowane, koronowane i mam kilka sztucznych, więc zwykle boli mnie, kiedy szczotkuję normalnie. To zmieniło wszystko.",
+        "author": "Aslin M.",
+        "rating": 5
+      },
+      "r21": {
+        "text": "Świetna jakość i naprawdę mi się podoba — dociera do miejsc, do których zwykła szczoteczka nie dociera, a po szczotkowaniu zęby mają inną, gładszą fakturę.",
+        "author": "Kimberly D.",
+        "rating": 5
+      },
+      "r22": {
+        "text": "Używam BrushIQ i jak dotąd naprawdę cieszę się tym doświadczeniem. Technologia czyszczenia sonicznego pozostawia moje zęby świeże i łatwo wpisuje się w moją codzienną rutynę. Doceniam przemyślany design i to, jak skutecznie czyści, pozostając jednocześnie delikatna dla zębów i dziąseł. Ogólnie rzecz biorąc, świetny dodatek do mojej rutyny higieny jamy ustnej.",
+        "author": "Randall H.",
+        "rating": 5
+      },
+      "r23": {
+        "text": "Urządzenie wygląda świetnie i działa świetnie po kilku użyciach. Mój jedyny problem to brak kabla USB do ładowania w pudełku, więc nie mogłem go jeszcze naładować.",
+        "author": "Jordan W.",
+        "rating": 5
+      }
+    }
   }
 }
