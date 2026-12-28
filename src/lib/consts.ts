@@ -1,22 +1,22 @@
 export const socialLinks = [
   {
     name: "Instagram",
-    href: "https://www.instagram.com/brushiqglobal?avpt=ZmFnYWc5dWZoYTYw&utm_source=qr",
+    href: "https://www.instagram.com/brushiqglobal",
   },
   {
     name: "Threads",
     href: "https://www.threads.com/@brushiqglobal?igshid=NTc4MTIwNjQ2YQ==",
   },
   { name: "YouTube", href: "https://youtube.com/@brushiq?si=HBw9slJOE56PnTSU" },
-  { name: "Pinterest", href: "https://pin.it/4GVezHJmY" },
-  { name: "X", href: "https://x.com/getbrushiq?s=11" },
+  { name: "Pinterest", href: "https://www.pinterest.com/brushiqofficial" },
+  { name: "X", href: "https://x.com/GetBrushIQ" },
   {
     name: "TikTok",
-    href: "https://www.tiktok.com/@getbrushiq?_r=1&_t=ZN-9CRApUKoXWY",
+    href: "https://www.tiktok.com/@getbrushiq",
   },
   {
     name: "Facebook",
-    href: "https://www.facebook.com/share/1FW53D4SVH/?mibextid=wwXIfr",
+    href: "https://www.facebook.com/brushiqglobal",
   },
 ] as const;
 export type SocialLinkName = (typeof socialLinks)[number]["name"];

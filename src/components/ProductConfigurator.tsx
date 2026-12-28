@@ -177,7 +177,7 @@ export default function ProductConfigurator({
             <button
               type="button"
               onClick={handleAddToCart}
-              className="btn-primary"
+              className="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-brand-blue to-sky-500 px-8 py-3.5 text-base font-semibold text-white shadow-lg shadow-brand-blue/25 transition-all duration-200 hover:shadow-xl hover:shadow-brand-blue/35 hover:brightness-110 active:scale-[0.98]"
             >
               {added ? t("added") : t("addToCart")}
             </button>
@@ -342,10 +342,18 @@ export default function ProductConfigurator({
         aria-label={t("addToCart")}
       >
         <div className="flex items-center gap-3">
+          <div className="flex flex-col leading-tight">
+            <span className="text-[11px] font-medium uppercase tracking-wide text-slate-400">
+              {t("eyebrow")}
+            </span>
+            <span className="text-lg font-bold text-brand-blue">
+              {formatPrice(computeUnitPriceCents(selection), locale)}
+            </span>
+          </div>
           <button
             type="button"
             onClick={handleStickyAddToCart}
-            className="btn-primary flex-1"
+            className="flex-1 inline-flex items-center justify-center rounded-full bg-gradient-to-r from-brand-blue to-sky-500 px-6 py-3.5 text-base font-semibold text-white shadow-lg shadow-brand-blue/25 transition-all duration-200 active:scale-[0.98]"
           >
             {t("addToCart")}
           </button>
