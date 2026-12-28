@@ -2,10 +2,12 @@ const PAYMENT_METHODS = [
   { key: "visa", label: "Visa" },
   { key: "mastercard", label: "Mastercard" },
   { key: "amex", label: "American Express" },
+  { key: "discover", label: "Discover" },
   { key: "klarna", label: "Klarna" },
   { key: "google-pay", label: "Google Pay" },
   { key: "apple-pay", label: "Apple Pay" },
   { key: "amazon-pay", label: "Amazon Pay" },
+  { key: "revolut", label: "Revolut" },
 ] as const;
 export default function PaymentIcons({
   className = "",

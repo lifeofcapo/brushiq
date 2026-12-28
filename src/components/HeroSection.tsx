@@ -1,6 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import Reveal from "./Reveal";
 import HeroRotatingHeading from "./HeroRotatingHeading";
+import Image from "next/image";
 export default async function HeroSection() {
   const t = await getTranslations("hero");
   return (
@@ -30,9 +31,11 @@ export default async function HeroSection() {
             </div>
             <div className="mt-5 flex flex-col gap-2">
               <div className="flex items-center gap-3">
-                <img
-                  src="/images/payments/Klarna-badge.svg"
+                <Image
+                  src="/images/payments/klarna.svg"
                   alt="Klarna"
+                  width={40}
+                  height={28}
                   className="h-7 w-10 object-contain"
                 />
                 <p className="text-base font-medium text-slate-600">
@@ -40,9 +43,11 @@ export default async function HeroSection() {
                 </p>
               </div>
               <div className="flex items-center gap-3">
-                <img
+                <Image
                   src="https://feno.co/cdn/shop/files/vp-money-back.png?v=1751486518&width=800"
                   alt=""
+                  width={28}
+                  height={28}
                   className="h-7 w-7 object-contain"
                 />
                 <p className="text-base font-medium text-slate-600">
@@ -50,9 +55,11 @@ export default async function HeroSection() {
                 </p>
               </div>
               <div className="flex items-center gap-3">
-                <img
+                <Image
                   src="https://feno.co/cdn/shop/files/checkmark-icon.png?v=1716927505&width=800"
                   alt=""
+                  width={28}
+                  height={28}
                   className="h-7 w-7 object-contain"
                 />
                 <p className="text-base font-medium text-slate-600">
@@ -64,10 +71,12 @@ export default async function HeroSection() {
         </Reveal>
         <Reveal delayMs={100}>
           <div className="relative z-[-1] flex aspect-[4/5] w-full items-center justify-center sm:aspect-[1536/864] lg:ml-[-8%] lg:w-[115%]">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
+            <Image
               src="/images/IMG_2207.png"
               alt={t("imageAlt")}
+              width={1536}
+              height={864}
+              priority
               className="h-full w-full scale-105 object-contain sm:scale-110 lg:scale-[1.25]"
             />
           </div>

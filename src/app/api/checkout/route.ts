@@ -105,8 +105,6 @@ export async function POST(req: NextRequest) {
             "Please enter the exact address you'd like your order delivered to — apartment/unit number, street, city and postal code.",
         },
       },
-      // Optional note field, collected on Stripe's own page instead of ours
-      // — read back out in /api/webhook and saved as the order's note.
       custom_fields: [
         {
           key: ORDER_NOTE_FIELD_KEY,
