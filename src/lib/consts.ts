@@ -7,7 +7,7 @@ export const socialLinks = [
     name: "Threads",
     href: "https://www.threads.com/@brushiqglobal?igshid=NTc4MTIwNjQ2YQ==",
   },
-  { name: "YouTube", href: "https://youtube.com/@brushiq?si=HBw9slJOE56PnTSU" },
+  { name: "YouTube", href: "https://youtube.com/@brushiq" },
   { name: "Pinterest", href: "https://www.pinterest.com/brushiqofficial" },
   { name: "X", href: "https://x.com/GetBrushIQ" },
   {
