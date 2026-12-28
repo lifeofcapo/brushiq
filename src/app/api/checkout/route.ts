@@ -90,6 +90,13 @@ export async function POST(req: NextRequest) {
       line_items,
       managed_payments: { enabled: false },
       excluded_payment_method_types: ["paypal"],
+      branding_settings: {
+        button_color: "#2563EB",
+        background_color: "#FFFFFF",
+        font_family: "inter",
+        border_style: "rounded",
+        display_name: "BrushIQ",
+      },
       customer_email: email || undefined,
       phone_number_collection: { enabled: true },
       billing_address_collection: "required",
